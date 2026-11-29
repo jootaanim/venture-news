@@ -3342,5 +3342,811 @@
   "note": "robots.txt가 첨부 다운로드 경로를 막고 서버도 직접 다운로드를 거절함",
   "events": [],
   "tried": "2026-11-27"
+ },
+ "한국성장금융-1023": {
+  "source": "한국성장금융",
+  "title": "「2026년 국민성장펀드(국민참여형)」위탁운용사 선정계획 FAQ 게시",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=1023&tab=1",
+  "published": "2026-04-15",
+  "status": "no_pdf",
+  "events": [],
+  "tried": "2026-11-29"
+ },
+ "한국성장금융-1018": {
+  "source": "한국성장금융",
+  "title": "「증권금융 K-Growth 펀드」위탁운용사 선정계획 FAQ 게시",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=1018&tab=1",
+  "published": "2026-04-03",
+  "status": "no_pdf",
+  "events": [],
+  "tried": "2026-11-29"
+ },
+ "한국성장금융-968": {
+  "source": "한국성장금융",
+  "title": "「2025 IBK혁신펀드」위탁운용사 선정계획 FAQ 게시",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=968&tab=1",
+  "published": "2025-10-17",
+  "status": "no_pdf",
+  "events": [],
+  "tried": "2026-11-29"
+ },
+ "한국성장금융-919": {
+  "source": "한국성장금융",
+  "title": "「반도체생태계펀드(일반)」 2025년 위탁운용사 선정 FAQ 게시",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=919&tab=1",
+  "published": "2025-05-22",
+  "status": "no_pdf",
+  "events": [],
+  "tried": "2026-11-29"
+ },
+ "한국성장금융-865": {
+  "source": "한국성장금융",
+  "title": "(수정게시) 「2024 IBK 혁신펀드」 출자사업 FAQ 게시",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=865&tab=1",
+  "published": "2024-11-19",
+  "status": "no_pdf",
+  "events": [],
+  "tried": "2026-11-29"
+ },
+ "한국성장금융-803": {
+  "source": "한국성장금융",
+  "title": "「혁신성장펀드(성장지원펀드)」 2024년 1차 출자사업 FAQ 게시",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=803&tab=1",
+  "published": "2024-04-26",
+  "status": "no_pdf",
+  "events": [],
+  "tried": "2026-11-29"
+ },
+ "한국성장금융-1030": {
+  "source": "한국성장금융",
+  "title": "「K-방산수출펀드」 2차년도 위탁운용사 선정계획 공고",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=1030&tab=1",
+  "published": "2026-05-13",
+  "file": "2026년 K-방산수출펀드(2차) 위탁운용사 선정계획 공고문_vff.pdf",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2026-06-05",
+    "evidence": "접수일시 및 심사결과 발 표 ㅇ접수 : 2026년 6월 5일"
+   }
+  ],
+  "tried": "2026-11-29",
+  "pages": 15
+ },
+ "신한자산운용-195": {
+  "source": "신한자산운용",
+  "title": "국민성장(간접투자분야) 정책성펀드 2026년 1차 위탁운용사 선정계획 공고(신한자산운용)",
+  "url": "https://www.shinhanfund.com/ko/pc/board/noticeView?no=195",
+  "published": "2026-04-15",
+  "file": "붙임1. 국민성장펀드(간접투자분야) 정책성펀드 2026년 1차 위탁운용사 선정계획 공고.hwp",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2026-04-29",
+    "evidence": "접수일시 ○ 2026년 4월 29일"
+   }
+  ],
+  "tried": "2026-11-29",
+  "pages": null
+ },
+ "신한자산운용-194": {
+  "source": "신한자산운용",
+  "title": "국민성장(간접투자분야) 정책성펀드 2026년 1차 위탁운용사 선정계획 공고(한국산업은행)",
+  "url": "https://www.shinhanfund.com/ko/pc/board/noticeView?no=194",
+  "published": "2026-04-15",
+  "file": "붙임1. 국민성장펀드(간접투자분야) 정책성펀드 2026년 1차 위탁운용사 선정계획 공고.hwp",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2026-04-29",
+    "evidence": "접수일시 ○ 2026년 4월 29일"
+   }
+  ],
+  "tried": "2026-11-29",
+  "pages": null
+ },
+ "한국성장금융-1020": {
+  "source": "한국성장금융",
+  "title": "「2026년 국민성장펀드(국민참여형)」위탁운용사 선정계획 공고",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=1020&tab=1",
+  "published": "2026-04-10",
+  "file": "2026년 국민성장펀드(국민참여형) 위탁운용사 선정계획 공고_vF.pdf",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2026-04-17",
+    "evidence": "접수일시 ㅇ 2026년 4월 17일"
+   }
+  ],
+  "tried": "2026-11-29",
+  "pages": 9
+ },
+ "한국성장금융-1014": {
+  "source": "한국성장금융",
+  "title": "「증권금융 K-Growth 펀드」 위탁운용사 선정계획 공고",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=1014&tab=1",
+  "published": "2026-03-30",
+  "file": "증권금융 K-Growth 펀드 위탁운용사 선정계획 공고.pdf",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2026-04-17",
+    "evidence": "접수일시 ◦ 2026년 4월 17일"
+   }
+  ],
+  "tried": "2026-11-29",
+  "pages": 7
+ },
+ "한국성장금융-1007": {
+  "source": "한국성장금융",
+  "title": "「2기 방산기술혁신펀드」 1차년도 위탁운용사 선정계획 공고",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=1007&tab=1",
+  "published": "2026-03-06",
+  "file": "2기 방산기술혁신펀드 1차년도 출자사업 공고문_vf.pdf",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2026-03-31",
+    "evidence": "접수일시 및 심사결과 발 표 ◦접수 : 2026년 3월 31일"
+   }
+  ],
+  "tried": "2026-11-29",
+  "pages": 13
+ },
+ "한국성장금융-1000": {
+  "source": "한국성장금융",
+  "title": "「K-콘텐츠 미디어 전략펀드」프로젝트펀드(1차, 2차) 위탁운용사 선정계획 공고",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=1000&tab=1",
+  "published": "2026-02-05",
+  "file": "(260205) K-콘텐츠미디어전략펀드 프로젝트펀드(1차,2차) 공고문.pdf",
+  "status": "no_date",
+  "note": "",
+  "events": [],
+  "tried": "2026-11-29",
+  "pages": 7
+ },
+ "한국성장금융-997": {
+  "source": "한국성장금융",
+  "title": "「IBK 성장 M&A펀드(3차)」 위탁운용사 선정계획 공고",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=997&tab=1",
+  "published": "2026-02-02",
+  "file": "「IBK 성장 M&A펀드(3차)」 위탁운용사 선정계획 공고.pdf",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2026-02-23",
+    "evidence": "접수일시 ◦ 2026년 2월 23일"
+   }
+  ],
+  "tried": "2026-11-29",
+  "pages": 10
+ },
+ "한국성장금융-993": {
+  "source": "한국성장금융",
+  "title": "「K-방산수출펀드(1차)」 위탁운용사 선정계획 공고",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=993&tab=1",
+  "published": "2026-01-05",
+  "file": "K-방산수출펀드 공고문_vff.pdf",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2026-02-04",
+    "evidence": "접수일시 및 심사결과 발 표 ㅇ접수 : 2026년 2월 4일"
+   }
+  ],
+  "tried": "2026-11-29",
+  "pages": 9
+ },
+ "한국성장금융-983": {
+  "source": "한국성장금융",
+  "title": "「성장사다리펀드2」 2025년(2차년도(2차)) 위탁운용사 선정계획 공고",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=983&tab=1",
+  "published": "2025-11-17",
+  "file": "「성장사다리펀드2」 2025년(2차년도(2차)) 위탁운용사 선정계획 공고(안).pdf",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2025-12-03",
+    "evidence": "접수일시 ◦ 2025년 12월 3일"
+   }
+  ],
+  "tried": "2026-11-29",
+  "pages": 10
+ },
+ "한국성장금융-974": {
+  "source": "한국성장금융",
+  "title": "「K-콘텐츠·미디어 전략펀드 2호」 2025년 위탁운용사 선정계획 공고",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=974&tab=1",
+  "published": "2025-11-03",
+  "file": "(K-콘텐츠 미디어 전략펀드 2호) 2025년 위탁운용사 선정계획 공고.pdf",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2025-11-24",
+    "evidence": "접수일시 2025년 11월 24일"
+   }
+  ],
+  "tried": "2026-11-29",
+  "pages": 10
+ },
+ "한국성장금융-967": {
+  "source": "한국성장금융",
+  "title": "「IBK 혁신성장펀드 3호」일반매칭 위탁운용사 선정계획 공고",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=967&tab=1",
+  "published": "2025-10-13",
+  "file": "『IBK 혁신성장펀드 3호』 일반매칭 선정계획 공고_vf.pdf",
+  "status": "no_date",
+  "note": "",
+  "events": [],
+  "tried": "2026-11-29",
+  "pages": 13
+ },
+ "한국성장금융-966": {
+  "source": "한국성장금융",
+  "title": "「2025 IBK 혁신펀드」 위탁운용사 선정계획 공고",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=966&tab=1",
+  "published": "2025-10-13",
+  "file": "「2025 IBK 혁신펀드」위탁운용사 선정계획 공고_vf.pdf",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2025-10-27",
+    "evidence": "2025. 10. 27. 16:00 까지 제안서 접수"
+   }
+  ],
+  "tried": "2026-11-29",
+  "pages": 8
+ },
+ "한국성장금융-965": {
+  "source": "한국성장금융",
+  "title": "「지역활성화 투자 펀드」 2025년 위탁운용사 선정계획 재공고",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=965&tab=1",
+  "published": "2025-10-02",
+  "file": "지역활성화 투자 펀드 2025년 위탁운용사 선정계획 재공고.pdf",
+  "status": "no_date",
+  "note": "",
+  "events": [],
+  "tried": "2026-11-29",
+  "pages": 8
+ },
+ "한국성장금융-962": {
+  "source": "한국성장금융",
+  "title": "「하나기업성장펀드」 2025년 위탁운용사 선정계획 공고",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=962&tab=1",
+  "published": "2025-09-26",
+  "file": "[첨부] 「하나기업성장펀드(5차년도)」 2025년 위탁운용사 선정계획 공고.pdf",
+  "status": "no_date",
+  "note": "",
+  "events": [],
+  "tried": "2026-11-29",
+  "pages": 7
+ },
+ "한국성장금융-949": {
+  "source": "한국성장금융",
+  "title": "「기술혁신전문펀드(6호)」 위탁운용사 선정계획 공고",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=949&tab=1",
+  "published": "2025-07-25",
+  "file": "(붙임) 기술혁신전문펀드(6호) 위탁운용사 선정계획 공고.pdf",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2025-08-22",
+    "evidence": "‘25. 8. 22.(금) 제안서 접수"
+   }
+  ],
+  "tried": "2026-11-29",
+  "pages": 21
+ },
+ "한국성장금융-944": {
+  "source": "한국성장금융",
+  "title": "[재공고] 「성장사다리펀드2」 2024년(1차년도) 매칭(혁신성장)분야 위탁운용사 선정계획 공고",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=944&tab=1",
+  "published": "2025-07-16",
+  "file": "(첨부) (재공고) 「성장사다리펀드2(1차년도) 매칭(혁신성장)분야」 위탁운용사 선정계획 공고.pdf",
+  "status": "no_date",
+  "note": "",
+  "events": [],
+  "tried": "2026-11-29",
+  "pages": 7
+ },
+ "한국성장금융-943": {
+  "source": "한국성장금융",
+  "title": "「부산 미래산업 전환펀드 1호」 위탁운용사 선정계획 공고",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=943&tab=1",
+  "published": "2025-07-11",
+  "file": "[첨부] 부산 미래산업 전환펀드 1호 위탁운용사 선정계획 공고.pdf",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2025-08-08",
+    "evidence": "접수일시 ◦ 2025년 8월 8일"
+   }
+  ],
+  "tried": "2026-11-29",
+  "pages": 8
+ },
+ "한국성장금융-940": {
+  "source": "한국성장금융",
+  "title": "「성장사다리펀드2」 2025년(2차년도(1차)) 위탁운용사 선정계획 공고",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=940&tab=1",
+  "published": "2025-07-04",
+  "file": "「성장사다리펀드2」 2025년(2차년도(1차)) 위탁운용사 선정계획 공고(안).pdf",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2025-07-23",
+    "evidence": "접수일시 ◦ 2025년 7월 23일"
+   }
+  ],
+  "tried": "2026-11-29",
+  "pages": 9
+ },
+ "한국성장금융-930": {
+  "source": "한국성장금융",
+  "title": "「IBK 혁신성장펀드 3호」 혁신성장 매칭사업 위탁운용사 선정계획 공고",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=930&tab=1",
+  "published": "2025-06-11",
+  "file": "『IBK 혁신성장펀드 3호』 혁신성장 매칭사업 선정계획 공고_vf.pdf",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2025-12-31",
+    "evidence": "제안서접수상황,평가진행상황및외부사정등에의해변동될수있음 펀드 결성시한 ○ 2025년 12월 31일"
+   }
+  ],
+  "tried": "2026-11-29",
+  "pages": 7
+ },
+ "한국성장금융-925": {
+  "source": "한국성장금융",
+  "title": "「은행권 기후기술펀드 2호」 2025년 위탁운용사 선정계획 공고",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=925&tab=1",
+  "published": "2025-05-30",
+  "file": "「은행권 기후기술펀드 2호」 2025년 위탁운용사 선정계획 공고.pdf",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2025-06-25",
+    "evidence": "접수일시 ◦ 2025년 6월 25일"
+   }
+  ],
+  "tried": "2026-11-29",
+  "pages": 9
+ },
+ "한국성장금융-924": {
+  "source": "한국성장금융",
+  "title": "「지역활성화 투자 펀드」 2025년 위탁운용사 선정계획 공고",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=924&tab=1",
+  "published": "2025-05-30",
+  "file": "「지역활성화 투자 펀드」 2025년 위탁운용사 선정계획 공고.pdf",
+  "status": "no_date",
+  "note": "",
+  "events": [],
+  "tried": "2026-11-29",
+  "pages": 8
+ },
+ "신한자산운용-179": {
+  "source": "신한자산운용",
+  "title": "2025년 과학기술혁신펀드 출자사업 위탁운용사 지원 현황 공고",
+  "url": "https://www.shinhanfund.com/ko/pc/board/noticeView?no=179",
+  "published": "2025-05-27",
+  "file": "붙임. 2025년 과학기술혁신펀드 출자사업 위탁운용사 지원현황_게시용.pdf",
+  "status": "no_date",
+  "note": "",
+  "events": [],
+  "tried": "2026-11-29",
+  "pages": 2
+ },
+ "신한자산운용-178": {
+  "source": "신한자산운용",
+  "title": "원전산업성장펀드 자펀드 위탁운용사 선정계획 공고",
+  "url": "https://www.shinhanfund.com/ko/pc/board/noticeView?no=178",
+  "published": "2025-05-22",
+  "file": "붙임1. 원전산업성장펀드 2025년도 위탁운용사 선정계획 공고.hwp",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2025-06-05",
+    "evidence": "접수일시 ○ 2025년 6월 5일"
+   }
+  ],
+  "tried": "2026-11-29",
+  "pages": null
+ },
+ "신한자산운용-175": {
+  "source": "신한자산운용",
+  "title": "혁신성장펀드(혁신산업펀드) 2024년 2차 위탁운용사 선정 계획 재공고",
+  "url": "https://www.shinhanfund.com/ko/pc/board/noticeView?no=175",
+  "published": "2025-05-14",
+  "file": "붙임1. 혁신성장펀드(혁신산업펀드) 2024년 2차 위탁운용사 선정계획 (재)공고.hwp",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2025-05-29",
+    "evidence": "접수일시 ○ 2025년 5월 29일"
+   }
+  ],
+  "tried": "2026-11-29",
+  "pages": null
+ },
+ "한국성장금융-914": {
+  "source": "한국성장금융",
+  "title": "「반도체생태계펀드(일반,재정)」 2025년 위탁운용사 선정계획 공고",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=914&tab=1",
+  "published": "2025-05-13",
+  "file": "붙임2. 반도체생태계펀드(재정) 2025년 위탁운용사 선정계획 공고.hwp",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2025-05-30",
+    "evidence": "접수일시 ○ 2025년 5월 30일"
+   }
+  ],
+  "tried": "2026-11-29",
+  "pages": null
+ },
+ "신한자산운용-174": {
+  "source": "신한자산운용",
+  "title": "과학기술혁신펀드 2025년 위탁운용사 선정계획 공고",
+  "url": "https://www.shinhanfund.com/ko/pc/board/noticeView?no=174",
+  "published": "2025-05-12",
+  "file": "붙임1. 2025년 과학기술혁신펀드 위탁운용사 선정 공고문_게시용.hwp",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2025-05-26",
+    "evidence": "접수일시 ○ 2025년 5월 26일"
+   }
+  ],
+  "tried": "2026-11-29",
+  "pages": null
+ },
+ "한국성장금융-907": {
+  "source": "한국성장금융",
+  "title": "[재공고]「K-콘텐츠 미디어 전략펀드」(콘텐츠IP확보 분야) 위탁운용사 선정계획 공고",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=907&tab=1",
+  "published": "2025-05-02",
+  "file": "(250502) 2025년도 K-콘텐츠미디어전략펀드 콘텐츠IP확보 분야 재공고문_vF.pdf",
+  "status": "download_failed",
+  "note": "ConnectionError",
+  "events": [],
+  "tried": "2026-11-29"
+ },
+ "신한자산운용-171": {
+  "source": "신한자산운용",
+  "title": "혁신성장펀드(혁신산업펀드) 2025년 출자사업 위탁운용사 지원 현황 공고",
+  "url": "https://www.shinhanfund.com/ko/pc/board/noticeView?no=171",
+  "published": "2025-04-14",
+  "file": "2025년 혁신성장펀드(혁신산업펀드) 출자사업 위탁운용사 지원현황_게시용.hwp",
+  "status": "download_failed",
+  "note": "ConnectionError",
+  "events": [],
+  "tried": "2026-11-29"
+ },
+ "신한자산운용-169": {
+  "source": "신한자산운용",
+  "title": "혁신성장펀드(혁신산업펀드) 2025년 위탁운용사 선정계획 공고(산업은행)",
+  "url": "https://www.shinhanfund.com/ko/pc/board/noticeView?no=169",
+  "published": "2025-03-31",
+  "file": "붙임2. 혁신성장펀드(혁신산업펀드) 2025년 위탁운용사 선정계획 공고.hwp",
+  "status": "download_failed",
+  "note": "ConnectionError",
+  "events": [],
+  "tried": "2026-11-29"
+ },
+ "신한자산운용-168": {
+  "source": "신한자산운용",
+  "title": "혁신성장펀드(혁신산업펀드) 2025년 위탁운용사 선정계획 공고(신한자산운용)",
+  "url": "https://www.shinhanfund.com/ko/pc/board/noticeView?no=168",
+  "published": "2025-03-31",
+  "file": "붙임2. 혁신성장펀드(혁신산업펀드) 2025년 위탁운용사 선정계획 공고.hwp",
+  "status": "download_failed",
+  "note": "ConnectionError",
+  "events": [],
+  "tried": "2026-11-29"
+ },
+ "한국성장금융-888": {
+  "source": "한국성장금융",
+  "title": "「K-콘텐츠 미디어 전략펀드」 위탁운용사 선정계획 공고",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=888&tab=1",
+  "published": "2025-02-12",
+  "file": "(250212) 2025년 K-콘텐츠미디어전략펀드 공고문_최종.pdf",
+  "status": "download_failed",
+  "note": "ConnectionError",
+  "events": [],
+  "tried": "2026-11-29"
+ },
+ "한국성장금융-886": {
+  "source": "한국성장금융",
+  "title": "[재공고] 「IBK 성장 M&A펀드(2차)」 위탁운용사 선정계획 공고",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=886&tab=1",
+  "published": "2025-02-07",
+  "file": "(재공고)「IBK 성장 M&A펀드(2차)」 위탁운용사 선정계획 공고.pdf",
+  "status": "download_failed",
+  "note": "ConnectionError",
+  "events": [],
+  "tried": "2026-11-29"
+ },
+ "한국성장금융-878": {
+  "source": "한국성장금융",
+  "title": "[재공고] 「성장사다리펀드2-딥테크 분야」 위탁운용사 선정계획 공고",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=878&tab=1",
+  "published": "2024-12-31",
+  "file": "(재공고) 「성장사다리펀드2」 2024년도 위탁운용사 선정계획 공고.pdf",
+  "status": "download_failed",
+  "note": "ConnectionError",
+  "events": [],
+  "tried": "2026-11-29"
+ },
+ "한국성장금융-860": {
+  "source": "한국성장금융",
+  "title": "「2024 IBK 혁신펀드」 위탁운용사 선정계획 공고",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=860&tab=1",
+  "published": "2024-11-11",
+  "file": "「2024 IBK 혁신펀드」 위탁운용사 선정계획 공고.pdf",
+  "status": "download_failed",
+  "note": "ConnectionError",
+  "events": [],
+  "tried": "2026-11-29"
+ },
+ "한국성장금융-859": {
+  "source": "한국성장금융",
+  "title": "「성장사다리펀드2」 위탁운용사 선정계획 공고",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=859&tab=1",
+  "published": "2024-11-05",
+  "file": "「성장사다리펀드2」 위탁운용사 선정계획 공고.pdf",
+  "status": "download_failed",
+  "note": "ConnectionError",
+  "events": [],
+  "tried": "2026-11-29"
+ },
+ "한국성장금융-856": {
+  "source": "한국성장금융",
+  "title": "「방산기술혁신 펀드(3차)」 위탁운용사 선정계획 공고",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=856&tab=1",
+  "published": "2024-10-23",
+  "file": "「 방산기술혁신 펀드(3차)」 위탁운용사 선정계획 공고.pdf",
+  "status": "download_failed",
+  "note": "ConnectionError",
+  "events": [],
+  "tried": "2026-11-29"
+ },
+ "한국성장금융-855": {
+  "source": "한국성장금융",
+  "title": "「IBK 성장 M&A펀드(2차)」 위탁운용사 선정계획 공고",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=855&tab=1",
+  "published": "2024-10-22",
+  "file": "「IBK 성장 M&A펀드(2차)」 2024년도 위탁운용사 선정계획 공고.pdf",
+  "status": "download_failed",
+  "note": "ConnectionError",
+  "events": [],
+  "tried": "2026-11-29"
+ },
+ "한국성장금융-851": {
+  "source": "한국성장금융",
+  "title": "「하나기업성장펀드」 2024년 위탁운용사 선정계획 공고",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=851&tab=1",
+  "published": "2024-09-23",
+  "file": "「하나기업성장펀드(4차년도)」 2024년 위탁운용사 선정계획 공고.pdf",
+  "status": "download_failed",
+  "note": "ConnectionError",
+  "events": [],
+  "tried": "2026-11-29"
+ },
+ "한국성장금융-850": {
+  "source": "한국성장금융",
+  "title": "「IBK 혁신성장펀드 2호」 2024년 매칭사업 위탁운용사 선정계획 공고",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=850&tab=1",
+  "published": "2024-09-20",
+  "file": "IBK 혁신성장펀드 2호 24년 매칭사업 선정계획 공고_vFF.pdf",
+  "status": "download_failed",
+  "note": "ConnectionError",
+  "events": [],
+  "tried": "2026-11-29"
+ },
+ "한국성장금융-840": {
+  "source": "한국성장금융",
+  "title": "「은행권 기후기술펀드」 2024년 위탁운용사 선정계획 공고",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=840&tab=1",
+  "published": "2024-07-15",
+  "file": "성장금융 은행권 기후기술펀드 공고문.pdf",
+  "status": "download_failed",
+  "note": "ConnectionError",
+  "events": [],
+  "tried": "2026-11-29"
+ },
+ "한국성장금융-828": {
+  "source": "한국성장금융",
+  "title": "「지역활성화 투자 펀드」 종합안내 게시",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=828&tab=1",
+  "published": "2024-06-12",
+  "file": "지역활성화 투자 펀드 종합안내.pdf",
+  "status": "download_failed",
+  "note": "ConnectionError",
+  "events": [],
+  "tried": "2026-11-29"
+ },
+ "한국성장금융-822": {
+  "source": "한국성장금융",
+  "title": "「기술혁신전문펀드 5호(첨단민군협력, 지역산업활력)」 2024년 위탁운용사 선정계획 공고",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=822&tab=1",
+  "published": "2024-05-31",
+  "file": "(붙임1) 「기술혁신전문펀드 5호(첨단민군협력)」 2024년 위탁운용사 선정계획 공고.pdf",
+  "status": "download_failed",
+  "note": "ConnectionError",
+  "events": [],
+  "tried": "2026-11-29"
+ },
+ "한국성장금융-817": {
+  "source": "한국성장금융",
+  "title": "「혁신성장펀드(성장지원펀드)」 2024년 2차 위탁운용사 선정계획 공고",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=817&tab=1",
+  "published": "2024-05-30",
+  "file": "혁신성장펀드(성장지원펀드) 2024년 2차 위탁운용사 선정계획 공고_최종.pdf",
+  "status": "download_failed",
+  "note": "ConnectionError",
+  "events": [],
+  "tried": "2026-11-29"
+ },
+ "한국성장금융-815": {
+  "source": "한국성장금융",
+  "title": "「제3차 중견기업 혁신펀드」 위탁운용사 선정계획 공고",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=815&tab=1",
+  "published": "2024-05-27",
+  "file": "「제3차 중견기업 혁신펀드」위탁운용사 선정계획 공고문_vf.pdf",
+  "status": "download_failed",
+  "note": "ConnectionError",
+  "events": [],
+  "tried": "2026-11-29"
+ },
+ "한국성장금융-807": {
+  "source": "한국성장금융",
+  "title": "「은행권 중견기업 밸류업펀드」 위탁운용사 선정계획 공고",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=807&tab=1",
+  "published": "2024-05-08",
+  "file": "「은행권 중견기업 밸류업펀드」 위탁운용사 선정계획 공고.pdf",
+  "status": "download_failed",
+  "note": "ConnectionError",
+  "events": [],
+  "tried": "2026-11-29"
+ },
+ "한국성장금융-805": {
+  "source": "한국성장금융",
+  "title": "「기술혁신전문펀드 5호(AI 기반 신산업, CVC스케일업)」 2024년 위탁운용사 선정계획 공고",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=805&tab=1",
+  "published": "2024-05-03",
+  "file": "「기술혁신전문펀드(5호)」 2024년 위탁운용사 선정계획 공고.pdf",
+  "status": "download_failed",
+  "note": "ConnectionError",
+  "events": [],
+  "tried": "2026-11-29"
+ },
+ "한국성장금융-802": {
+  "source": "한국성장금융",
+  "title": "「반도체 생태계펀드」 2차년도 위탁운용사 선정계획 공고",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=802&tab=1",
+  "published": "2024-04-26",
+  "file": "붙임. 「반도체 생태계펀드」 2차년도 위탁운용사 선정계획 공고.pdf",
+  "status": "download_failed",
+  "note": "ConnectionError",
+  "events": [],
+  "tried": "2026-11-29"
+ },
+ "한국성장금융-801": {
+  "source": "한국성장금융",
+  "title": "「혁신성장펀드(성장지원펀드)」 2024년 1차 위탁운용사 선정계획 공고",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=801&tab=1",
+  "published": "2024-04-18",
+  "file": "붙임1. 혁신성장펀드(성장지원펀드) 2024년 1차 위탁운용사 선정계획 공고.pdf",
+  "status": "download_failed",
+  "note": "ConnectionError",
+  "events": [],
+  "tried": "2026-11-29"
+ },
+ "신한자산운용-155": {
+  "source": "신한자산운용",
+  "title": "혁신성장펀드(혁신산업펀드) 2024년 1차 위탁운용사 선정계획 공고(신한자산운용 주관)",
+  "url": "https://www.shinhanfund.com/ko/pc/board/noticeView?no=155",
+  "published": "2024-04-18",
+  "file": "붙임1. 혁신성장펀드(혁신산업펀드) 2024년 1차 위탁운용사 선정계획 공고.pdf",
+  "status": "download_failed",
+  "note": "ConnectionError",
+  "events": [],
+  "tried": "2026-11-29"
+ },
+ "신한자산운용-154": {
+  "source": "신한자산운용",
+  "title": "혁신성장펀드(혁신산업펀드) 2024년 1차 위탁운용사 선정계획 공고(산업은행 주관)",
+  "url": "https://www.shinhanfund.com/ko/pc/board/noticeView?no=154",
+  "published": "2024-04-18",
+  "file": "붙임1. 혁신성장펀드(혁신산업펀드) 2024년 1차 위탁운용사 선정계획 공고.pdf",
+  "status": "download_failed",
+  "note": "ConnectionError",
+  "events": [],
+  "tried": "2026-11-29"
+ },
+ "한국성장금융-786": {
+  "source": "한국성장금융",
+  "title": "「IBK 성장 M&A펀드(1차, 프로젝트펀드)」 위탁운용사 선정계획 공고",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=786&tab=1",
+  "published": "2024-02-02",
+  "file": "「IBK 성장 M&A펀드(1차_프로젝트펀드)」 위탁운용사 선정계획 공고.pdf",
+  "status": "download_failed",
+  "note": "ConnectionError",
+  "events": [],
+  "tried": "2026-11-29"
+ },
+ "한국성장금융-781": {
+  "source": "한국성장금융",
+  "title": "「핀테크혁신펀드(5차)」 위탁운용사 선정계획 공고",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=781&tab=1",
+  "published": "2024-01-24",
+  "file": "핀테크혁신펀드(5차) 위탁운용사 선정계획 공고문.pdf",
+  "status": "download_failed",
+  "note": "ConnectionError",
+  "events": [],
+  "tried": "2026-11-29"
+ },
+ "한국성장금융-779": {
+  "source": "한국성장금융",
+  "title": "「지역활성화 투자 펀드」 2024년 위탁운용사 선정계획 공고",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=779&tab=1",
+  "published": "2024-01-16",
+  "file": "지역활성화 투자 펀드 2024년 위탁운용사 선정계획 공고.pdf",
+  "status": "download_failed",
+  "note": "ConnectionError",
+  "events": [],
+  "tried": "2026-11-29"
+ },
+ "한국성장금융-777": {
+  "source": "한국성장금융",
+  "title": "[재공고]「제1차 중견기업 혁신펀드」 위탁운용사 선정계획 공고",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=777&tab=1",
+  "published": "2024-01-09",
+  "file": "「제1차 중견기업 혁신펀드」위탁운용사 선정계획 재공고.pdf",
+  "status": "download_failed",
+  "note": "ConnectionError",
+  "events": [],
+  "tried": "2026-11-29"
  }
 }
