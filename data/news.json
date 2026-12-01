@@ -430,6 +430,16 @@
   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9PRlFTUElhUEJUQmgyT0dkVXFrRXRDX3JPRVF4cDZTLWV2eDNmMnJoUlk3SWp2WWs2YTIwS3d1dWFxdE50RVFiSmswOHI2Nmc?oc=5"
  },
  {
+  "id": "a07db7157164",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "출자·LP",
+  "outlet": "IndexBox",
+  "title": "남아공 3분기 GDP 0.4% 성장…금융·무역이 광업 부진 상쇄 - 뉴스 및 통계",
+  "published": "2026-12-01",
+  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORk9yRUVMbURGYWV2REZBS29QRzFBOFVEREUtcE05aHZCendUNW9NVU1ZR2dORWZkVklTOWZjcnd5Tk8tam1kT05Gb25jZEVhSUpoMXNWcERzVFZraEFQWnRPRV9ONlJ1dkcya21rV2JKaFp3N04xTEl1bmloZ21uNHdneU0zWHpBc1NfNmRB?oc=5"
+ },
+ {
   "id": "984bc21175cf",
   "source": "뉴스",
   "kind": "article",
@@ -660,6 +670,16 @@
   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBwM3lCaElXUHgwRldnbEVFMm94a1A3dExWSHpYbmw2bHRnb3VPdHhnZndCSXU0bDc1aUlwVUFkWFNLY0tPZnRoUkRhUWl1Tzg?oc=5"
  },
  {
+  "id": "66054ddc72e4",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "벤처기업",
+  "outlet": "더벨",
+  "title": "미래에셋증권, 발행어음으로 블래스트 투자 저울질",
+  "published": "2026-12-01",
+  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNckpOQXJMVXpTT09PNnpDLXZCdnNEUXloTDY2RlEtUHM0emFqOTRSMkNmRjVUa2diRlk0UnFNMC1jWkkxN2hPekpYVVhYYlZFLUhPMVI2VF9pOUc3OWpkTlpXVU9vVFkwSmxmNFJzUXJ2dlc2Qy1wVVpJSUpLazcwOC1Jb0NmWE56?oc=5"
+ },
+ {
   "id": "656caa6b8921",
   "source": "뉴스",
   "kind": "article",
@@ -738,6 +758,36 @@
   "title": "삼성전기, 멕시코 공장 가동 임박 '대여금 45% 집행'",
   "published": "2026-12-01",
   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNV0NJTEFWZ1llNDMyMHhoX2Y4c3ZSeEFqVHBFTGpoY2E4ek1DajhtQ3daUHk0c3dWYXZoM1hIMHRfQTFhdy1PZFBqRDFZenBXVzBCZ29xUjU1TFpVbUFKLWg1WGd4SG5UcVB3WGZVd0EwVXFwMlRvd0dUc0lpWUk2N0owQTA1TnY3?oc=5"
+ },
+ {
+  "id": "5193769c61df",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "벤처기업",
+  "outlet": "https://press.theleader.kr/",
+  "title": "네오로드, 광반응 자가발열 친환경 액상제설제로 프리시드 투자 유치",
+  "published": "2026-12-01",
+  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA2Z1BOQTNUMEFHSkRtb3VqX1RSUzBkOEhrZkpHZDVKOVByUHdEd1VKT2xyakR5TGhtazJlNzBkT0xQSDdrTVI5cWZTcjMzSjRxdzI3SkQtZFI0YmNwS1U4?oc=5"
+ },
+ {
+  "id": "50e40bddef84",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "벤처기업",
+  "outlet": "충청도민일보",
+  "title": "창업부터 투자유치까지…대전 유성구, 스타트업 성장 지원 총력",
+  "published": "2026-12-01",
+  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBicU14a0FMSHhzSlY1bEpFempfS2N5OVphcDZZUnZOVGZsekhtUnhTTk5Sc1dvS3FPZ3NvX1VZVDllekNJU0FoV25aeVdMNmRzTFVDbWNXZm0yMV9yWXE0VmJkS0xfS2ZRQU5MOQ?oc=5"
+ },
+ {
+  "id": "4d411fed9fc2",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "벤처기업",
+  "outlet": "더벨",
+  "title": "[News Briefing] 에스비비테크, LG화학 손잡고…무게 3분의 1 '초경량 감속기' 개발",
+  "published": "2026-12-01",
+  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOU2hsR0E2bFVydFpKWGFwQVowNU9qZm9handkVjgtcmZ3NktiVFlLcXFZN2h6ZVA0b21QZ0dZbnFUci16ZnVBTkxYWU1jMFpwU25vc3U3YjZSOU1MLUVkVFozRnZ0THRXXzUzWkxZQnE3R05zVEY3QVdrei1yOENLb1lYQW9LRjVM?oc=5"
  },
  {
   "id": "49f955a36821",
@@ -3938,6 +3988,16 @@
   "title": "이모션글로벌, ‘2026 대한민국 일·생활 균형 우수기업’ 선정",
   "published": "2026-11-27",
   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBSbXhlb1ZpUEgzTkxMa2hoUTR3WVd2TlJEYVU5a09CMWd2QW04YnR0WXgwNS1DdWNMVzlMVU9WNnVGNmllNnNrdHI2UnVmZDQ?oc=5"
+ },
+ {
+  "id": "6b7f12965729",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "더벨",
+  "title": "[인사이드 헤지펀드] 포스트운용, NPL 정상화 3호 증액 마무리",
+  "published": "2026-11-27",
+  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbG5hNE4xN3dLRnFBS2Q1ek5JX2N4T0pvYjBackk5NUpoOE9OUGxqMHFIbVA3V0JQdzF5U0k1QWg0TGJHMlVoZWcwdzNtdnRveEZtYUNUUk9nXzlxcFRmeV80UHZyTzhLTkdXQjROOWNtWkE2V3VkcXZjVkdndXZpRnNBQVpnTmhEM1E?oc=5"
  },
  {
   "id": "654635a6bf71",
