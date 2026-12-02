@@ -4227,5 +4227,95 @@
   "note": "ConnectionError",
   "events": [],
   "tried": "2026-11-30"
+ },
+ "중소기업중앙회-150345": {
+  "source": "중소기업중앙회",
+  "title": "중소기업중앙회(노란우산) 국내 블라인드 PE∙VC펀드 모집 공고",
+  "url": "https://www.kbiz.or.kr/ko/contents/bbs/view.do?seq=150345&mnSeq=211",
+  "published": "2021-07-01",
+  "status": "no_pdf",
+  "events": [],
+  "tried": "2026-12-02"
+ },
+ "중소기업중앙회-148249": {
+  "source": "중소기업중앙회",
+  "title": "중소기업중앙회(노란우산공제) 국내 PE∙VC펀드 모집 공고",
+  "url": "https://www.kbiz.or.kr/ko/contents/bbs/view.do?seq=148249&mnSeq=211",
+  "published": "2020-07-30",
+  "status": "no_pdf",
+  "events": [],
+  "tried": "2026-12-02"
+ },
+ "중소기업중앙회-163452": {
+  "source": "중소기업중앙회",
+  "title": "2026년도 중소기업중앙회 국내 블라인드 펀드 선정 공고",
+  "url": "https://www.kbiz.or.kr/ko/contents/bbs/view.do?seq=163452&mnSeq=211",
+  "published": "2026-07-10",
+  "file": "1-(제안요청서) 『2026년 국내 블라인드 펀드 공모』.hwp",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2026-07-31",
+    "evidence": "접수마감 : ’26년 7월 31일"
+   }
+  ],
+  "tried": "2026-12-02",
+  "pages": null
+ },
+ "중소기업중앙회-162953": {
+  "source": "중소기업중앙회",
+  "title": "2026년도 중소기업중앙회 국내 블라인드 VC펀드 선정 공고",
+  "url": "https://www.kbiz.or.kr/ko/contents/bbs/view.do?seq=162953&mnSeq=211",
+  "published": "2026-05-15",
+  "file": "1-(선정계획) 『2026년 국내 블라인드 VC 펀드 공모』_최종.hwp",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2026-06-05",
+    "evidence": "접수마감 : ’26년 6월 5일"
+   }
+  ],
+  "tried": "2026-12-02",
+  "pages": null
+ },
+ "중소기업중앙회-154853": {
+  "source": "중소기업중앙회",
+  "title": "2023년 중소기업중앙회(노란우산) 국내 블라인드 VC펀드 모집 공고",
+  "url": "https://www.kbiz.or.kr/ko/contents/bbs/view.do?seq=154853&mnSeq=211",
+  "published": "2023-07-06",
+  "file": "2023년도 국내블라인드 VC펀드 공모 공고문.pdf",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2023-07-27",
+    "evidence": "’23. 7. 27(목) 제안서 접수 마감"
+   }
+  ],
+  "tried": "2026-12-02",
+  "pages": 2
+ },
+ "중소기업중앙회-152452": {
+  "source": "중소기업중앙회",
+  "title": "2022년 중소기업중앙회(노란우산) 국내 블라인드 VC펀드 모집 공고",
+  "url": "https://www.kbiz.or.kr/ko/contents/bbs/view.do?seq=152452&mnSeq=211",
+  "published": "2022-06-20",
+  "file": "2022년도국내블라인드VC펀드공모계획(공고문).pdf",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2022-07-06",
+    "evidence": "’22. 7. 6(수) 제안서 접수 마감"
+   }
+  ],
+  "tried": "2026-12-02",
+  "pages": 2
  }
 }

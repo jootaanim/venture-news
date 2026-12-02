@@ -8,7 +8,7 @@
 ## 폴더
 | 위치 | 내용 |
 |---|---|
-| `scripts/collect_*.py` | 기관별 수집기. 결과는 `data/<이름>.json` |
+| `scripts/collect_*.py` | 기관별 수집기(17개). 결과는 `data/<이름>.json` |
 | `scripts/collect_news.py` | 언론사 RSS 뉴스 → `data/news.json` |
 | `scripts/extract_dates.py` | 공고 첨부파일(PDF·HWP·HWPX·DOCX·DOC)에서 접수마감 등 일정 추출 → `data/events.json` |
 | `scripts/build_site.py` | `site/template.html`에 자료를 넣어 `site/index.html` 생성 |
@@ -39,6 +39,7 @@
 | 신한벤처투자 | shinhanvc | 신벤 | 중간 인증서 certs/sectigo_*.pem (2027-06 만료 예정) |
 | 우리자산운용 | wooriam | 우리자산 | |
 | 키움인베스트먼트 | kiwoom | 키움인베 | |
+| 중소기업중앙회 | kbiz | 중기중앙회 | 노란우산 VC·PE∙VC 블라인드 펀드 공고. 입찰·사업공고 게시판(mnSeq=211)을 제목 검색 후 VC 펀드만 남김. 2024·2025년 VC 공고는 이 게시판에 없음 |
 | 우정사업본부 | koreapost | 우정 | 수집하지 않고 안내 링크만(사이트 TLS가 약한 암호만 지원, 사용자 결정) |
 
 추가하지 않은 기관: IBK자산운용, NH벤처투자, NH농협은행, 농협중앙회(공개 출자사업 공고를 찾지 못함).

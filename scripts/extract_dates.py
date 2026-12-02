@@ -397,6 +397,7 @@ def main():
     ap.add_argument("--redo", action="store_true", help="이미 처리한 공고도 다시 처리")
     ap.add_argument("--redo-status", default="", help="이 상태(쉼표로 여러 개)로 기록된 공고만 다시 처리. 예: no_date,parse_failed")
     ap.add_argument("--skip-source", default="", help="이번에 건너뛸 기관(쉼표로 여러 개)")
+    ap.add_argument("--only-source", default="", help="이번에 처리할 기관만(쉼표로 여러 개)")
     args = ap.parse_args()
 
     records = load()
@@ -409,6 +410,9 @@ def main():
                 continue
             key = f'{it["source"]}-{it["id"]}'
             old = records.get(key)
+            only = set(filter(None, args.only_source.split(",")))
+            if only and it["source"] not in only:
+                continue
             if it["source"] in set(filter(None, args.skip_source.split(","))):
                 continue
             redo_this = args.redo or (old and old["status"] in set(filter(None, args.redo_status.split(","))))
