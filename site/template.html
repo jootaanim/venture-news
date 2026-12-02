@@ -25,18 +25,39 @@
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Pretendard","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",-apple-system,BlinkMacSystemFont,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
 .wrap{max-width:1200px;margin:0 auto;padding:0 max(20px,env(safe-area-inset-left,0px))}
-.nav{position:sticky;top:0;z-index:20;height:52px;background:var(--nav);border-bottom:1px solid var(--line)}
-.nav .wrap{height:52px;display:flex;align-items:center;justify-content:space-between;gap:12px}
-.nav b{font-size:15px;font-weight:800;letter-spacing:.02em;white-space:nowrap}
+/* 맨 위 검은 띠(갱신 안내) - 29CM의 상단 공지 띠처럼 */
+.topbar{background:var(--ink);color:var(--bg);font-size:12px;letter-spacing:.02em}
+.topbar .wrap{height:34px;display:flex;align-items:center;justify-content:center;gap:10px;white-space:nowrap;overflow:hidden}
+.topbar i{font-style:normal;color:var(--accent);font-weight:700}
+.nav{position:sticky;top:0;z-index:20;height:60px;background:var(--nav);border-bottom:1px solid var(--ink)}
+.nav .wrap{height:60px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.nav b{font-size:19px;font-weight:800;letter-spacing:-.02em;white-space:nowrap}
+.nav b em{font-style:normal;font-weight:800;letter-spacing:.04em;margin-left:6px;font-size:13px;vertical-align:2px}
 .brand{display:flex;align-items:baseline;gap:10px;min-width:0}
 .upd{font-size:11px;color:var(--mute);white-space:nowrap}
-.hero{padding-top:36px;padding-bottom:8px}
-.hero h1{margin:0;font-size:clamp(28px,4.4vw,40px);line-height:1.25;font-weight:700;letter-spacing:-.01em;word-break:keep-all;text-wrap:balance}
-.hero p{margin:10px 0 0;font-size:14px;line-height:1.55;color:var(--mute);max-width:640px;word-break:keep-all}
-.subnav{display:flex;flex-wrap:wrap;gap:6px 22px;margin:22px 0 0;padding:14px 0 16px;border-top:1px solid var(--line)}
-.subnav a{font-size:16px;font-weight:800;color:var(--ink);letter-spacing:.01em}
+.nav .links{display:flex;gap:22px}
+.nav .links a{font-size:14px;font-weight:700;letter-spacing:.01em}
+.nav .links a:hover{text-decoration:none;color:var(--accent)}
+.eyebrow{display:block;font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--mute);margin-bottom:8px}
+.hero{padding-top:52px;padding-bottom:8px}
+.hero h1{margin:0;font-size:clamp(34px,5.6vw,60px);line-height:1.15;font-weight:800;letter-spacing:-.035em;word-break:keep-all;text-wrap:balance}
+.hero h1 span{color:var(--accent)}
+.hero p{margin:16px 0 0;font-size:15px;line-height:1.6;color:var(--mute);max-width:640px;word-break:keep-all}
+/* 숫자 띠: 큰 굵은 숫자 + 작은 설명 */
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin:34px 0 0;border-top:2px solid var(--ink);border-bottom:1px solid var(--line)}
+.stat{padding:16px 16px 18px;border-left:1px solid var(--line);min-width:0;background:none;border-top:0;border-right:0;border-bottom:0;text-align:left;color:inherit;font:inherit}
+.stat:first-child{border-left:0;padding-left:0}
+.stat b{display:block;font-size:clamp(28px,3.6vw,40px);font-weight:800;letter-spacing:-.03em;line-height:1.1;font-variant-numeric:tabular-nums}
+.stat span{display:block;margin-top:6px;font-size:13px;color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+button.stat{cursor:pointer}button.stat:hover b{color:var(--accent)}
+.stat.hot b{color:var(--accent)}
+.subnav{display:flex;flex-wrap:wrap;gap:6px 26px;margin:0;padding:18px 0 20px}
+.subnav a{font-size:17px;font-weight:800;color:var(--ink);letter-spacing:-.01em}
 .subnav a:hover{text-decoration:none;color:var(--accent)}
-@media (max-width:560px){.nav .meta{display:none}.hero{padding-top:26px}}
+@media (min-width:900px){.subnav{display:none}}
+@media (max-width:899px){.nav .links{display:none}}
+@media (max-width:760px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.stat:nth-child(3){border-left:0;padding-left:0}.stat:nth-child(n+3){border-top:1px solid var(--line)}}
+@media (max-width:560px){.nav .meta{display:none}.hero{padding-top:30px}.topbar .wrap{justify-content:flex-start}}
 .meta{font-size:13px;color:var(--mute)}
 /* 한 열로 쌓는 카드: 출자사업 → 달력 → (날짜 클릭 시) 공고문 → 뉴스전체 → 최근 소식 */
 .stack{display:flex;flex-direction:column;gap:20px}
@@ -44,8 +65,8 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Pretendard","
 /* 데스크탑·폴더블 펼친 화면(너비 640px 이상): 왼쪽 출자사업 묶음, 오른쪽 뉴스 묶음. 일반 스마트폰(640px 미만)은 한 열 */
 @media (min-width:640px){.stack{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;align-items:start}}
 @media (min-width:1024px){.stack{gap:32px}}
-.card{background:var(--card);border-top:4px solid var(--rule);border-radius:0;padding:18px 0 26px;min-width:0}
-.card h2{font-size:22px;line-height:1.36;margin:0;color:var(--ink);font-weight:700}
+.card{background:var(--card);border-top:3px solid var(--rule);border-radius:0;padding:22px 0 28px;min-width:0}
+.card h2{font-size:26px;line-height:1.3;margin:0;color:var(--ink);font-weight:800;letter-spacing:-.025em}
 /* 두 묶음 구분: 출자사업 묶음은 흰 면, 뉴스 묶음은 연회색 면(#f7f7f7) */
 .card.tone-a{--card:#fff}
 .card.tone-b{--card:#f7f7f7;padding-left:20px;padding-right:20px}
@@ -72,13 +93,16 @@ button.chip.on{background:var(--chip-on);color:var(--chip-on-ink);border-color:v
 .head button{flex:none;white-space:nowrap}
 #dh{font-size:17px}
 #dclear{padding:0 10px;font-size:13px}
-.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:4px}
-.dow{font-size:12px;font-weight:700;color:var(--mute);text-align:center;padding:4px 0}
-.day{min-height:72px;background:var(--cell);border-radius:2px;padding:5px 6px;font-size:12px;cursor:default;overflow:hidden}
+/* 달력: 가는 선으로 나눈 흰 칸(1px 간격에 선 색이 비친다) */
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:1px;background:var(--line);border-top:1px solid var(--ink);border-bottom:1px solid var(--line)}
+.dow{font-size:11px;font-weight:700;letter-spacing:.08em;color:var(--mute);text-align:center;padding:8px 0;background:var(--card)}
+.dow:first-child{color:var(--accent)}
+.day{min-height:76px;background:var(--card);border-radius:0;padding:6px 6px;font-size:12px;cursor:default;overflow:hidden}
+.day>b{font-weight:700}
 .day.has{cursor:pointer}
-.day.has:hover{box-shadow:inset 0 0 0 1px var(--ink)}
-.day.sel{outline:2px solid var(--ink);outline-offset:-2px;background:var(--bg)}
-.day.out{background:transparent}
+.day.has:hover{background:var(--cell)}
+.day.sel{outline:2px solid var(--ink);outline-offset:-2px;background:var(--cell)}
+.day.out{background:var(--cell)}
 /* 오늘: 날짜 숫자를 포인트색 면으로, 칸 테두리도 포인트색 */
 .day.today{box-shadow:inset 0 0 0 2px var(--accent)}
 .day.today>b{display:inline-block;background:var(--accent);color:var(--bg);padding:0 6px;border-radius:2px;line-height:1.5}
@@ -109,15 +133,22 @@ button.chip.on{background:var(--chip-on);color:var(--chip-on-ink);border-color:v
 }
 .lb{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis}
 .n{flex:none;font-weight:700}
-ul.list{list-style:none;margin:0;padding:0}
-ul.list li{padding:14px 0;border-top:1px solid var(--line)}
-ul.list li:first-child{border-top:0;padding-top:4px}
-ul.list li a{font-weight:600;line-height:1.4}
-.tag{display:inline-block;font-size:12px;padding:1px 8px;border-radius:2px;background:var(--tag);color:var(--mute);margin:0 4px 4px 0}
-.card.tone-b .tag{background:#fff}
-@media (prefers-color-scheme:dark){.card.tone-b .tag{background:#000}}
-.tag.pri{background:transparent;color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent);font-weight:700}
-.tag.ev{background:rgba(var(--c),var(--a));color:var(--t);font-weight:700}
+ul.list{list-style:none;margin:0;padding:0;counter-reset:n}
+ul.list li{padding:16px 0;border-top:1px solid var(--line)}
+ul.list li:first-child{border-top:1px solid var(--ink)}
+ul.list li a{font-weight:700;line-height:1.45;letter-spacing:-.01em;word-break:keep-all}
+/* 최근 소식: 29CM 랭킹처럼 왼쪽에 큰 번호 */
+#list li{counter-increment:n;display:grid;grid-template-columns:38px minmax(0,1fr);column-gap:8px}
+#list li::before{content:counter(n,decimal-leading-zero);grid-row:1 / span 2;font-size:18px;font-weight:800;letter-spacing:-.02em;line-height:1.3;font-variant-numeric:tabular-nums}
+#list li:nth-child(-n+3)::before{color:var(--accent)}
+#list li.meta::before{content:none}
+#list li>div{grid-column:2}
+/* 태그는 상자 대신 굵은 작은 글자로(29CM 상품 정보처럼) */
+.tags{display:flex;flex-wrap:wrap;align-items:center;gap:2px 0;margin-bottom:4px}
+.tag{display:inline-block;font-size:12px;font-weight:700;padding:0;border-radius:0;background:none;color:var(--ink);margin:0 10px 4px 0;letter-spacing:.01em}
+.tag+.tag{color:var(--mute);font-weight:600}
+.tag.pri{color:var(--accent);font-weight:800}
+.tag.ev{background:rgba(var(--c),var(--a));color:var(--t);font-weight:800;padding:1px 7px}
 a{color:var(--ink);text-decoration:none}a:hover{text-decoration:underline}
 .more{width:100%;margin-top:14px;padding:12px;border:1px solid var(--ink);background:var(--bg);color:var(--ink);border-radius:2px;cursor:pointer;font:inherit;font-size:15px;font-weight:700}
 .more:hover{background:var(--ink);color:var(--bg)}
@@ -125,14 +156,20 @@ a{color:var(--ink);text-decoration:none}a:hover{text-decoration:underline}
 @media (prefers-color-scheme:dark){.card.tone-b .more{background:#000;color:#fff}.card.tone-b .more:hover{background:#fff;color:#000}}
 .note{margin:14px 0 0;line-height:1.55}
 .note a{text-decoration:underline;text-underline-offset:2px}
-footer{margin-top:36px;padding:20px 0 56px;border-top:4px solid var(--rule);color:var(--mute);font-size:12px;line-height:1.6}
+footer{margin-top:48px;padding:24px 0 64px;border-top:3px solid var(--rule);color:var(--mute);font-size:12px;line-height:1.7}
+footer b{display:block;color:var(--ink);font-size:15px;font-weight:800;letter-spacing:-.01em;margin-bottom:8px}
 </style>
 </head>
 <body>
-<nav class="nav"><div class="wrap"><div class="brand"><b>모험자본 출자사업 모니터</b><span class="upd" id="upd"></span></div><span class="meta" id="info"></span></div></nav>
+<div class="topbar"><div class="wrap"><span><i>LIVE</i> 출자기관 공고·뉴스 매시간 자동 갱신</span><span class="upd" id="upd"></span></div></div>
+<nav class="nav"><div class="wrap"><div class="brand"><b>모험자본<em>MONITOR</em></b></div>
+  <div class="links"><a href="#cardA">출자사업</a><a href="#cardCal">달력</a><a href="#cardNF">뉴스</a><a href="#cardNews">최근 소식</a></div>
+  <span class="meta" id="info"></span></div></nav>
 <div class="wrap hero">
-  <h1>출자사업 일정과 벤처 뉴스</h1>
-  <p>한국벤처투자·한국성장금융 등 출자기관의 공고와 벤처캐피탈·벤처기업 소식을 매일 자동으로 모아 보여줍니다.</p>
+  <span class="eyebrow">Fund of Funds &amp; Venture News</span>
+  <h1>출자사업 일정과<br>벤처 뉴스를 <span>한 곳에서</span></h1>
+  <p>모태·성장금융·산은 등 출자기관의 공고와 접수마감일, 벤처캐피탈·벤처기업 소식을 자동으로 모아 보여줍니다.</p>
+  <div class="stats" id="stats"></div>
   <nav class="subnav"><a href="#cardA">출자사업</a><a href="#cardCal">달력</a><a href="#cardNF">뉴스</a><a href="#cardNews">최근 소식</a></nav>
 </div>
 <div class="wrap">
@@ -141,6 +178,7 @@ footer{margin-top:36px;padding:20px 0 56px;border-top:4px solid var(--rule);colo
 
     <!-- 1. 출자사업 카드 -->
     <section class="card tone-a" id="cardA">
+      <span class="eyebrow">01 — Fund of Funds</span>
       <h2>출자사업</h2>
       <div class="sbox"><input id="qn" type="search" placeholder="공고 제목 검색"><button class="chip" id="resetN">초기화</button></div>
       <div class="fbody"><div id="srcs"></div><div id="chips"></div></div>
@@ -150,6 +188,7 @@ footer{margin-top:36px;padding:20px 0 56px;border-top:4px solid var(--rule);colo
 
     <!-- 2. 달력 카드 (출자사업 카드 바로 아래) -->
     <section class="card tone-a" id="cardCal">
+      <span class="eyebrow">02 — Calendar</span>
       <div class="head"><button id="prev">&lt;</button><h2 id="month"></h2><button id="next">&gt;</button></div>
       <div class="cal" id="cal"></div>
       <p class="meta note">일부 기관은 공고문의 첨부파일을 자동으로 읽을수 없어 달력에 접수마감일이 표시되지 않습니다.</p>
@@ -167,6 +206,7 @@ footer{margin-top:36px;padding:20px 0 56px;border-top:4px solid var(--rule);colo
 
     <!-- 4. 뉴스전체 카드 -->
     <section class="card tone-b" id="cardNF">
+      <span class="eyebrow">03 — Venture News</span>
       <h2>뉴스</h2>
       <div class="sbox"><input id="qa" type="search" placeholder="뉴스 제목 검색"><button class="chip" id="resetA">초기화</button></div>
       <div class="fbody"><div id="newsf"></div></div>
@@ -181,7 +221,7 @@ footer{margin-top:36px;padding:20px 0 56px;border-top:4px solid var(--rule);colo
 
    </div>
   </div>
-  <footer>출처: 한국벤처투자 출자사업공지(최근 2년), 한국성장금융 출자사업공고(최근 6개월), Google 뉴스 검색 결과(최근 90일, 자동 수집이라 관련 없는 기사가 섞일 수 있습니다). 제목과 원문 링크만 제공합니다. 정확한 내용은 원문을 확인하세요.</footer>
+  <footer><b>모험자본 MONITOR</b>출처: 출자기관 공식 게시판(모태·성장금융·산은·수은·KIF·교공·군공·국민연금·과기공·기은·농금원·신한자산·신벤·우리자산·키움인베, 2020년 이후 · 우정사업본부는 링크만), 접수마감일은 공고문 첨부파일에서 자동 추출, 뉴스는 Google 뉴스 검색 결과(최근 90일, 자동 수집이라 관련 없는 기사가 섞일 수 있습니다). 제목과 원문 링크만 제공합니다. 정확한 내용은 원문을 확인하세요.</footer>
 </div>
 <script src="data.js"></script>
 <script>
@@ -264,7 +304,7 @@ function dayCard(){
 function news(){
  const f=D.filter(okA);
  $("lh").textContent=`최근 소식 (${f.length}건)`;
- $("list").innerHTML=f.slice(0,limit).map(d=>`<li><span class="tag">${esc(d.cat)}</span><span class="tag ${d.pri?"pri":""}">${esc(d.pub||d.src)}</span><span class="meta">${d.date}</span><div><a href="${d.url}" target="_blank" rel="noopener">${esc(d.title)}</a></div></li>`).join("")||`<li class="meta">조건에 맞는 뉴스가 없습니다.</li>`;
+ $("list").innerHTML=f.slice(0,limit).map(d=>`<li><div class="tags"><span class="tag">${esc(d.cat)}</span><span class="tag ${d.pri?"pri":""}">${esc(d.pub||d.src)}</span><span class="meta">${d.date}</span></div><div><a href="${d.url}" target="_blank" rel="noopener">${esc(d.title)}</a></div></li>`).join("")||`<li class="meta">조건에 맞는 뉴스가 없습니다.</li>`;
  $("more").hidden=f.length<=limit}
 function render(){chips();cal();dayCard();news()}
 $("qn").oninput=e=>{qN=e.target.value.trim().toLowerCase();selDay=null;dlimit=40;render()};
@@ -296,7 +336,21 @@ addEventListener("resize",fitCal);if(document.fonts&&document.fonts.ready)docume
 if(window.ResizeObserver){let lw=0;new ResizeObserver(es=>{const w=Math.round(es[0].contentRect.width);if(w!==lw){lw=w;fitCal()}}).observe($("cardCal"))}
 function shift(n){const [y,m]=ym.split("-").map(Number);const d=new Date(y,m-1+n,1);ym=`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}`;selDay=null;render()}
 $("prev").onclick=()=>shift(-1);$("next").onclick=()=>shift(1);
-$("upd").textContent=window.BUILT?`${window.BUILT} 업데이트`:"";
+$("upd").textContent=window.BUILT?`· ${window.BUILT} 업데이트`:"";
+// 숫자 띠: 다가오는 접수마감(누르면 가장 가까운 마감일로 이동), 이번 달 마감, 출자사업 공고 수, 뉴스 수
+(function(){
+ const t0=new Date(),today=`${t0.getFullYear()}-${String(t0.getMonth()+1).padStart(2,"0")}-${String(t0.getDate()).padStart(2,"0")}`;
+ const up=EV.filter(e=>e.t==="접수마감"&&e.d>=today).sort((a,b)=>a.d<b.d?-1:1);
+ const thisM=EV.filter(e=>e.t==="접수마감"&&e.d.startsWith(today.slice(0,7))).length;
+ const nN=D.filter(d=>d.kind==="notice").length,nA=D.filter(d=>d.kind==="article").length;
+ const fmt=n=>n.toLocaleString("ko-KR");
+ $("stats").innerHTML=`<button class="stat hot" id="stUp" title="가장 가까운 접수마감일로 이동"><b>${fmt(up.length)}</b><span>다가오는 접수마감${up.length?` · 최근 ${up[0].d.slice(5).replace("-","/")}`:""}</span></button>`+
+  `<div class="stat"><b>${fmt(thisM)}</b><span>이번 달 접수마감</span></div>`+
+  `<div class="stat"><b>${fmt(nN)}</b><span>출자사업 공고 · ${SRCS.length}개 기관</span></div>`+
+  `<div class="stat"><b>${fmt(nA)}</b><span>벤처 뉴스 · 최근 90일</span></div>`;
+ $("stUp").onclick=()=>{if(!up.length){$("cardCal").scrollIntoView({behavior:"smooth"});return}
+  ym=up[0].d.slice(0,7);selDay=up[0].d;dlimit=40;render();$("cardCal").scrollIntoView({behavior:"smooth"})};
+})();
 $("info").textContent=D.length?`총 ${D.length}건 · 최신 공지 ${latest}`:"데이터 없음";
 render();
 </script>

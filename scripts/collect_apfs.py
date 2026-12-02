@@ -120,7 +120,11 @@ def main():
     for page in range(1, args.max_pages + 1):
         if page > 1:
             time.sleep(DELAY)
-        rows = parse_list(get(page))
+        try:
+            rows = parse_list(get(page))
+        except RuntimeError as e:  # 목록 한 페이지가 계속 실패하면 거기서 멈추고 받은 만큼은 저장한다
+            print(f"  {e}, 여기서 멈춤", file=sys.stderr)
+            break
         if not rows:
             break
         pick = [r for r in rows if r["id"] not in items and r["published"] >= args.since and KEYWORDS.search(r["title"])]
@@ -133,6 +137,7 @@ def main():
                               "url": BASE + VIEW.format(r["id"]),
                               "attachments": files if files is not None else [{"name": n, "url": ""} for n in r["files"]]}
             new_count += 1
+        save(items)  # 페이지마다 저장
         normal = [r for r in rows if not r["pinned"]]  # 맨 위 고정글은 매 페이지 반복되므로 멈춤 판단에서 뺀다
         if not normal or all(r["id"] in items for r in normal) or all(r["published"] < args.since for r in normal):
             break

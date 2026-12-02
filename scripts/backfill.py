@@ -29,7 +29,10 @@ JOBS = {
     "shinhanvc": ("shinhanvc.json", ["--max-pages", "50"]),
     "wooriam": ("wooriam.json", ["--max-pages", "50"]),
     "kiwoom": ("kiwoom.json", ["--max-pages", "20"]),
-    "kgrowth": ("kgrowth.json", ["--max-pages", "200"]),  # 요청 간격 60초라 가장 오래 걸려 맨 뒤에 둔다
+    "apfs": ("apfs.json", ["--max-pages", "150"]),
+    "sema": ("sema.json", []),
+    "kgrowth": ("kgrowth.json", ["--max-pages", "200"]),  # 요청 간격 60초라 가장 오래 걸림. 이미 받은 자료가 있으면
+    # backfill 대신 collect_kgrowth.py --since ... --resume 으로 이어 받는 편이 훨씬 빠르다
 }
 
 
