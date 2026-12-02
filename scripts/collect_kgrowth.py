@@ -90,6 +90,7 @@ def main():
     ap.add_argument("--since", default=str(date.today() - timedelta(days=183)),
                     help="이 날짜 이전 글은 수집하지 않음 (YYYY-MM-DD)")
     ap.add_argument("--max-pages", type=int, default=100)
+    ap.add_argument("--start-page", type=int, default=1, help="이어 받을 때 시작할 목록 페이지")
     ap.add_argument("--resume", action="store_true",
                     help="과거 자료 채우기: 이미 저장한 글만 있는 페이지에서도 멈추지 않고 --since까지 계속 간다")
     args = ap.parse_args()
@@ -97,8 +98,12 @@ def main():
     items = load()
     known = set(items)
     new_count = 0
-    for page in range(1, args.max_pages + 1):
-        rows = parse_list(get("notice.asp", page=page, tab=1))
+    for page in range(args.start_page, args.max_pages + 1):
+        try:
+            rows = parse_list(get("notice.asp", page=page, tab=1))
+        except RuntimeError as e:  # 목록이 안 열리면 지금까지 받은 것만 저장하고 끝낸다
+            print(f"{page}페이지 목록 실패, 중단: {e}", file=sys.stderr)
+            break
         if not rows:
             print(f"{page}페이지: 글 없음, 종료")
             break

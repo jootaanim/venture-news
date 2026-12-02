@@ -59,6 +59,7 @@
 - 의존성: `py -m pip install -r requirements.txt`
 - 과거 자료 채우기: `py scripts/backfill.py --since 2024-01-01 <수집기 이름>`.
   성장금융은 `py scripts/collect_kgrowth.py --since 2024-01-01 --max-pages 200 --resume`(이미 받은 글은 건너뛰고 이어 받음).
+  목록 페이지에서 끊기면 그 페이지부터 `--start-page N`으로 이어 받는다.
 - 매시 봇이 `data/`를 커밋하므로 push가 거절되기 쉽다. 커밋은 **파일을 지정해서** 하고,
   거절되면 `git fetch && git rebase -X theirs origin/main && git push`. 백그라운드 작업이 data 파일을 쓰는 동안
   `--autostash`나 `git reset --hard`를 쓰지 않는다(작업 중인 파일이 되돌려진 적이 있음).
