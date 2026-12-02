@@ -4317,5 +4317,35 @@
   ],
   "tried": "2026-12-02",
   "pages": 2
+ },
+ "행정공제회-94450": {
+  "source": "행정공제회",
+  "title": "2025년 국내 VC 블라인드 운용사 선정 공고",
+  "url": "https://www.poba.or.kr/bbs/selectNttDetail?sechBbsSeq=10&sechBbstSeq=94450",
+  "published": "2025-11-13",
+  "file": "0. 공고문.pdf",
+  "status": "no_date",
+  "note": "",
+  "events": [],
+  "tried": "2026-12-02",
+  "pages": null
+ },
+ "행정공제회-89112": {
+  "source": "행정공제회",
+  "title": "2024년 국내 VC 블라인드 운용사 선정 공고",
+  "url": "https://www.poba.or.kr/bbs/selectNttDetail?sechBbsSeq=10&sechBbstSeq=89112",
+  "published": "2024-09-23",
+  "file": "0. 공고문.pdf",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2024-10-18",
+    "evidence": "제안 접수 ⁃ 공고일로부터 '24.10.18"
+   }
+  ],
+  "tried": "2026-12-02",
+  "pages": null
  }
 }
