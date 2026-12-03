@@ -185,9 +185,9 @@ def _due(it):
     return next((e["date"] for e in rec.get("events", []) if e["type"] == "접수마감"), None)
 
 
-# 진행 중인 출자사업: 최근 12개월 안에 출자계획을 공고했고, 그 뒤 같은 사업의 최종 선정결과 공고가 없으며,
+# 진행 중인 출자사업: 최근 3개월 안에 출자계획을 공고했고, 그 뒤 같은 사업의 최종 선정결과 공고가 없으며,
 # 접수마감일(첨부에서 찾은 경우)로부터 3개월이 지나지 않은 사업. 같은 사업은 한 번만 센다.
-cut12 = str(TODAY - timedelta(days=365))
+cut12 = str(TODAY - timedelta(days=91))  # 공고일로부터 3개월이 지나면 제외
 cut_due = str(TODAY - timedelta(days=91))
 ongoing = []
 for p in sorted(plans, key=lambda x: x["date"], reverse=True):
