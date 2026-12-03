@@ -7749,5 +7749,44 @@
   ],
   "tried": "2026-12-03",
   "pages": 10
+ },
+ "한국성장금융-555": {
+  "source": "한국성장금융",
+  "title": "「FRONT1 펀드(2차)」 출자사업 온라인 설명회",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=555&tab=1",
+  "published": "2021-11-10",
+  "status": "no_pdf",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국성장금융-557": {
+  "source": "한국성장금융",
+  "title": "「IBK혁신솔루션3호」 위탁운용사 선정계획 공고",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=557&tab=1",
+  "published": "2021-11-18",
+  "file": "IBK혁신솔루션 3호 위탁운용사 선정계획 공고문.pdf",
+  "status": "no_date",
+  "note": "",
+  "events": [],
+  "tried": "2026-12-03",
+  "pages": 7
+ },
+ "한국성장금융-553": {
+  "source": "한국성장금융",
+  "title": "「FRONT1 펀드(2차)」 위탁운용사 선정계획 공고",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=553&tab=1",
+  "published": "2021-11-08",
+  "file": "FRONT1 펀드(2차) 위탁운용사 선정계획 공고문_F.pdf",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2021-11-30",
+    "evidence": "접수일시 ㅇ 2021년 11월 30일"
+   }
+  ],
+  "tried": "2026-12-03",
+  "pages": 9
  }
 }
