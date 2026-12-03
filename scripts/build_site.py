@@ -261,7 +261,10 @@ def _amount(y):
 stats = {
     "today": str(TODAY),
     "ongoing": [{"src": o["src"], "title": o["title"], "date": o["date"], "url": o["url"], "due": _due(o)} for o in ongoing],
-    "orgs": {"y": YEAR, "now": _orgs(YEAR), "prev": _orgs(YEAR - 1)},
+    "orgs": {"y": YEAR, "now": _orgs(YEAR), "prev": _orgs(YEAR - 1),
+             # 기관별 출자계획 공고 수(목록 표시용)
+             "cnt": {str(y): {s: sum(1 for it in plans if it["src"] == s and it["date"].startswith(str(y))) for s in _orgs(y)}
+                     for y in (YEAR, YEAR - 1)}},
     "amount": {"y": YEAR, "now": _amount(YEAR), "prev": _amount(YEAR - 1)},
 }
 stats_payload = json.dumps(stats, ensure_ascii=False).replace("</", "<\\/")

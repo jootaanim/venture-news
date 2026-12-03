@@ -73,6 +73,10 @@ buttonbutton.stat{cursor:pointer}button.stat:hover b{color:var(--accent)}
  #list .tag,#cardNews .tag{font-size:13px}
  #cardCal .dow,#cardCal .day>b{font-size:13px}
  #cardCal h2,#cardA h2,#cardNF h2,#cardNews h2{font-size:24px}}
+.stat .tg{font-style:normal}
+.ortab{width:100%;max-width:560px;border-collapse:collapse;font-size:14px}.ortab th,.ortab td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line)}
+.ortab th{font-size:12px;color:var(--mute);font-weight:600}.ortab td:nth-child(n+2),.ortab th:nth-child(n+2){text-align:right;width:72px;font-variant-numeric:tabular-nums}
+.ortab td span{font-size:12px;color:var(--mute)}.ortab tr.sum td{font-weight:700;border-bottom:0}
 @media (min-width:900px){.subnav{display:none}}
 /* 데스크톱: 맨 위 검은 띠와 메뉴 줄 밑선을 화면 끝까지 늘이지 않고 본문(뉴스 카드 오른쪽 끝)까지만 */
 @media (min-width:900px){.topbar{background:none}.topbar .wrap{background:var(--ink);background-clip:content-box;color:var(--bg)}
@@ -385,10 +389,13 @@ $("upd").textContent=window.BUILT?`· ${window.BUILT} 업데이트`:"";
  const won=e=>{e=Math.round(e);const jo=Math.floor(e/10000),r=e%10000;return jo?`${jo}조${r?" "+fmt(r)+"억":""}`:`${fmt(r)}억`};
  $("stats").innerHTML=`<button class="stat hot" id="stUp" title="이번 주 접수마감일로 이동"><b>${fmt(wk.length)}</b><span>이번 주 접수마감 · ${md(ws)}~${md(we)}</span></button>`+
   `<button class="stat" id="stOg" title="진행 중인 출자사업 목록 보기"><b>${fmt(og.length)}</b><span>진행 중 출자사업 · 목록 ▾</span></button>`+
-  `<div class="stat" title="${O.now.join(", ")}"><b>${fmt(O.now.length)}<small>곳</small></b><span>${O.y}년 출자기관<i class="py"><i class="dot"> </i>작년 ${fmt(O.prev.length)}곳</i></span></div>`+
+  `<button class="stat" id="stOr" title="출자기관 목록 보기"><b>${fmt(O.now.length)}<small>곳</small></b><span>${O.y}년 출자기관 <em class="tg">목록 ▾</em><i class="py"><i class="dot"> </i>작년 ${fmt(O.prev.length)}곳</i></span></button>`+
   `<div class="stat" title="출자계획 공고문에서 총 출자금액을 확인한 사업만 합산(${O.y}년 ${A.now.n}건, 작년 ${A.prev.n}건). 모태 등 첨부를 못 읽는 기관과 재공고·변경공고는 제외, 여러 기관이 함께 낸 같은 사업은 주관기관 몫으로 한 번만&#10;&#10;${(A.now.by||[]).map(([s,e])=>`${SHORT[s]||s} ${won(e)}원`).join("&#10;")}"><b class="amt">${won(A.now.eok)}<small>원</small></b><span>${A.y}년 출자계획 총액<i class="py"><i class="dot"> </i>작년 ${won(A.prev.eok)}원</i> <em class="fine">(금액 확인된 사업, 모태 제외)</em></span></div>`+
-  `<div class="oglist" id="ogList" hidden><p class="ognote">출자계획을 공고한 뒤 최종 선정결과가 아직 없는 사업(공고일 또는 접수마감일로부터 3개월이 지난 사업 제외)</p><ol>${og.map(o=>`<li><a href="${o.url}" target="_blank" rel="noopener">${esc(o.title)}</a><span>${esc(SHORT[o.src]||o.src)} · 공고 ${md(o.date)}${o.due?` · 마감 ${md(o.due)}`:""}</span></li>`).join("")}</ol></div>`;
+  `<div class="oglist" id="ogList" hidden><p class="ognote">출자계획을 공고한 뒤 최종 선정결과가 아직 없는 사업(공고일 또는 접수마감일로부터 3개월이 지난 사업 제외)</p><ol>${og.map(o=>`<li><a href="${o.url}" target="_blank" rel="noopener">${esc(o.title)}</a><span>${esc(SHORT[o.src]||o.src)} · 공고 ${md(o.date)}${o.due?` · 마감 ${md(o.due)}`:""}</span></li>`).join("")}</ol></div>`+
+  (()=>{const C=O.cnt||{},cn=C[O.y]||{},cp=C[O.y-1]||{},all=[...new Set([...O.now,...O.prev])].sort((a,b)=>(cn[b]||0)-(cn[a]||0)||(cp[b]||0)-(cp[a]||0)||a.localeCompare(b,"ko"));
+   return `<div class="oglist" id="orList" hidden><p class="ognote">${O.y}년·${O.y-1}년에 출자계획 공고를 올린 기관(공고 수). 같은 기관은 한 번만 셉니다.</p><table class="ortab"><thead><tr><th>기관</th><th>${O.y}년</th><th>${O.y-1}년</th></tr></thead><tbody>${all.map(s=>`<tr><td>${esc(s)}${SHORT[s]?` <span>${esc(SHORT[s])}</span>`:""}</td><td>${cn[s]?cn[s]+"건":"–"}</td><td>${cp[s]?cp[s]+"건":"–"}</td></tr>`).join("")}<tr class="sum"><td>합계</td><td>${O.now.length}곳</td><td>${O.prev.length}곳</td></tr></tbody></table></div>`})();
  $("stUp").onclick=()=>{const t=wk.find(e=>e.d>=today)||wk[0];if(t){ym=t.d.slice(0,7);selDay=t.d;dlimit=40;render()}$("cardCal").scrollIntoView({behavior:"smooth"})};
+ $("stOr").onclick=()=>{const l=$("orList");l.hidden=!l.hidden;$("stOr").querySelector(".tg").textContent=`목록 ${l.hidden?"▾":"▴"}`};
  $("stOg").onclick=()=>{const l=$("ogList");l.hidden=!l.hidden;$("stOg").querySelector("span").textContent=`진행 중 출자사업 · 목록 ${l.hidden?"▾":"▴"}`};
 })();
 $("info").textContent=D.length?`총 ${D.length}건 · 최신 공지 ${latest}`:"데이터 없음";
