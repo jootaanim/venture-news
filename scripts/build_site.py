@@ -217,7 +217,13 @@ def _orgs(y):
 LEAD_ORDER = ["산업은행", "한국벤처투자", "한국성장금융", "수출입은행", "기업은행"]
 
 
-def _rank(src):
+# 사업 이름에 기관 이름이 들어 있으면(예: 「2025 IBK 혁신펀드」) 그 기관이 함께 공고했을 때 그 기관을 주관으로 본다.
+OWN_NAME = {"기업은행": re.compile(r"IBK"), "산업은행": re.compile(r"KDB"), "수출입은행": re.compile(r"수출입은행|수은")}
+
+
+def _rank(src, title=""):
+    if src in OWN_NAME and OWN_NAME[src].search(title):
+        return -1
     return LEAD_ORDER.index(src) if src in LEAD_ORDER else len(LEAD_ORDER)
 
 
@@ -233,7 +239,7 @@ def _amount(y):
         dup = next((g for g in seen if a == g[0] and _same(tk, g[1], 0.5)), None)
         if dup:
             dup[3].append(it)
-            if _rank(it["src"]) < _rank(dup[2]["src"]):
+            if _rank(it["src"], it["title"]) < _rank(dup[2]["src"], dup[2]["title"]):
                 dup[2] = it  # 주관기관 공고로 바꿔 단다
             continue
         seen.append([a, tk, it, [it]])
