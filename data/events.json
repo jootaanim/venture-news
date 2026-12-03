@@ -2263,7 +2263,7 @@
   "status": "download_failed",
   "note": "문서가 아닌 응답(접근 거절 가능성)",
   "events": [],
-  "tried": "2026-11-29"
+  "tried": "2026-12-03"
  },
  "수출입은행-111518": {
   "source": "수출입은행",
@@ -2292,7 +2292,7 @@
   "status": "download_failed",
   "note": "문서가 아닌 응답(접근 거절 가능성)",
   "events": [],
-  "tried": "2026-11-29"
+  "tried": "2026-12-03"
  },
  "한국벤처투자-4515": {
   "source": "한국벤처투자",
@@ -4080,10 +4080,11 @@
   "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=828&tab=1",
   "published": "2024-06-12",
   "file": "지역활성화 투자 펀드 종합안내.pdf",
-  "status": "download_failed",
-  "note": "ConnectionError",
+  "status": "no_date",
+  "note": "",
   "events": [],
-  "tried": "2026-11-30"
+  "tried": "2026-12-03",
+  "pages": 24
  },
  "한국성장금융-822": {
   "source": "한국성장금융",
@@ -4091,10 +4092,17 @@
   "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=822&tab=1",
   "published": "2024-05-31",
   "file": "(붙임1) 「기술혁신전문펀드 5호(첨단민군협력)」 2024년 위탁운용사 선정계획 공고.pdf",
-  "status": "download_failed",
-  "note": "ConnectionError",
-  "events": [],
-  "tried": "2026-11-30"
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2024-07-05",
+    "evidence": "접수일시 및 심사결과 발 표 ○접수 : 2024년 7월 5일"
+   }
+  ],
+  "tried": "2026-12-03",
+  "pages": 14
  },
  "한국성장금융-817": {
   "source": "한국성장금융",
@@ -4102,10 +4110,17 @@
   "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=817&tab=1",
   "published": "2024-05-30",
   "file": "혁신성장펀드(성장지원펀드) 2024년 2차 위탁운용사 선정계획 공고_최종.pdf",
-  "status": "download_failed",
-  "note": "ConnectionError",
-  "events": [],
-  "tried": "2026-11-30"
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2024-06-12",
+    "evidence": "접수일시 ○ 2024년 6월 12일"
+   }
+  ],
+  "tried": "2026-12-03",
+  "pages": 10
  },
  "한국성장금융-815": {
   "source": "한국성장금융",
@@ -4113,10 +4128,17 @@
   "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=815&tab=1",
   "published": "2024-05-27",
   "file": "「제3차 중견기업 혁신펀드」위탁운용사 선정계획 공고문_vf.pdf",
-  "status": "download_failed",
-  "note": "ConnectionError",
-  "events": [],
-  "tried": "2026-11-30"
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2024-06-19",
+    "evidence": "접수일시 및 심사결과 발 표 ○접수 : 2024년 6월 19일"
+   }
+  ],
+  "tried": "2026-12-03",
+  "pages": 9
  },
  "한국성장금융-807": {
   "source": "한국성장금융",
@@ -4124,10 +4146,17 @@
   "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=807&tab=1",
   "published": "2024-05-08",
   "file": "「은행권 중견기업 밸류업펀드」 위탁운용사 선정계획 공고.pdf",
-  "status": "download_failed",
-  "note": "ConnectionError",
-  "events": [],
-  "tried": "2026-11-30"
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2024-05-30",
+    "evidence": "접수일시 ◦ 2024년 5월 30일"
+   }
+  ],
+  "tried": "2026-12-03",
+  "pages": 8
  },
  "한국성장금융-805": {
   "source": "한국성장금융",
@@ -4135,10 +4164,17 @@
   "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=805&tab=1",
   "published": "2024-05-03",
   "file": "「기술혁신전문펀드(5호)」 2024년 위탁운용사 선정계획 공고.pdf",
-  "status": "download_failed",
-  "note": "ConnectionError",
-  "events": [],
-  "tried": "2026-11-30"
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2024-05-27",
+    "evidence": "접수일시 및 심사결과 발 표 ○접수 : 2024년 5월 27일"
+   }
+  ],
+  "tried": "2026-12-03",
+  "pages": 15
  },
  "한국성장금융-802": {
   "source": "한국성장금융",
@@ -4146,10 +4182,17 @@
   "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=802&tab=1",
   "published": "2024-04-26",
   "file": "붙임. 「반도체 생태계펀드」 2차년도 위탁운용사 선정계획 공고.pdf",
-  "status": "download_failed",
-  "note": "ConnectionError",
-  "events": [],
-  "tried": "2026-11-30"
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2024-05-17",
+    "evidence": "접수일시 2024년 5월 17일"
+   }
+  ],
+  "tried": "2026-12-03",
+  "pages": 8
  },
  "한국성장금융-801": {
   "source": "한국성장금융",
@@ -4157,10 +4200,17 @@
   "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=801&tab=1",
   "published": "2024-04-18",
   "file": "붙임1. 혁신성장펀드(성장지원펀드) 2024년 1차 위탁운용사 선정계획 공고.pdf",
-  "status": "download_failed",
-  "note": "ConnectionError",
-  "events": [],
-  "tried": "2026-11-30"
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2024-05-02",
+    "evidence": "접수일시 ○ 2024년 5월 2일"
+   }
+  ],
+  "tried": "2026-12-03",
+  "pages": 10
  },
  "신한자산운용-155": {
   "source": "신한자산운용",
@@ -4168,10 +4218,11 @@
   "url": "https://www.shinhanfund.com/ko/pc/board/noticeView?no=155",
   "published": "2024-04-18",
   "file": "붙임1. 혁신성장펀드(혁신산업펀드) 2024년 1차 위탁운용사 선정계획 공고.pdf",
-  "status": "download_failed",
-  "note": "ConnectionError",
+  "status": "no_date",
+  "note": "",
   "events": [],
-  "tried": "2026-11-30"
+  "tried": "2026-12-03",
+  "pages": 11
  },
  "신한자산운용-154": {
   "source": "신한자산운용",
@@ -4179,10 +4230,11 @@
   "url": "https://www.shinhanfund.com/ko/pc/board/noticeView?no=154",
   "published": "2024-04-18",
   "file": "붙임1. 혁신성장펀드(혁신산업펀드) 2024년 1차 위탁운용사 선정계획 공고.pdf",
-  "status": "download_failed",
-  "note": "ConnectionError",
+  "status": "no_date",
+  "note": "",
   "events": [],
-  "tried": "2026-11-30"
+  "tried": "2026-12-03",
+  "pages": 11
  },
  "한국성장금융-786": {
   "source": "한국성장금융",
@@ -4190,10 +4242,11 @@
   "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=786&tab=1",
   "published": "2024-02-02",
   "file": "「IBK 성장 M&A펀드(1차_프로젝트펀드)」 위탁운용사 선정계획 공고.pdf",
-  "status": "download_failed",
-  "note": "ConnectionError",
+  "status": "no_date",
+  "note": "",
   "events": [],
-  "tried": "2026-11-30"
+  "tried": "2026-12-03",
+  "pages": 6
  },
  "한국성장금융-781": {
   "source": "한국성장금융",
@@ -4201,10 +4254,11 @@
   "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=781&tab=1",
   "published": "2024-01-24",
   "file": "핀테크혁신펀드(5차) 위탁운용사 선정계획 공고문.pdf",
-  "status": "download_failed",
-  "note": "ConnectionError",
+  "status": "no_date",
+  "note": "",
   "events": [],
-  "tried": "2026-11-30"
+  "tried": "2026-12-03",
+  "pages": 10
  },
  "한국성장금융-779": {
   "source": "한국성장금융",
@@ -4212,10 +4266,11 @@
   "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=779&tab=1",
   "published": "2024-01-16",
   "file": "지역활성화 투자 펀드 2024년 위탁운용사 선정계획 공고.pdf",
-  "status": "download_failed",
-  "note": "ConnectionError",
+  "status": "no_date",
+  "note": "",
   "events": [],
-  "tried": "2026-11-30"
+  "tried": "2026-12-03",
+  "pages": 6
  },
  "한국성장금융-777": {
   "source": "한국성장금융",
@@ -4223,10 +4278,17 @@
   "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=777&tab=1",
   "published": "2024-01-09",
   "file": "「제1차 중견기업 혁신펀드」위탁운용사 선정계획 재공고.pdf",
-  "status": "download_failed",
-  "note": "ConnectionError",
-  "events": [],
-  "tried": "2026-11-30"
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2024-01-26",
+    "evidence": "접수일시 및 심사결과 발 표 ○접수 : 2024년 1월 26일"
+   }
+  ],
+  "tried": "2026-12-03",
+  "pages": 8
  },
  "중소기업중앙회-150345": {
   "source": "중소기업중앙회",
@@ -4347,5 +4409,3345 @@
   ],
   "tried": "2026-12-02",
   "pages": null
+ },
+ "농업정책보험금융원-13424": {
+  "source": "농업정책보험금융원",
+  "title": "농림수산식품모태펀드 `23년 정기 출자사업 설명회 개최 안내",
+  "url": "https://www.apfs.kr/front/board/boardContentsView.do?boardId=10026&menuId=41&contId=13424",
+  "published": "2023-02-21",
+  "status": "no_pdf",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "농업정책보험금융원-12036": {
+  "source": "농업정책보험금융원",
+  "title": "농림수산식품모태펀드 '21년 정기 출자사업(농식품계정) 공고 연기 및 출자사업 설명회 추가 개최 안내",
+  "url": "https://www.apfs.kr/front/board/boardContentsView.do?boardId=10026&menuId=41&contId=12036",
+  "published": "2021-03-11",
+  "status": "no_pdf",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "농업정책보험금융원-12006": {
+  "source": "농업정책보험금융원",
+  "title": "농림수산식품모태펀드 '21년 정기 출자사업(수산계정) 설명회 개최 및 농식품계정 출자사업 공고일정 연기 안내",
+  "url": "https://www.apfs.kr/front/board/boardContentsView.do?boardId=10026&menuId=41&contId=12006",
+  "published": "2021-03-05",
+  "status": "no_pdf",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "농업정책보험금융원-11209": {
+  "source": "농업정책보험금융원",
+  "title": "농식품모태펀드 20년 하반기 출자사업 설명회 개최",
+  "url": "https://www.apfs.kr/front/board/boardContentsView.do?boardId=10026&menuId=41&contId=11209",
+  "published": "2020-07-02",
+  "status": "no_pdf",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "농업정책보험금융원-10161": {
+  "source": "농업정책보험금융원",
+  "title": "2020년 농식품모태펀드 정기 출자사업 온라인 설명회",
+  "url": "https://www.apfs.kr/front/board/boardContentsView.do?boardId=10026&menuId=41&contId=10161",
+  "published": "2020-03-03",
+  "status": "no_pdf",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국성장금융-688": {
+  "source": "한국성장금융",
+  "title": "「IBK뉴딜펀드」 2022년 2차 출자사업 온라인 설명회",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=688&tab=1",
+  "published": "2022-12-22",
+  "status": "no_pdf",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국성장금융-665": {
+  "source": "한국성장금융",
+  "title": "「방산기술혁신 펀드」 출자사업 온라인 설명회",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=665&tab=1",
+  "published": "2022-10-14",
+  "status": "no_pdf",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국성장금융-658": {
+  "source": "한국성장금융",
+  "title": "「혁신성장뉴딜펀드」 2022년 2차(기업투자) 출자사업 온라인 설명회",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=658&tab=1",
+  "published": "2022-09-28",
+  "status": "no_pdf",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국성장금융-656": {
+  "source": "한국성장금융",
+  "title": "「기술혁신전문펀드 3차」 출자사업 온라인 설명회",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=656&tab=1",
+  "published": "2022-09-21",
+  "status": "no_pdf",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국성장금융-655": {
+  "source": "한국성장금융",
+  "title": "「FRONT1 펀드(3차)」 출자사업 온라인 설명회",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=655&tab=1",
+  "published": "2022-09-20",
+  "status": "no_pdf",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국성장금융-646": {
+  "source": "한국성장금융",
+  "title": "「산업디지털전환 펀드 3호」 출자사업 온라인 설명회",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=646&tab=1",
+  "published": "2022-09-15",
+  "status": "no_pdf",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국성장금융-626": {
+  "source": "한국성장금융",
+  "title": "「기술금융 투자펀드(8차)」 출자사업 온라인 설명회",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=626&tab=1",
+  "published": "2022-05-24",
+  "status": "no_pdf",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국성장금융-625": {
+  "source": "한국성장금융",
+  "title": "「지역혁신창업 펀드」 출자사업 온라인 설명회",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=625&tab=1",
+  "published": "2022-05-24",
+  "status": "no_pdf",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국성장금융-622": {
+  "source": "한국성장금융",
+  "title": "「LP지분 세컨더리 펀드(4차)」 출자사업 온라인 설명회",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=622&tab=1",
+  "published": "2022-05-24",
+  "status": "no_pdf",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국성장금융-615": {
+  "source": "한국성장금융",
+  "title": "「하나뉴딜국가대표성장펀드」 2차년도 출자사업 온라인 설명회",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=615&tab=1",
+  "published": "2022-05-03",
+  "status": "no_pdf",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국성장금융-613": {
+  "source": "한국성장금융",
+  "title": "「코넥스 스케일업 펀드(1차)」 출자사업 온라인 설명회",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=613&tab=1",
+  "published": "2022-04-13",
+  "status": "no_pdf",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국성장금융-594": {
+  "source": "한국성장금융",
+  "title": "「IBK뉴딜펀드 2022년 정시사업(1차)」 출자사업 온라인 설명회",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=594&tab=1",
+  "published": "2022-02-09",
+  "status": "no_pdf",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국성장금융-584": {
+  "source": "한국성장금융",
+  "title": "「정책형 뉴딜펀드」 2022년 1차(기업투자, 인프라) 출자사업 온라인 설명회",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=584&tab=1",
+  "published": "2022-01-17",
+  "status": "no_pdf",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국성장금융-581": {
+  "source": "한국성장금융",
+  "title": "「K-크라우드펀드(3차) 및 지역 벤처투자 펀드」 출자사업 온라인 설명회",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=581&tab=1",
+  "published": "2022-01-06",
+  "status": "no_pdf",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국성장금융-580": {
+  "source": "한국성장금융",
+  "title": "「핀테크혁신펀드(3차)」 출자사업 온라인 설명회",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=580&tab=1",
+  "published": "2022-01-06",
+  "status": "no_pdf",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국성장금융-563": {
+  "source": "한국성장금융",
+  "title": "「IBK혁신솔루션3호」 출자사업 온라인 설명회",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=563&tab=1",
+  "published": "2021-11-23",
+  "status": "no_pdf",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국성장금융-551": {
+  "source": "한국성장금융",
+  "title": "「사회투자펀드」 출자사업 온라인 설명회",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=551&tab=1",
+  "published": "2021-11-02",
+  "status": "no_pdf",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국성장금융-550": {
+  "source": "한국성장금융",
+  "title": "「사업재편펀드」 출자사업 온라인 설명회",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=550&tab=1",
+  "published": "2021-11-02",
+  "status": "no_pdf",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국성장금융-541": {
+  "source": "한국성장금융",
+  "title": "「정책형 뉴딜펀드」 2021년 국민참여 2차 출자사업 FAQ 게시",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=541&tab=1",
+  "published": "2021-09-27",
+  "status": "no_pdf",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국성장금융-536": {
+  "source": "한국성장금융",
+  "title": "「정책형 뉴딜펀드」 2021년 국민참여 2차 출자사업 온라인 설명회",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=536&tab=1",
+  "published": "2021-09-15",
+  "status": "no_pdf",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국성장금융-532": {
+  "source": "한국성장금융",
+  "title": "「기술혁신전문펀드 2차」 출자사업 온라인 설명회",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=532&tab=1",
+  "published": "2021-09-03",
+  "status": "no_pdf",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국성장금융-520": {
+  "source": "한국성장금융",
+  "title": "「정책형 뉴딜펀드 (미래차 R&D 펀드)」 출자사업 온라인 설명회",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=520&tab=1",
+  "published": "2021-07-30",
+  "status": "no_pdf",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국성장금융-514": {
+  "source": "한국성장금융",
+  "title": "「시스템반도체상생펀드(2차)」 출자사업 온라인 설명회",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=514&tab=1",
+  "published": "2021-07-07",
+  "status": "no_pdf",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국성장금융-507": {
+  "source": "한국성장금융",
+  "title": "「하나뉴딜국가대표성장펀드」 출자사업 온라인 설명회",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=507&tab=1",
+  "published": "2021-06-25",
+  "status": "no_pdf",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국성장금융-500": {
+  "source": "한국성장금융",
+  "title": "「디지털산업혁신펀드 2호 (정책형 뉴딜펀드)」 출자사업 온라인 설명회",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=500&tab=1",
+  "published": "2021-06-04",
+  "status": "no_pdf",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국성장금융-491": {
+  "source": "한국성장금융",
+  "title": "「기업구조혁신펀드(III)」 출자사업 온라인 설명회",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=491&tab=1",
+  "published": "2021-05-20",
+  "status": "no_pdf",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국성장금융-487": {
+  "source": "한국성장금융",
+  "title": "「기술금융 투자펀드(7차)」 출자사업 온라인 설명회",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=487&tab=1",
+  "published": "2021-05-03",
+  "status": "no_pdf",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국성장금융-485": {
+  "source": "한국성장금융",
+  "title": "「정책형 뉴딜펀드」 2021년 수시 출자사업 온라인 설명회",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=485&tab=1",
+  "published": "2021-05-03",
+  "status": "no_pdf",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국성장금융-478": {
+  "source": "한국성장금융",
+  "title": "「은행권일자리펀드(3차)」 출자사업 온라인 설명회",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=478&tab=1",
+  "published": "2021-04-16",
+  "status": "no_pdf",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국성장금융-450": {
+  "source": "한국성장금융",
+  "title": "「IBK 뉴딜펀드」 2021년 정시 출자사업 온라인 설명회",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=450&tab=1",
+  "published": "2021-01-19",
+  "status": "no_pdf",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국성장금융-447": {
+  "source": "한국성장금융",
+  "title": "「핀테크혁신펀드」 2차년도 출자사업 온라인 설명회",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=447&tab=1",
+  "published": "2021-01-11",
+  "status": "no_pdf",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국성장금융-420": {
+  "source": "한국성장금융",
+  "title": "「사회투자펀드」 출자사업 온라인 설명회",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=420&tab=1",
+  "published": "2020-10-16",
+  "status": "no_pdf",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국성장금융-418": {
+  "source": "한국성장금융",
+  "title": "「과학기술 성장펀드」 출자사업 온라인 설명회",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=418&tab=1",
+  "published": "2020-10-13",
+  "status": "no_pdf",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국성장금융-413": {
+  "source": "한국성장금융",
+  "title": "「IBK혁신솔루션펀드」 출자사업 온라인 설명회",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=413&tab=1",
+  "published": "2020-09-23",
+  "status": "no_pdf",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국성장금융-392": {
+  "source": "한국성장금융",
+  "title": "「GIFT 3차(디지털 산업혁신 펀드)」 출자사업 온라인 설명회",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=392&tab=1",
+  "published": "2020-07-22",
+  "status": "no_pdf",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국성장금융-389": {
+  "source": "한국성장금융",
+  "title": "「글로벌 스케일업 펀드」 출자사업 온라인 설명회",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=389&tab=1",
+  "published": "2020-07-07",
+  "status": "no_pdf",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국성장금융-377": {
+  "source": "한국성장금융",
+  "title": "「기업구조혁신펀드(II)」 출자사업 온라인 설명회",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=377&tab=1",
+  "published": "2020-06-11",
+  "status": "no_pdf",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국성장금융-360": {
+  "source": "한국성장금융",
+  "title": "기술금융, 은행권스타트업, FRONT1, 시스템반도체펀드 출자사업 온라인 설명회",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=360&tab=1",
+  "published": "2020-05-07",
+  "status": "no_pdf",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국성장금융-355": {
+  "source": "한국성장금융",
+  "title": "「기술혁신전문펀드 1차(제조업R&D펀드)」 출자사업 온라인 설명회",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=355&tab=1",
+  "published": "2020-04-29",
+  "status": "no_pdf",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국성장금융-346": {
+  "source": "한국성장금융",
+  "title": "「은행권일자리펀드(2차)」 제안서 접수방식 변경 안내",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=346&tab=1",
+  "published": "2020-03-26",
+  "status": "no_pdf",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국성장금융-340": {
+  "source": "한국성장금융",
+  "title": "「은행권일자리펀드(2차)」 출자사업 온라인 설명회",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=340&tab=1",
+  "published": "2020-03-09",
+  "status": "no_pdf",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "KIF-840": {
+  "source": "KIF",
+  "title": "2023년 KIF투자조합 업무집행조합원 선정계획 공고",
+  "url": "https://www.ktoa.or.kr/ko/notice/bidding/view?detailsKey=840",
+  "published": "2023-06-14",
+  "status": "no_pdf",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "군인공제회-mmaa-146065": {
+  "source": "군인공제회",
+  "title": "´23년 군인공제회 국내 블라인드 펀드 선정 계획 공고",
+  "url": "https://www.mmaa.or.kr/web/contents/notice.do?schM=view&id=146065",
+  "published": "2023-10-06",
+  "status": "no_pdf",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "군인공제회-mmaa-146062": {
+  "source": "군인공제회",
+  "title": "군인공제회 해외주식 위탁운용사 선정 공고",
+  "url": "https://www.mmaa.or.kr/web/contents/notice.do?schM=view&id=146062",
+  "published": "2023-09-14",
+  "status": "no_pdf",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "군인공제회-mmaa-145913": {
+  "source": "군인공제회",
+  "title": "2022년 군인공제회 국내 블라인드 펀드 선정 계획 공고",
+  "url": "https://www.mmaa.or.kr/web/contents/notice.do?schM=view&id=145913",
+  "published": "2022-11-11",
+  "status": "no_pdf",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "군인공제회-mmaa-145805": {
+  "source": "군인공제회",
+  "title": "2022년 군인공제회 해외주식 위탁운용 선정 공고",
+  "url": "https://www.mmaa.or.kr/web/contents/notice.do?schM=view&id=145805",
+  "published": "2022-01-19",
+  "status": "no_pdf",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "군인공제회-mmaa-145763": {
+  "source": "군인공제회",
+  "title": "2021년 군인공제회 국내 블라인드 펀드 선정 계획 공고",
+  "url": "https://www.mmaa.or.kr/web/contents/notice.do?schM=view&id=145763",
+  "published": "2021-10-12",
+  "status": "no_pdf",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "군인공제회-mmaa-145524": {
+  "source": "군인공제회",
+  "title": "2020년 2차 군인공제회 국내 블라인드 펀드 선정 계획 공고",
+  "url": "https://www.mmaa.or.kr/web/contents/notice.do?schM=view&id=145524",
+  "published": "2020-08-31",
+  "status": "no_pdf",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "군인공제회-mmaa-145520": {
+  "source": "군인공제회",
+  "title": "군인공제회 국내 EMP 펀드 위탁운용사 선정 공고",
+  "url": "https://www.mmaa.or.kr/web/contents/notice.do?schM=view&id=145520",
+  "published": "2020-08-11",
+  "status": "no_pdf",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "과학기술인공제회-102457": {
+  "source": "과학기술인공제회",
+  "title": "2023년 PE·VC 블라인드펀드 정기출자 시행 공고",
+  "url": "https://www.sema.or.kr/sema/bbs/B0000022/view.do?nttId=102457&menuNo=200017",
+  "published": "2023-08-11",
+  "status": "no_pdf",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "과학기술인공제회-83806": {
+  "source": "과학기술인공제회",
+  "title": "2022년 PE·VC 블라인드펀드 정기출자 시행 공고",
+  "url": "https://www.sema.or.kr/sema/bbs/B0000022/view.do?nttId=83806&menuNo=200017",
+  "published": "2022-08-24",
+  "status": "no_pdf",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "과학기술인공제회-78679": {
+  "source": "과학기술인공제회",
+  "title": "[입찰공고] \"대전사이언스센터 블라인드 인테리어 시공업체 선정\" 사업자 선정 공고",
+  "url": "https://www.sema.or.kr/sema/bbs/B0000022/view.do?nttId=78679&menuNo=200017",
+  "published": "2022-05-02",
+  "status": "no_pdf",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "과학기술인공제회-66265": {
+  "source": "과학기술인공제회",
+  "title": "과학기술인공제회 국내 부동산 블라인드펀드 선정계획 공고",
+  "url": "https://www.sema.or.kr/sema/bbs/B0000022/view.do?nttId=66265&menuNo=200017",
+  "published": "2021-09-15",
+  "status": "no_pdf",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "과학기술인공제회-44787": {
+  "source": "과학기술인공제회",
+  "title": "2021년 PE·VC 블라인드펀드 정기출자 시행 공고",
+  "url": "https://www.sema.or.kr/sema/bbs/B0000022/view.do?nttId=44787&menuNo=200017",
+  "published": "2021-08-05",
+  "status": "no_pdf",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "과학기술인공제회-36040": {
+  "source": "과학기술인공제회",
+  "title": "2020년 PE·VC 블라인드펀드 정기출자 시행 공고",
+  "url": "https://www.sema.or.kr/sema/bbs/B0000022/view.do?nttId=36040&menuNo=200017",
+  "published": "2020-08-26",
+  "status": "no_pdf",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국성장금융-923": {
+  "source": "한국성장금융",
+  "title": "「은행권 중견기업 밸류업펀드(2차)」 위탁운용사 선정계획 공고",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=923&tab=1",
+  "published": "2025-05-30",
+  "file": "「은행권 중견기업 밸류업펀드(2차)」 위탁운용사 선정계획 공고.pdf",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2025-06-25",
+    "evidence": "접수일시 ◦ 2025년 6월 25일"
+   }
+  ],
+  "tried": "2026-12-03",
+  "pages": 9
+ },
+ "한국성장금융-902": {
+  "source": "한국성장금융",
+  "title": "「핀테크혁신펀드 6차 [Next Finance]」 위탁운용사 선정계획 공고",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=902&tab=1",
+  "published": "2025-04-07",
+  "file": "「핀테크혁신펀드 6차 [Next Finance]」 위탁운용사 선정계획 공고.pdf",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2025-05-20",
+    "evidence": "접수일시 ㅇ 2025년 5월 20일"
+   }
+  ],
+  "tried": "2026-12-03",
+  "pages": 10
+ },
+ "한국벤처투자-4035": {
+  "source": "한국벤처투자",
+  "title": "모태펀드(과기정통부) 2023년 12월 수시 출자사업 계획 공고",
+  "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=4035",
+  "published": "2023-12-27",
+  "file": "붙임1. 모태펀드(메타버스) 2023년 12월 수시 출자사업 계획 공고.pdf",
+  "status": "skipped",
+  "note": "robots.txt가 첨부 다운로드 경로를 막고 서버도 직접 다운로드를 거절함",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국벤처투자-4031": {
+  "source": "한국벤처투자",
+  "title": "(동남권, 전북·강원) 지역혁신 벤처펀드 2023년 출자사업 계획 공고",
+  "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=4031",
+  "published": "2023-12-22",
+  "file": "붙임1. (동남권, 전북·강원)지역혁신 벤처펀드 2023년 출자사업 계획 공고.hwp",
+  "status": "skipped",
+  "note": "robots.txt가 첨부 다운로드 경로를 막고 서버도 직접 다운로드를 거절함",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "수출입은행-105932": {
+  "source": "수출입은행",
+  "title": "「K-바이오·백신 펀드」위탁운용사 선정계획 공고",
+  "url": "https://www.koreaexim.go.kr/HPHKBI039M01/105932",
+  "published": "2023-12-18",
+  "file": "「K-바이오·백신펀드」 위탁운용사 선정계획 공고_암호화해제.pdf",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2024-01-10",
+    "evidence": "접수마감시한 · 2024년 1월 10일"
+   }
+  ],
+  "tried": "2026-12-03",
+  "pages": 17
+ },
+ "한국벤처투자-4028": {
+  "source": "한국벤처투자",
+  "title": "모태펀드(보건계정) 2023년 12월 수시 출자사업 계획 공고",
+  "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=4028",
+  "published": "2023-12-18",
+  "file": "붙임1-1. 모태펀드(보건계정) 2023년 12월 수시 출자사업 계획 공고(안).pdf",
+  "status": "skipped",
+  "note": "robots.txt가 첨부 다운로드 경로를 막고 서버도 직접 다운로드를 거절함",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "KIF-855": {
+  "source": "KIF",
+  "title": "KIF투자조합 세무조정 회계법인 선정 공고",
+  "url": "https://www.ktoa.or.kr/ko/notice/bidding/view?detailsKey=855",
+  "published": "2023-12-12",
+  "file": "1. KIF투자조합 세무조정 회계법인 선정입찰공고문.hwp",
+  "status": "download_failed",
+  "note": "문서가 아닌 응답(접근 거절 가능성)",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국벤처투자-4007": {
+  "source": "한국벤처투자",
+  "title": "모태펀드(영화계정) 2023년 11월 수시 출자사업 계획 공고",
+  "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=4007",
+  "published": "2023-11-16",
+  "file": "붙임1. 모태펀드(영화계정) 2023년 11월 수시 출자사업 계획 공고.pdf",
+  "status": "skipped",
+  "note": "robots.txt가 첨부 다운로드 경로를 막고 서버도 직접 다운로드를 거절함",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국성장금융-769": {
+  "source": "한국성장금융",
+  "title": "「하나기업성장펀드」 2023년 위탁운용사 선정계획 공고",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=769&tab=1",
+  "published": "2023-11-01",
+  "file": "「하나기업성장펀드(3차년도)」 2023년 위탁운용사 선정계획 공고.pdf",
+  "status": "no_date",
+  "note": "",
+  "events": [],
+  "tried": "2026-12-03",
+  "pages": 7
+ },
+ "한국성장금융-759": {
+  "source": "한국성장금융",
+  "title": "「IBK 혁신성장펀드 1호」 23년 수시 위탁운용사 선정계획 공고",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=759&tab=1",
+  "published": "2023-10-17",
+  "file": "IBK 혁신성장펀드 1호 23년 수시 위탁운용사 선정계획 공고_vf.pdf",
+  "status": "no_date",
+  "note": "",
+  "events": [],
+  "tried": "2026-12-03",
+  "pages": 14
+ },
+ "신한자산운용-141": {
+  "source": "신한자산운용",
+  "title": "혁신성장펀드(성장지원펀드) 2023년 2차 위탁운용사 선정계획 (재)공고",
+  "url": "https://www.shinhanfund.com/ko/pc/board/noticeView?no=141",
+  "published": "2023-10-16",
+  "file": "2023년 제2차 혁신성장펀드(성장지원펀드) 선정 (재)공고문.pdf",
+  "status": "no_date",
+  "note": "",
+  "events": [],
+  "tried": "2026-12-03",
+  "pages": 9
+ },
+ "수출입은행-104925": {
+  "source": "수출입은행",
+  "title": "한국수출입은행 2023년 하반기 펀드 출자사업 공고",
+  "url": "https://www.koreaexim.go.kr/HPHKBI039M01/104925",
+  "published": "2023-10-10",
+  "file": "[붙임1] 수출입은행 중소중견기업 해외진출 펀드 출자사업 공고_암호화해제.hwp",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2023-10-30",
+    "evidence": "제안서 접수기한 o ’23. 10.30"
+   }
+  ],
+  "tried": "2026-12-03",
+  "pages": null
+ },
+ "신한자산운용-140": {
+  "source": "신한자산운용",
+  "title": "혁신성장펀드(성장지원펀드) 2023년 2차 출자사업 위탁운용사 지원 현황 공고",
+  "url": "https://www.shinhanfund.com/ko/pc/board/noticeView?no=140",
+  "published": "2023-09-25",
+  "file": "2023년 혁신성장펀드 2차 출자사업 위탁운용사 지원현황.pdf",
+  "status": "no_date",
+  "note": "",
+  "events": [],
+  "tried": "2026-12-03",
+  "pages": 1
+ },
+ "한국성장금융-756": {
+  "source": "한국성장금융",
+  "title": "「방산기술혁신 펀드(2차)」 위탁운용사 선정계획 공고",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=756&tab=1",
+  "published": "2023-09-20",
+  "file": "「 방산기술혁신 펀드(2차)」 위탁운용사 선정계획 공고.pdf",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2023-10-20",
+    "evidence": "접수일시 및 심사결과 발 표 ㅇ 접수 : 2023년 10월 20일"
+   }
+  ],
+  "tried": "2026-12-03",
+  "pages": 11
+ },
+ "한국성장금융-754": {
+  "source": "한국성장금융",
+  "title": "「혁신성장펀드」(혁신산업펀드) 2023년 2차 위탁운용사 선정계획 공고",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=754&tab=1",
+  "published": "2023-09-12",
+  "file": "[붙임1] 혁신성장펀드(혁신산업펀드) 2023년 2차 위탁운용사 선정계획 공고.pdf",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2023-10-10",
+    "evidence": "접수일시○ 2023년 10월 10일"
+   }
+  ],
+  "tried": "2026-12-03",
+  "pages": 9
+ },
+ "한국벤처투자-3962": {
+  "source": "한국벤처투자",
+  "title": "지역엔젤투자 재간접펀드 2023년 2차 출자사업 1차 심의결과",
+  "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=3962",
+  "published": "2023-09-12",
+  "file": "지역엔젤투자 재간접퍼드 2023년 2차 출자사업 1차 심의결과.pdf",
+  "status": "skipped",
+  "note": "robots.txt가 첨부 다운로드 경로를 막고 서버도 직접 다운로드를 거절함",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "신한자산운용-139": {
+  "source": "신한자산운용",
+  "title": "혁신성장펀드(성장지원펀드) 2023년 2차 위탁운용사 선정계획 공고",
+  "url": "https://www.shinhanfund.com/ko/pc/board/noticeView?no=139",
+  "published": "2023-09-12",
+  "file": "[신한자산운용] 2023년 제2차 혁신성장펀드(성장지원펀드) 선정 공고문.pdf",
+  "status": "no_date",
+  "note": "",
+  "events": [],
+  "tried": "2026-12-03",
+  "pages": 9
+ },
+ "한국벤처투자-3951": {
+  "source": "한국벤처투자",
+  "title": "모태펀드(중기부 소관) 2023년 8월 수시 출자사업 계획 공고",
+  "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=3951",
+  "published": "2023-08-31",
+  "file": "붙임1. 모태펀드(중기부 소관) 2023년 8월 수시 출자사업 계획 공고.pdf",
+  "status": "skipped",
+  "note": "robots.txt가 첨부 다운로드 경로를 막고 서버도 직접 다운로드를 거절함",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국벤처투자-3950": {
+  "source": "한국벤처투자",
+  "title": "모태펀드(보건계정) 2023년 8월 수시 출자사업 계획 공고",
+  "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=3950",
+  "published": "2023-08-31",
+  "file": "붙임1-1. 모태펀드(보건계정) 2023년 8월 수시 출자사업 계획 공고.pdf",
+  "status": "skipped",
+  "note": "robots.txt가 첨부 다운로드 경로를 막고 서버도 직접 다운로드를 거절함",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국벤처투자-3943": {
+  "source": "한국벤처투자",
+  "title": "모태펀드(특허계정) 2023년 8월 수시 출자사업 계획 공고",
+  "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=3943",
+  "published": "2023-08-25",
+  "file": "(붙임1)모태펀드(특허계정) 2023년 8월 수시 출자사업 계획 공고.pdf",
+  "status": "skipped",
+  "note": "robots.txt가 첨부 다운로드 경로를 막고 서버도 직접 다운로드를 거절함",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "교직원공제회-44724": {
+  "source": "교직원공제회",
+  "title": "2023년 한국교직원공제회 PEF 블라인드 펀드 위탁운용사 선정 공고",
+  "url": "https://www.ktcu.or.kr/PPW-CSB-000101/44724",
+  "published": "2023-08-11",
+  "file": "[붙임 1] 2023년 한국교직원공제회 PEF 블라인드 펀드 위탁운용사 선정 공고문.hwp",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2023-08-25",
+    "evidence": "2023년 8월 25일 • 제안서 접수 마감"
+   }
+  ],
+  "tried": "2026-12-03",
+  "pages": null
+ },
+ "한국성장금융-746": {
+  "source": "한국성장금융",
+  "title": "「IBK 혁신성장펀드 1호」 23년 정시사업 위탁운용사 선정계획 공고",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=746&tab=1",
+  "published": "2023-08-04",
+  "file": "IBK 혁신성장펀드 1호 23년 정시 위탁운용사 선정계획 공고_vff.hwp",
+  "status": "no_date",
+  "note": "",
+  "events": [],
+  "tried": "2026-12-03",
+  "pages": null
+ },
+ "한국성장금융-743": {
+  "source": "한국성장금융",
+  "title": "「반도체 생태계펀드」 1차년도 위탁운용사 선정계획 공고",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=743&tab=1",
+  "published": "2023-07-28",
+  "file": "「반도체 생태계펀드」1차년도 위탁운용사 선정계획 공고.pdf",
+  "status": "no_date",
+  "note": "",
+  "events": [],
+  "tried": "2026-12-03",
+  "pages": 8
+ },
+ "국민연금-KD202300000000145430": {
+  "source": "국민연금",
+  "title": "2023년 국민연금기금 벤처펀드 위탁운용사 선정계획 공고",
+  "url": "https://fund.nps.or.kr/impa/dlnginstslctnpbanclist/getOHEF0017M0.do?menuId=MN24000492#pstId=KD202300000000145430",
+  "published": "2023-07-27",
+  "file": "[붙임 1] 공고내용(2023년 국민연금기금 벤처펀드 위탁운용사 선정계획 공고).hwp",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2023-07-27",
+    "evidence": "7월 27일 ․제안서 제출"
+   }
+  ],
+  "tried": "2026-12-03",
+  "pages": null
+ },
+ "한국벤처투자-3917": {
+  "source": "한국벤처투자",
+  "title": "지역엔젤투자 재간접펀드 2023년 2차 출자사업 계획 공고",
+  "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=3917",
+  "published": "2023-07-25",
+  "file": "1. 지역엔젤투자 재간접펀드 2023년 2차 정시 출자사업 계획공고.pdf",
+  "status": "skipped",
+  "note": "robots.txt가 첨부 다운로드 경로를 막고 서버도 직접 다운로드를 거절함",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "농업정책보험금융원-13642": {
+  "source": "농업정책보험금융원",
+  "title": "농림수산식품모태펀드 '23년 하반기 추가(정기2차) 출자사업 계획 공고",
+  "url": "https://www.apfs.kr/front/board/boardContentsView.do?boardId=10026&menuId=41&contId=13642",
+  "published": "2023-07-24",
+  "file": "(붙임) `23년 하반기 추가(정기2차) 출자사업(농식품 계정) 계획 공고_최종_홈페이지.pdf",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2023-08-18",
+    "evidence": "2023. 8. 18. ( ) 제안서 접수 마감"
+   }
+  ],
+  "tried": "2026-12-03",
+  "pages": 8
+ },
+ "한국벤처투자-3908": {
+  "source": "한국벤처투자",
+  "title": "(부산, 충청, 대구·제주·광주) 지역혁신 벤처펀드 2023년 출자사업 계획 공고",
+  "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=3908",
+  "published": "2023-07-17",
+  "file": "붙임1. (부산, 충청, 대구·제주·광주)지역혁신 벤처펀드 2023년 출자사업 계획 공고.pdf",
+  "status": "skipped",
+  "note": "robots.txt가 첨부 다운로드 경로를 막고 서버도 직접 다운로드를 거절함",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국성장금융-739": {
+  "source": "한국성장금융",
+  "title": "「IBK 성장 M&A펀드」 위탁운용사 선정계획 공고",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=739&tab=1",
+  "published": "2023-07-03",
+  "file": "「IBK 성장 M&A펀드」 2023년도 위탁운용사 선정계획 공고.pdf",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2023-07-31",
+    "evidence": "접수일시 ◦ 2023년 7월 31일"
+   }
+  ],
+  "tried": "2026-12-03",
+  "pages": 15
+ },
+ "한국벤처투자-3891": {
+  "source": "한국벤처투자",
+  "title": "모태펀드(중기부 소관) 2023년 6월 수시 출자사업 계획 공고",
+  "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=3891",
+  "published": "2023-06-30",
+  "file": "붙임1. 모태펀드(중기부 소관) 2023년 6월 수시 출자사업 계획 공고.pdf",
+  "status": "skipped",
+  "note": "robots.txt가 첨부 다운로드 경로를 막고 서버도 직접 다운로드를 거절함",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국벤처투자-3880": {
+  "source": "한국벤처투자",
+  "title": "모태펀드(해양·문화계정) 2023년 6월 수시 출자사업 계획 공고",
+  "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=3880",
+  "published": "2023-06-21",
+  "file": "붙임 1. 모태펀드 2023년 6월 수시 출자사업 계획 공고.pdf",
+  "status": "skipped",
+  "note": "robots.txt가 첨부 다운로드 경로를 막고 서버도 직접 다운로드를 거절함",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국벤처투자-3875": {
+  "source": "한국벤처투자",
+  "title": "지역엔젤투자 재간접펀드 2023년 1차 출자사업 계획 공고",
+  "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=3875",
+  "published": "2023-06-20",
+  "file": "1. 지역엔젤투자 재간접펀드 2023년 1차 출자사업 계획 공고(안).pdf",
+  "status": "skipped",
+  "note": "robots.txt가 첨부 다운로드 경로를 막고 서버도 직접 다운로드를 거절함",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국성장금융-733": {
+  "source": "한국성장금융",
+  "title": "「제2차 중견기업 혁신펀드」 위탁운용사 선정계획 공고",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=733&tab=1",
+  "published": "2023-06-15",
+  "file": "230615_「제2차 중견기업 혁신펀드」 위탁운용사 선정계획 공고문_fin.pdf",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2023-07-14",
+    "evidence": "접수일시 및 심사결과 발 표 ○접수 : 2023년 7월 14일"
+   }
+  ],
+  "tried": "2026-12-03",
+  "pages": 9
+ },
+ "한국성장금융-729": {
+  "source": "한국성장금융",
+  "title": "「기술혁신전문펀드」 2023년 위탁운용사 선정계획 공고",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=729&tab=1",
+  "published": "2023-06-01",
+  "file": "「기술혁신전문펀드」 2023년도 위탁운용사 선정계획 공고.pdf",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2023-06-30",
+    "evidence": "‘23. 6. 30.(금) 제안서 접수"
+   }
+  ],
+  "tried": "2026-12-03",
+  "pages": 10
+ },
+ "한국벤처투자-3850": {
+  "source": "한국벤처투자",
+  "title": "모태펀드(특허청) 2023년 5월 수시 출자사업 계획 공고",
+  "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=3850",
+  "published": "2023-05-26",
+  "file": "(붙임1)모태펀드(특허청) 5월 수시 출자사업 계획 공고.pdf",
+  "status": "skipped",
+  "note": "robots.txt가 첨부 다운로드 경로를 막고 서버도 직접 다운로드를 거절함",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국성장금융-725": {
+  "source": "한국성장금융",
+  "title": "「코넥스 스케일업 펀드(2차)」 위탁운용사 선정계획 공고",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=725&tab=1",
+  "published": "2023-05-17",
+  "file": "「코넥스 스케일업 펀드(2차)」위탁운용사 선정계획 공고.pdf",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2023-06-14",
+    "evidence": "접수일시 ◦ 2023년 6월 14일"
+   }
+  ],
+  "tried": "2026-12-03",
+  "pages": 7
+ },
+ "한국벤처투자-3845": {
+  "source": "한국벤처투자",
+  "title": "모태펀드(문화계정) 2023년 5월 수시 출자사업 계획 공고",
+  "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=3845",
+  "published": "2023-05-17",
+  "file": "붙임 1. 모태펀드(문화계정) 2023년 5월 수시 출자사업 계획 공고.pdf",
+  "status": "skipped",
+  "note": "robots.txt가 첨부 다운로드 경로를 막고 서버도 직접 다운로드를 거절함",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국벤처투자-3842": {
+  "source": "한국벤처투자",
+  "title": "2023년 해외VC 글로벌 펀드 출자사업 계획 공고",
+  "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=3842",
+  "published": "2023-05-11",
+  "file": "붙임1. 2023년 해외VC 글로벌 펀드 출자사업 공고(국문).pdf",
+  "status": "skipped",
+  "note": "robots.txt가 첨부 다운로드 경로를 막고 서버도 직접 다운로드를 거절함",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국성장금융-715": {
+  "source": "한국성장금융",
+  "title": "「혁신성장펀드」(혁신산업펀드) 2023년 1차 위탁운용사 선정계획 공고",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=715&tab=1",
+  "published": "2023-04-28",
+  "file": "[붙임1] 혁신성장펀드(혁신산업펀드) 2023년 1차 위탁운용사 선정계획 공고.hwp",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2023-05-17",
+    "evidence": "접수일시 ○ 2023년 5월 17일"
+   }
+  ],
+  "tried": "2026-12-03",
+  "pages": null
+ },
+ "신한자산운용-133": {
+  "source": "신한자산운용",
+  "title": "혁신성장펀드(성장지원펀드) 2023년 1차 위탁운용사 선정계획 공고",
+  "url": "https://www.shinhanfund.com/ko/pc/board/noticeView?no=133",
+  "published": "2023-04-28",
+  "file": "붙임1. 혁신성장펀드(성장지원펀드) 2023년 1차 위탁운용사 선정계획 공고_FINAL.pdf",
+  "status": "no_date",
+  "note": "",
+  "events": [],
+  "tried": "2026-12-03",
+  "pages": 11
+ },
+ "교직원공제회-44703": {
+  "source": "교직원공제회",
+  "title": "2023년 한국교직원공제회 해외주식 글로벌 위탁운용사 선정 공고",
+  "url": "https://www.ktcu.or.kr/PPW-CSB-000101/44703",
+  "published": "2023-04-18",
+  "file": "2023년 해외주식 글로벌 위탁운용사 선정 공고(제안요청서).hwp",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2023-05-04",
+    "evidence": "제안서 접수 2023.04.20.(목) ~ 2023.05.04"
+   },
+   {
+    "type": "PT심사",
+    "date": "2023-05-11",
+    "evidence": "`23.05.11.(목) 선정예정 운용사 대상 현장 실사"
+   }
+  ],
+  "tried": "2026-12-03",
+  "pages": null
+ },
+ "국민연금-KD202300000000145154": {
+  "source": "국민연금",
+  "title": "2023년 국내 사모투자 위탁운용사 선정 공고",
+  "url": "https://fund.nps.or.kr/impa/dlnginstslctnpbanclist/getOHEF0017M0.do?menuId=MN24000492#pstId=KD202300000000145154",
+  "published": "2023-04-07",
+  "file": "[붙임 1] 공고내용(2023년 국내사모투자 위탁운용사 선정계획 공고).hwp",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2023-04-07",
+    "evidence": "2023년 4월 7일 ․제안서 제출"
+   }
+  ],
+  "tried": "2026-12-03",
+  "pages": null
+ },
+ "교직원공제회-44700": {
+  "source": "교직원공제회",
+  "title": "2023년 한국교직원공제회 해외주식 이머징 위탁운용사 선정 공고",
+  "url": "https://www.ktcu.or.kr/PPW-CSB-000101/44700",
+  "published": "2023-03-28",
+  "file": "2023년 해외주식 이머징 위탁운용사 선정 공고(제안요청서).hwp",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2023-04-12",
+    "evidence": "제안서 접수 2023.03.29.(수) ~ 2023.04.12"
+   },
+   {
+    "type": "PT심사",
+    "date": "2023-04-20",
+    "evidence": "`23.04.20.(목) 선정예정 운용사 대상 현장 실사"
+   }
+  ],
+  "tried": "2026-12-03",
+  "pages": null
+ },
+ "교직원공제회-44699": {
+  "source": "교직원공제회",
+  "title": "2023년 한국교직원공제회 국내주식 위탁운용사 선정 공고",
+  "url": "https://www.ktcu.or.kr/PPW-CSB-000101/44699",
+  "published": "2023-03-28",
+  "file": "1. 2023년 한국교직원공제회 국내주식 위탁운용사 선정 공고문 (제안요청서).hwp",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2023-04-10",
+    "evidence": "접수 기한 : 2023. 4. 10"
+   },
+   {
+    "type": "PT심사",
+    "date": "2023-05-24",
+    "evidence": "현장 실사 허위사실 발견 시 제외 조치 2023.05.24"
+   }
+  ],
+  "tried": "2026-12-03",
+  "pages": null
+ },
+ "한국벤처투자-3796": {
+  "source": "한국벤처투자",
+  "title": "한국모태펀드(문체부 등) 2023년 2차 정시 출자사업 변경 공고의 건",
+  "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=3796",
+  "published": "2023-03-21",
+  "file": "붙임1. 모태펀드(문체부 등) 2023년 2차 정시 출자사업 계획 변경 공고.hwp",
+  "status": "skipped",
+  "note": "robots.txt가 첨부 다운로드 경로를 막고 서버도 직접 다운로드를 거절함",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국벤처투자-3785": {
+  "source": "한국벤처투자",
+  "title": "한국모태펀드(교육계정) 2023년 2차 정시 출자사업 변경 공고의 건",
+  "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=3785",
+  "published": "2023-03-15",
+  "file": "붙임 1. 모태펀드(교육계정) 2023년 2차 정시 출자사업 계획 변경 공고.pdf",
+  "status": "skipped",
+  "note": "robots.txt가 첨부 다운로드 경로를 막고 서버도 직접 다운로드를 거절함",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국성장금융-705": {
+  "source": "한국성장금융",
+  "title": "「제1차 중견기업 혁신펀드」 위탁운용사 선정계획 공고",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=705&tab=1",
+  "published": "2023-03-09",
+  "file": "「제1차 중견기업 혁신펀드」위탁운용사 선정계획 공고문.pdf",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2023-04-06",
+    "evidence": "접수일시 및 심사결과 발 표 ○접수 : 2023년 4월 6일"
+   }
+  ],
+  "tried": "2026-12-03",
+  "pages": 8
+ },
+ "한국벤처투자-3784": {
+  "source": "한국벤처투자",
+  "title": "모태펀드 2023년 2차 정시 출자사업 계획 공고",
+  "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=3784",
+  "published": "2023-03-08",
+  "file": "붙임1. 모태펀드(중기부 소관) 2023년 2차 정시 출자사업 계획 공고.pdf",
+  "status": "skipped",
+  "note": "robots.txt가 첨부 다운로드 경로를 막고 서버도 직접 다운로드를 거절함",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "수출입은행-102943": {
+  "source": "수출입은행",
+  "title": "한국수출입은행 2023년 상반기 펀드 출자사업 공고",
+  "url": "https://www.koreaexim.go.kr/HPHKBI039M01/102943",
+  "published": "2023-03-02",
+  "file": "(붙임1) 23.上_수은_첨단전략산업_육성_펀드_출자사업_공고_암호화해제.hwp",
+  "status": "download_failed",
+  "note": "ConnectionError",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "농업정책보험금융원-13423": {
+  "source": "농업정책보험금융원",
+  "title": "농림수산식품모태펀드 '23년 정기 출자사업 계획 공고",
+  "url": "https://www.apfs.kr/front/board/boardContentsView.do?boardId=10026&menuId=41&contId=13423",
+  "published": "2023-02-20",
+  "file": "2023년 정기 출자사업(농식품 계정) 계획 공고_최종_홈페이지.pdf",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2023-03-17",
+    "evidence": "2023년 3월 17일 제안서접수 마감"
+   }
+  ],
+  "tried": "2026-12-03",
+  "pages": 23
+ },
+ "한국벤처투자-3752": {
+  "source": "한국벤처투자",
+  "title": "모태펀드(문화계정) 2023년 1차 정시 출자사업 계획 변경공고",
+  "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=3752",
+  "published": "2023-02-03",
+  "file": "붙임 1. 모태펀드(문화계정) 2023년 1차 정시 출자사업 계획 변경 공고.pdf",
+  "status": "skipped",
+  "note": "robots.txt가 첨부 다운로드 경로를 막고 서버도 직접 다운로드를 거절함",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국벤처투자-3748": {
+  "source": "한국벤처투자",
+  "title": "모태펀드(문화계정) 2023년 1차 정시 출자사업 계획 공고",
+  "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=3748",
+  "published": "2023-01-31",
+  "file": "붙임1.모태펀드(문화계정)2023년1차정시출자사업계획공고.pdf",
+  "status": "skipped",
+  "note": "robots.txt가 첨부 다운로드 경로를 막고 서버도 직접 다운로드를 거절함",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국벤처투자-3732": {
+  "source": "한국벤처투자",
+  "title": "모태펀드(중기부 소관) 2023년 1차 정시 출자사업 계획 공고",
+  "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=3732",
+  "published": "2023-01-04",
+  "file": "붙임 1. 모태펀드(중기부 소관) 2023년 1차 정시 출자사업 계획 공고.pdf",
+  "status": "skipped",
+  "note": "robots.txt가 첨부 다운로드 경로를 막고 서버도 직접 다운로드를 거절함",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국성장금융-690": {
+  "source": "한국성장금융",
+  "title": "「사회투자펀드」 위탁운용사 선정계획 공고",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=690&tab=1",
+  "published": "2022-12-29",
+  "file": "사회투자펀드 위탁운용사 선정계획 공고문.pdf",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2023-01-18",
+    "evidence": "제안 접수일시 ㅇ 2023년 1월 18일"
+   }
+  ],
+  "tried": "2026-12-03",
+  "pages": 10
+ },
+ "한국성장금융-689": {
+  "source": "한국성장금융",
+  "title": "「핀테크혁신펀드(4차)」 위탁운용사 선정계획 공고",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=689&tab=1",
+  "published": "2022-12-29",
+  "file": "붙임1. 핀테크혁신펀드(4차) 위탁운용사 선정계획 공고문.pdf",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2023-01-31",
+    "evidence": "접수일시 2023년 1월 31일"
+   }
+  ],
+  "tried": "2026-12-03",
+  "pages": 10
+ },
+ "KIF-827": {
+  "source": "KIF",
+  "title": "KIF투자조합 회계감사인 선정 입찰공고",
+  "url": "https://www.ktoa.or.kr/ko/notice/bidding/view?detailsKey=827",
+  "published": "2022-12-29",
+  "file": "1. KIF투자조합 회계감사인 선정 입찰공고문.pdf",
+  "status": "download_failed",
+  "note": "문서가 아닌 응답(접근 거절 가능성)",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국벤처투자-3725": {
+  "source": "한국벤처투자",
+  "title": "(동남권, 대구·제주·광주, 전북·강원) 지역혁신 벤처펀드 2022년 출자사업 계획 공고",
+  "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=3725",
+  "published": "2022-12-23",
+  "file": "붙임1. (동남권, 대구·제주·광주, 전북·강원)지역혁신 벤처펀드 2022년 출자사업 계획 공고.pdf",
+  "status": "skipped",
+  "note": "robots.txt가 첨부 다운로드 경로를 막고 서버도 직접 다운로드를 거절함",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국성장금융-686": {
+  "source": "한국성장금융",
+  "title": "「IBK뉴딜펀드」 2022년 2차 위탁운용사 선정계획 공고",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=686&tab=1",
+  "published": "2022-12-19",
+  "file": "붙임1.IBK뉴딜펀드 2022년(2차) 선정계획 공고문.pdf",
+  "status": "no_date",
+  "note": "",
+  "events": [],
+  "tried": "2026-12-03",
+  "pages": 8
+ },
+ "한국벤처투자-3716": {
+  "source": "한국벤처투자",
+  "title": "GEPS 글로벌 VC 펀드 출자사업 계획 공고",
+  "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=3716",
+  "published": "2022-11-29",
+  "file": "붙임1. GEPS 글로벌 VC 펀드 출자사업 공고문(국문).pdf",
+  "status": "skipped",
+  "note": "robots.txt가 첨부 다운로드 경로를 막고 서버도 직접 다운로드를 거절함",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "농업정책보험금융원-13338": {
+  "source": "농업정책보험금융원",
+  "title": "농림수산식품모태펀드 '22년 하반기 2차 수시 출자사업(농식품투자 계정) 공고",
+  "url": "https://www.apfs.kr/front/board/boardContentsView.do?boardId=10026&menuId=41&contId=13338",
+  "published": "2022-11-22",
+  "file": "(붙임) 22년 하반기 2차 수시 출자사업 계획 공고_홈페이지.pdf",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2022-11-30",
+    "evidence": "2022년11월30일 제안서접수 마감"
+   }
+  ],
+  "tried": "2026-12-03",
+  "pages": 36
+ },
+ "한국성장금융-663": {
+  "source": "한국성장금융",
+  "title": "「방산기술혁신 펀드」 위탁운용사 선정계획 공고",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=663&tab=1",
+  "published": "2022-10-12",
+  "file": "방산기술혁신 펀드 위탁운용사 선정계획 공고문.pdf",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2022-11-02",
+    "evidence": "접수일시 ㅇ 2022년 11월 2일"
+   }
+  ],
+  "tried": "2026-12-03",
+  "pages": 12
+ },
+ "한국벤처투자-3685": {
+  "source": "한국벤처투자",
+  "title": "모태펀드(중기부 소관) 2022년 10월 수시 출자사업 계획 공고",
+  "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=3685",
+  "published": "2022-10-06",
+  "file": "붙임1. 모태펀드(중기부 소관) 2022년 10월 수시 출자사업 계획 공고.pdf",
+  "status": "skipped",
+  "note": "robots.txt가 첨부 다운로드 경로를 막고 서버도 직접 다운로드를 거절함",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국성장금융-653": {
+  "source": "한국성장금융",
+  "title": "「혁신성장뉴딜펀드」 2022년 2차(기업투자) 위탁운용사 선정계획 공고",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=653&tab=1",
+  "published": "2022-09-19",
+  "file": "붙임1. 혁신성장뉴딜펀드 2022년 2차 선정계획(산은 성장금융 주관) 공고.pdf",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2022-10-17",
+    "evidence": "접수일시 ○ 2022년 10월 17일"
+   }
+  ],
+  "tried": "2026-12-03",
+  "pages": 13
+ },
+ "한국성장금융-651": {
+  "source": "한국성장금융",
+  "title": "「기술혁신전문펀드 3차」 위탁운용사 선정계획 공고",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=651&tab=1",
+  "published": "2022-09-16",
+  "file": "「기술혁신전문펀드 3차」 위탁운용사 선정계획 공고.pdf",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2022-10-07",
+    "evidence": "접수일시 및 심사결과 발 표 ○접수 : 2022년 10월 7일"
+   }
+  ],
+  "tried": "2026-12-03",
+  "pages": 8
+ },
+ "한국성장금융-645": {
+  "source": "한국성장금융",
+  "title": "「FRONT1 펀드(3차)」 위탁운용사 선정계획 공고",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=645&tab=1",
+  "published": "2022-09-13",
+  "file": "붙임1. FRONT1 펀드(3차) 위탁운용사 선정계획 공고문.pdf",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2022-10-11",
+    "evidence": "접수일시 ㅇ 2022년 10월 11일"
+   }
+  ],
+  "tried": "2026-12-03",
+  "pages": 8
+ },
+ "한국성장금융-643": {
+  "source": "한국성장금융",
+  "title": "「산업디지털전환 펀드 3호」 위탁운용사 선정계획 공고",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=643&tab=1",
+  "published": "2022-09-08",
+  "file": "「산업디지털전환펀드 3호」위탁운용사 선정계획 공고.pdf",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2022-10-07",
+    "evidence": "접수일시 ○ 2022년 10월 7일"
+   }
+  ],
+  "tried": "2026-12-03",
+  "pages": 7
+ },
+ "KIF-821": {
+  "source": "KIF",
+  "title": "KIF투자조합 운용 성과분석 연구용역 입찰공고(재공고)",
+  "url": "https://www.ktoa.or.kr/ko/notice/bidding/view?detailsKey=821",
+  "published": "2022-09-08",
+  "file": "1. 입찰공고문.pdf",
+  "status": "download_failed",
+  "note": "문서가 아닌 응답(접근 거절 가능성)",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "KIF-819": {
+  "source": "KIF",
+  "title": "KIF투자조합 운용 성과분석 연구용역 입찰공고",
+  "url": "https://www.ktoa.or.kr/ko/notice/bidding/view?detailsKey=819",
+  "published": "2022-08-17",
+  "file": "1. 입찰공고문.pdf",
+  "status": "download_failed",
+  "note": "문서가 아닌 응답(접근 거절 가능성)",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국벤처투자-3659": {
+  "source": "한국벤처투자",
+  "title": "모태펀드(특허계정) 2022년 8월 수시 출자사업 계획 공고",
+  "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=3659",
+  "published": "2022-08-17",
+  "file": "1. 220817_모태펀드(특허계정) 2022년 8월 수시 출자사업 계획 공고(안)_펀드운용4팀.pdf",
+  "status": "skipped",
+  "note": "robots.txt가 첨부 다운로드 경로를 막고 서버도 직접 다운로드를 거절함",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "수출입은행-101715": {
+  "source": "수출입은행",
+  "title": "「K-바이오·백신 펀드」 위탁운용사 선정계획 공고",
+  "url": "https://www.koreaexim.go.kr/HPHKBI039M01/101715",
+  "published": "2022-08-04",
+  "file": "「K-바이오·백신 펀드」 위탁운용사 선정계획 공고.pdf",
+  "status": "no_date",
+  "note": "",
+  "events": [],
+  "tried": "2026-12-03",
+  "pages": 18
+ },
+ "한국벤처투자-3655": {
+  "source": "한국벤처투자",
+  "title": "모태펀드(보건계정) 2022년 8월 수시 출자사업 계획 공고",
+  "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=3655",
+  "published": "2022-08-04",
+  "file": "붙임1. 모태펀드(보건계정) 2022년 8월 수시 출자사업 계획 공고.pdf",
+  "status": "skipped",
+  "note": "robots.txt가 첨부 다운로드 경로를 막고 서버도 직접 다운로드를 거절함",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "국민연금-KD202200000000144358": {
+  "source": "국민연금",
+  "title": "2022년 국민연금기금 벤처펀드 위탁운용사 선정계획 공고",
+  "url": "https://fund.nps.or.kr/impa/dlnginstslctnpbanclist/getOHEF0017M0.do?menuId=MN24000492#pstId=KD202200000000144358",
+  "published": "2022-08-04",
+  "file": "[붙임 1] 공고내용(2022년 국민연금기금 벤처펀드 위탁운용사 선정계획 공고).hwp",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2022-08-04",
+    "evidence": "8월 4일 ․제안서 제출"
+   }
+  ],
+  "tried": "2026-12-03",
+  "pages": null
+ },
+ "농업정책보험금융원-13230": {
+  "source": "농업정책보험금융원",
+  "title": "농림수산식품모태펀드 `22년 하반기 추가 출자사업(농식품 계정) 공고",
+  "url": "https://www.apfs.kr/front/board/boardContentsView.do?boardId=10026&menuId=41&contId=13230",
+  "published": "2022-07-27",
+  "file": "22년 하반기 추가 출자사업(농식품 계정) 계획 공고_홈페이지.pdf",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2022-08-25",
+    "evidence": "2022년 8월 25일 제안서접수 마감"
+   }
+  ],
+  "tried": "2026-12-03",
+  "pages": 33
+ },
+ "KIF-817": {
+  "source": "KIF",
+  "title": "2022년 하반기 KIF투자조합 업무집행조합원 선정계획 공고",
+  "url": "https://www.ktoa.or.kr/ko/notice/bidding/view?detailsKey=817",
+  "published": "2022-07-26",
+  "file": "KIF 하반기 업무집행조합원 선정 공고문.hwp",
+  "status": "download_failed",
+  "note": "문서가 아닌 응답(접근 거절 가능성)",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "수출입은행-101584": {
+  "source": "수출입은행",
+  "title": "한국수출입은행 2022년 하반기 펀드 출자사업 공고",
+  "url": "https://www.koreaexim.go.kr/HPHKBI039M01/101584",
+  "published": "2022-07-11",
+  "file": "(붙임1) 수출입은행_ESG_중소중견기업 해외진출펀드_출자사업_공고.hwp",
+  "status": "parse_failed",
+  "note": "UnicodeEncodeError",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국벤처투자-3630": {
+  "source": "한국벤처투자",
+  "title": "모태펀드(중기부 소관) 2022년 6월 수시 출자사업 계획 공고",
+  "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=3630",
+  "published": "2022-06-30",
+  "file": "붙임1. 모태펀드(중기부 소관) 2022년 6월 수시 출자사업 계획 공고.pdf",
+  "status": "skipped",
+  "note": "robots.txt가 첨부 다운로드 경로를 막고 서버도 직접 다운로드를 거절함",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국벤처투자-3626": {
+  "source": "한국벤처투자",
+  "title": "한국모태펀드 2022년 6월 수시(과기정통부) 출자사업 1차 심의 중 서류심사 결과",
+  "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=3626",
+  "published": "2022-06-24",
+  "file": "붙임. 220624_한국모태펀드(과기정통부) 2022년 6월 수시 출자사업 서류심사 결과(0).pdf",
+  "status": "skipped",
+  "note": "robots.txt가 첨부 다운로드 경로를 막고 서버도 직접 다운로드를 거절함",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국벤처투자-3606": {
+  "source": "한국벤처투자",
+  "title": "모태펀드(문체부 소관) 2022년 6월 수시 출자사업 계획 공고",
+  "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=3606",
+  "published": "2022-06-02",
+  "file": "붙임1. 모태펀드(문체부 소관) 2022년 6월 수시 출자사업 계획 공고.pdf",
+  "status": "skipped",
+  "note": "robots.txt가 첨부 다운로드 경로를 막고 서버도 직접 다운로드를 거절함",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국벤처투자-3604": {
+  "source": "한국벤처투자",
+  "title": "(충청/부산) 지역혁신 벤처펀드 2022년 출자사업 계획 공고",
+  "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=3604",
+  "published": "2022-05-31",
+  "file": "붙임1. 220530_(충청부산)지역혁신 벤처펀드 2022년 출자사업 계획 공고(안)_펀드운용2팀_최종.pdf",
+  "status": "skipped",
+  "note": "robots.txt가 첨부 다운로드 경로를 막고 서버도 직접 다운로드를 거절함",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국성장금융-621": {
+  "source": "한국성장금융",
+  "title": "「기술금융 투자펀드(8차)」 위탁운용사 선정계획 공고",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=621&tab=1",
+  "published": "2022-05-23",
+  "file": "「기술금융 투자펀드(8차)」 위탁운용사 선정계획 공고.pdf",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2022-07-14",
+    "evidence": "접수일시 2022년 7월 14일"
+   }
+  ],
+  "tried": "2026-12-03",
+  "pages": 9
+ },
+ "한국성장금융-620": {
+  "source": "한국성장금융",
+  "title": "「지역혁신창업 펀드」 위탁운용사 선정계획 공고",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=620&tab=1",
+  "published": "2022-05-23",
+  "file": "「지역혁신창업 펀드」 위탁운용사 선정계획 공고.pdf",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2022-06-10",
+    "evidence": "접수일시 ㅇ 2022년 6월 10일"
+   }
+  ],
+  "tried": "2026-12-03",
+  "pages": 15
+ },
+ "한국성장금융-619": {
+  "source": "한국성장금융",
+  "title": "「LP지분 세컨더리 펀드(4차)」 위탁운용사 선정계획 공고",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=619&tab=1",
+  "published": "2022-05-23",
+  "file": "「LP지분 세컨더리 펀드(4차)」 위탁운용사 선정계획 공고.pdf",
+  "status": "no_date",
+  "note": "",
+  "events": [],
+  "tried": "2026-12-03",
+  "pages": 7
+ },
+ "한국벤처투자-3598": {
+  "source": "한국벤처투자",
+  "title": "모태펀드(과기정통부) 2022년 6월 수시 출자사업 계획 공고",
+  "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=3598",
+  "published": "2022-05-23",
+  "file": "붙임1. 모태펀드(과기정통부) 2022년 6월 수시 출자사업 계획 공고.pdf",
+  "status": "skipped",
+  "note": "robots.txt가 첨부 다운로드 경로를 막고 서버도 직접 다운로드를 거절함",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "KIF-809": {
+  "source": "KIF",
+  "title": "KIF투자조합 업무집행조합원 선정계획 공고",
+  "url": "https://www.ktoa.or.kr/ko/notice/bidding/view?detailsKey=809",
+  "published": "2022-05-20",
+  "file": "2022년 KIF업무집행조합원 선정계획 공고.pdf",
+  "status": "download_failed",
+  "note": "문서가 아닌 응답(접근 거절 가능성)",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "교직원공제회-44652": {
+  "source": "교직원공제회",
+  "title": "2022년 한국교직원공제회 VC 블라인드 펀드 위탁운용사 선정 공고",
+  "url": "https://www.ktcu.or.kr/PPW-CSB-000101/44652",
+  "published": "2022-05-20",
+  "file": "2022년 한국교직원공제회 VC 블라인드 펀드 위탁운용사 선정 공고문.hwp",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2022-06-03",
+    "evidence": "2022년 6월 3일 ∙ 제안서 접수 마감"
+   }
+  ],
+  "tried": "2026-12-03",
+  "pages": null
+ },
+ "농업정책보험금융원-13126": {
+  "source": "농업정책보험금융원",
+  "title": "농림수산식품모태펀드 `22년 수시1차 출자사업(농식품 계정) 공고",
+  "url": "https://www.apfs.kr/front/board/boardContentsView.do?boardId=10026&menuId=41&contId=13126",
+  "published": "2022-05-16",
+  "file": "22년 수시1차 출자사업(농식품투자 계정) 계획 공고(안)_최종_공고.pdf",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2022-06-15",
+    "evidence": "2022년 6월 15일 제안서 접수 마감"
+   }
+  ],
+  "tried": "2026-12-03",
+  "pages": 42
+ },
+ "한국성장금융-614": {
+  "source": "한국성장금융",
+  "title": "「하나뉴딜국가대표성장펀드(2차년도)」 블라인드펀드 위탁운용사 선정계획 공고",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=614&tab=1",
+  "published": "2022-05-02",
+  "file": "「하나뉴딜국가대표성장펀드(2차년도)」 위탁운용사 선정계획 공고_fin.pdf",
+  "status": "no_date",
+  "note": "",
+  "events": [],
+  "tried": "2026-12-03",
+  "pages": 7
+ },
+ "한국벤처투자-3578": {
+  "source": "한국벤처투자",
+  "title": "모태펀드 2022년 5월 수시 출자사업 계획 공고",
+  "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=3578",
+  "published": "2022-04-29",
+  "file": "붙임1. 모태펀드 2022년 5월 수시 출자사업 계획 공고.pdf",
+  "status": "skipped",
+  "note": "robots.txt가 첨부 다운로드 경로를 막고 서버도 직접 다운로드를 거절함",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국벤처투자-3572": {
+  "source": "한국벤처투자",
+  "title": "2022년 해외VC 글로벌 펀드 출자사업 접수 현황",
+  "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=3572",
+  "published": "2022-04-27",
+  "file": "2022년 해외VC 글로벌 펀드 출자사업 접수현황.pdf",
+  "status": "skipped",
+  "note": "robots.txt가 첨부 다운로드 경로를 막고 서버도 직접 다운로드를 거절함",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국성장금융-611": {
+  "source": "한국성장금융",
+  "title": "「코넥스 스케일업 펀드(1차)」 위탁운용사 선정계획 공고",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=611&tab=1",
+  "published": "2022-04-06",
+  "file": "붙임1. 코넥스 스케일업 펀드(1차) 선정계획 공고문.pdf",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2022-05-04",
+    "evidence": "2022. 5. 4( ) 제안서 접수 마감"
+   }
+  ],
+  "tried": "2026-12-03",
+  "pages": 7
+ },
+ "한국벤처투자-3518": {
+  "source": "한국벤처투자",
+  "title": "2022년 해외VC 글로벌 펀드 출자사업 계획 공고",
+  "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=3518",
+  "published": "2022-03-30",
+  "file": "붙임1. 2022년 해외VC 글로벌 펀드 출자사업 공고(국문).pdf",
+  "status": "skipped",
+  "note": "robots.txt가 첨부 다운로드 경로를 막고 서버도 직접 다운로드를 거절함",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "국민연금-KD202200000000144009": {
+  "source": "국민연금",
+  "title": "2022년 국내 사모투자 위탁운용사 선정 공고",
+  "url": "https://fund.nps.or.kr/impa/dlnginstslctnpbanclist/getOHEF0017M0.do?menuId=MN24000492#pstId=KD202200000000144009",
+  "published": "2022-03-30",
+  "file": "[붙임1]공고내용(2022년 국내사모투자 위탁운용사 선정계획 공고).hwp",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2022-03-30",
+    "evidence": "2022년 3월 30일 ․제안서 제출"
+   }
+  ],
+  "tried": "2026-12-03",
+  "pages": null
+ },
+ "농업정책보험금융원-12775": {
+  "source": "농업정책보험금융원",
+  "title": "농림수산식품모태펀드 `22년 정기 출자사업 설명회 개최 안내",
+  "url": "https://www.apfs.kr/front/board/boardContentsView.do?boardId=10026&menuId=41&contId=12775",
+  "published": "2022-03-02",
+  "file": "오크우드 프리미어(코엑스) 오시는 길.pdf",
+  "status": "no_date",
+  "note": "",
+  "events": [],
+  "tried": "2026-12-03",
+  "pages": 2
+ },
+ "농업정책보험금융원-12774": {
+  "source": "농업정책보험금융원",
+  "title": "농림수산식품모태펀드 `22년 정기 출자사업 농식품투자 계정 공고",
+  "url": "https://www.apfs.kr/front/board/boardContentsView.do?boardId=10026&menuId=41&contId=12774",
+  "published": "2022-03-02",
+  "file": "22년 정기 출자사업(농식품투자 계정) 계획 공고(안)_최종_공고.pdf",
+  "status": "no_date",
+  "note": "",
+  "events": [],
+  "tried": "2026-12-03",
+  "pages": 45
+ },
+ "농업정책보험금융원-12759": {
+  "source": "농업정책보험금융원",
+  "title": "농림수산식품모태펀드 `22년 정기 출자사업 수산투자 계정 공고",
+  "url": "https://www.apfs.kr/front/board/boardContentsView.do?boardId=10026&menuId=41&contId=12759",
+  "published": "2022-02-25",
+  "file": "22년 정기 출자사업(수산투자 계정) 계획 공고_최종_공고.pdf",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2022-03-31",
+    "evidence": "2022. 3월31일 제안서접수 마감"
+   }
+  ],
+  "tried": "2026-12-03",
+  "pages": 17
+ },
+ "수출입은행-65330": {
+  "source": "수출입은행",
+  "title": "핵심전략산업 및 관련 공급망 투자를 위한 펀드 출자사업 공고",
+  "url": "https://www.koreaexim.go.kr/HPHKBI039M01/65330",
+  "published": "2022-02-23",
+  "file": "(첨부1) 사업공고_수출입_핵심전략산업 펀드_F_암호화해제.hwp",
+  "status": "download_failed",
+  "note": "ConnectionError",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국벤처투자-3497": {
+  "source": "한국벤처투자",
+  "title": "모태펀드 2022년 2차 정시 출자사업 계획 공고",
+  "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=3497",
+  "published": "2022-02-22",
+  "file": "붙임1. 모태펀드 2022년 2차 정시 출자사업 계획 공고(중기부 소관).pdf",
+  "status": "skipped",
+  "note": "robots.txt가 첨부 다운로드 경로를 막고 서버도 직접 다운로드를 거절함",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국성장금융-589": {
+  "source": "한국성장금융",
+  "title": "「IBK뉴딜펀드」 2022년 정시사업(1차) 위탁운용사 선정계획 공고",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=589&tab=1",
+  "published": "2022-01-28",
+  "file": "붙임1. IBK뉴딜펀드 2022년 정시사업(1차) 선정계획 공고.pdf",
+  "status": "no_date",
+  "note": "",
+  "events": [],
+  "tried": "2026-12-03",
+  "pages": 9
+ },
+ "한국벤처투자-3480": {
+  "source": "한국벤처투자",
+  "title": "모태펀드(문체부 소관) 2022년 1차 정시 출자사업 계획공고",
+  "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=3480",
+  "published": "2022-01-17",
+  "file": "붙임1. 모태펀드(문체부 소관) 2022년 1차 정시 출자사업 계획 공고문(안).pdf",
+  "status": "skipped",
+  "note": "robots.txt가 첨부 다운로드 경로를 막고 서버도 직접 다운로드를 거절함",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국성장금융-582": {
+  "source": "한국성장금융",
+  "title": "「정책형 뉴딜펀드」 2022년 1차(기업투자, 인프라) 위탁운용사 선정계획 공고",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=582&tab=1",
+  "published": "2022-01-07",
+  "file": "붙임1. 정책형 뉴딜펀드 2022년 1차(기업투자) 선정계획 공고문.pdf",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2022-02-03",
+    "evidence": "접수일시 ○ 2022년 2월 3일"
+   }
+  ],
+  "tried": "2026-12-03",
+  "pages": 12
+ },
+ "한국성장금융-575": {
+  "source": "한국성장금융",
+  "title": "「핀테크혁신펀드(3차)」 위탁운용사 선정계획 공고",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=575&tab=1",
+  "published": "2021-12-30",
+  "file": "핀테크혁신펀드(3차) 위탁운용사 선정계획 공고문_FF.pdf",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2022-02-08",
+    "evidence": "접수일시 2022년 2월 8일"
+   }
+  ],
+  "tried": "2026-12-03",
+  "pages": 10
+ },
+ "한국벤처투자-3420": {
+  "source": "한국벤처투자",
+  "title": "기술기업 첫걸음펀드 출자사업 1차 심의 결과",
+  "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=3420",
+  "published": "2021-12-21",
+  "file": "기술기업 첫걸음펀드 출자사업 1차 심의 결과.pdf",
+  "status": "skipped",
+  "note": "robots.txt가 첨부 다운로드 경로를 막고 서버도 직접 다운로드를 거절함",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국벤처투자-3418": {
+  "source": "한국벤처투자",
+  "title": "모태펀드 2022년 1차 정시 출자사업 계획 공고",
+  "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=3418",
+  "published": "2021-12-16",
+  "file": "모태펀드 2022년 1차 정시 출자사업 계획 공고.pdf",
+  "status": "skipped",
+  "note": "robots.txt가 첨부 다운로드 경로를 막고 서버도 직접 다운로드를 거절함",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국벤처투자-3416": {
+  "source": "한국벤처투자",
+  "title": "동남권 지역뉴딜 벤처펀드 2021년 출자사업 계획 공고",
+  "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=3416",
+  "published": "2021-12-14",
+  "file": "1. 동남권 지역뉴딜 벤처펀드 출자사업 계획 공고.pdf",
+  "status": "skipped",
+  "note": "robots.txt가 첨부 다운로드 경로를 막고 서버도 직접 다운로드를 거절함",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국벤처투자-3415": {
+  "source": "한국벤처투자",
+  "title": "한국모태펀드(지역뉴딜 벤처펀드) 2021년 출자사업 계획공고",
+  "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=3415",
+  "published": "2021-12-14",
+  "file": "1. 한국모태펀드(지역뉴딜 벤처펀드) 2021년 출자사업 계획공고.pdf",
+  "status": "skipped",
+  "note": "robots.txt가 첨부 다운로드 경로를 막고 서버도 직접 다운로드를 거절함",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국벤처투자-3394": {
+  "source": "한국벤처투자",
+  "title": "한국모태펀드 2021년 11월 수시(국토교통혁신계정) 출자사업 계획 공고",
+  "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=3394",
+  "published": "2021-11-12",
+  "file": "붙임1. 한국모태펀드 2021년 11월 수시 출자사업 계획 공고.pdf",
+  "status": "skipped",
+  "note": "robots.txt가 첨부 다운로드 경로를 막고 서버도 직접 다운로드를 거절함",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국벤처투자-3391": {
+  "source": "한국벤처투자",
+  "title": "기술기업첫걸음펀드 출자사업 공고",
+  "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=3391",
+  "published": "2021-11-12",
+  "file": "붙임1. 211112_기술기업첫걸음펀드 출자사업 계획 공고(안)_혁신투자팀_F.hwp",
+  "status": "skipped",
+  "note": "robots.txt가 첨부 다운로드 경로를 막고 서버도 직접 다운로드를 거절함",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국성장금융-548": {
+  "source": "한국성장금융",
+  "title": "「2021년 사회투자펀드」 위탁운용사 선정계획 공고",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=548&tab=1",
+  "published": "2021-11-01",
+  "file": "사회투자펀드 위탁운용사 선정계획 공고.pdf",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2021-11-22",
+    "evidence": "제안서 접수 '21.11.22"
+   }
+  ],
+  "tried": "2026-12-03",
+  "pages": 8
+ },
+ "한국성장금융-547": {
+  "source": "한국성장금융",
+  "title": "「사업재편펀드」 위탁운용사 선정계획 공고",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=547&tab=1",
+  "published": "2021-11-01",
+  "file": "사업재편펀드 위탁운용사 선정계획 공고.pdf",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2021-11-22",
+    "evidence": "접수일시 ㅇ 2021년 11월 22일"
+   }
+  ],
+  "tried": "2026-12-03",
+  "pages": 8
+ },
+ "농업정책보험금융원-12568": {
+  "source": "농업정책보험금융원",
+  "title": "농림수산식품모태펀드 '21년 정기2차 출자사업(농식품 계정) 공고",
+  "url": "https://www.apfs.kr/front/board/boardContentsView.do?boardId=10026&menuId=41&contId=12568",
+  "published": "2021-09-14",
+  "file": "'21년 정기2차 출자사업(농식품 계정) 계획 공고_최종본_홈페이지.hwp",
+  "status": "parse_failed",
+  "note": "UnicodeEncodeError",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "교직원공제회-44600": {
+  "source": "교직원공제회",
+  "title": "국내주식 위탁운용사 선정 공고",
+  "url": "https://www.ktcu.or.kr/PPW-CSB-000101/44600",
+  "published": "2021-09-14",
+  "file": "제안요청서.hwp",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2021-10-01",
+    "evidence": "접수 기한 : 2021. 10. 1"
+   },
+   {
+    "type": "PT심사",
+    "date": "2021-11-11",
+    "evidence": "현장실사 허위사실 발견 시 제외조치 ’21. 11. 11"
+   }
+  ],
+  "tried": "2026-12-03",
+  "pages": null
+ },
+ "한국성장금융-535": {
+  "source": "한국성장금융",
+  "title": "「정책형 뉴딜펀드」 2021년 국민참여 2차 위탁운용사 선정계획 공고",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=535&tab=1",
+  "published": "2021-09-10",
+  "file": "붙임1. 「정책형 뉴딜펀드」 2021년 국민참여 2차 위탁운용사 선정계획 공고.pdf",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2021-10-05",
+    "evidence": "접수일시 2021년 10월 5일"
+   }
+  ],
+  "tried": "2026-12-03",
+  "pages": 7
+ },
+ "한국벤처투자-3363": {
+  "source": "한국벤처투자",
+  "title": "충청 지역뉴딜 벤처펀드(물산업 펀드) 1차 심의 결과",
+  "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=3363",
+  "published": "2021-09-08",
+  "file": "210907_충청 지역뉴딜 벤처펀드(물산업 펀드) 출자사업 1차심의 결과_게시용.pdf",
+  "status": "skipped",
+  "note": "robots.txt가 첨부 다운로드 경로를 막고 서버도 직접 다운로드를 거절함",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국벤처투자-3359": {
+  "source": "한국벤처투자",
+  "title": "한국모태펀드 2021년 8월 수시(중기부 소관) 출자사업 접수 현황",
+  "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=3359",
+  "published": "2021-09-07",
+  "file": "한국모태펀드 2021년 8월 수시(중기부 소관) 출자사업 접수 현황.pdf",
+  "status": "skipped",
+  "note": "robots.txt가 첨부 다운로드 경로를 막고 서버도 직접 다운로드를 거절함",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국벤처투자-3356": {
+  "source": "한국벤처투자",
+  "title": "한국모태펀드 2021년 9월 수시(도시재생, 고용계정) 출자사업 계획 공고",
+  "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=3356",
+  "published": "2021-09-03",
+  "file": "붙임1. 210903_모태펀드 2021년 9월 수시 출자사업 계획 공고(안)_신사업투자1팀.pdf",
+  "status": "skipped",
+  "note": "robots.txt가 첨부 다운로드 경로를 막고 서버도 직접 다운로드를 거절함",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국벤처투자-3354": {
+  "source": "한국벤처투자",
+  "title": "한국모태펀드 2021년 8월 수시(중기부 소관) 출자사업 공고",
+  "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=3354",
+  "published": "2021-08-30",
+  "file": "(붙임1)한국모태펀드 2021년 8월 수시(중기부 소관) 출자사업 계획 공고.hwp",
+  "status": "skipped",
+  "note": "robots.txt가 첨부 다운로드 경로를 막고 서버도 직접 다운로드를 거절함",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국성장금융-527": {
+  "source": "한국성장금융",
+  "title": "「기술혁신전문펀드 2차」 위탁운용사 선정계획 공고",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=527&tab=1",
+  "published": "2021-08-26",
+  "file": "기술혁신전문펀드 2차년도 위탁운용사 선정계획 공고(안).pdf",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2021-09-17",
+    "evidence": "접수일시 및 심사결과 발 표 ○접수 : 2021년 9월 17일"
+   }
+  ],
+  "tried": "2026-12-03",
+  "pages": 7
+ },
+ "한국벤처투자-3332": {
+  "source": "한국벤처투자",
+  "title": "2021년 제2차 해외VC 글로벌 펀드 출자사업 계획 공고",
+  "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=3332",
+  "published": "2021-08-17",
+  "file": "2021년 제2차 해외VC 글로벌 펀드 출자사업 공고문.pdf",
+  "status": "skipped",
+  "note": "robots.txt가 첨부 다운로드 경로를 막고 서버도 직접 다운로드를 거절함",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국벤처투자-3328": {
+  "source": "한국벤처투자",
+  "title": "부산 지역뉴딜 벤처펀드 2021년 출자사업 계획 공고",
+  "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=3328",
+  "published": "2021-08-06",
+  "file": "1. 2021년 부산 지역뉴딜 벤처펀드 출자사업 계획 공고(안).hwp",
+  "status": "skipped",
+  "note": "robots.txt가 첨부 다운로드 경로를 막고 서버도 직접 다운로드를 거절함",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "농업정책보험금융원-12525": {
+  "source": "농업정책보험금융원",
+  "title": "농림수산식품모태펀드 '21년 수시2차 출자사업(수산 계정) 공고",
+  "url": "https://www.apfs.kr/front/board/boardContentsView.do?boardId=10026&menuId=41&contId=12525",
+  "published": "2021-08-04",
+  "file": "'21년 수시2차 출자사업(수산 계정) 계획 공고_홈페이지.hwp",
+  "status": "parse_failed",
+  "note": "UnicodeEncodeError",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국벤처투자-3326": {
+  "source": "한국벤처투자",
+  "title": "모태펀드 2021년 8월 수시(특허계정) 출자사업 계획 공고",
+  "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=3326",
+  "published": "2021-08-03",
+  "file": "붙임1. 한국모태펀드 2021년 8월 수시 출자사업 계획 공고.pdf",
+  "status": "skipped",
+  "note": "robots.txt가 첨부 다운로드 경로를 막고 서버도 직접 다운로드를 거절함",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국벤처투자-3322": {
+  "source": "한국벤처투자",
+  "title": "모태펀드 2021년 4차 정시 출자사업 계획 공고",
+  "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=3322",
+  "published": "2021-07-30",
+  "file": "붙임1. 모태펀드 2021년 4차 정시  출자사업 계획 공고문.pdf",
+  "status": "skipped",
+  "note": "robots.txt가 첨부 다운로드 경로를 막고 서버도 직접 다운로드를 거절함",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "국민연금-KD202100000000142573": {
+  "source": "국민연금",
+  "title": "2021년 국민연금기금 벤처펀드 위탁운용사 선정계획 공고",
+  "url": "https://fund.nps.or.kr/impa/dlnginstslctnpbanclist/getOHEF0017M0.do?menuId=MN24000492#pstId=KD202100000000142573",
+  "published": "2021-07-29",
+  "file": "[붙임 1] 공고내용(2021년 국민연금기금 벤처펀드 위탁운용사 선정계획 공고).hwp",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2021-07-29",
+    "evidence": "7월 29일 ․제안서 제출"
+   }
+  ],
+  "tried": "2026-12-03",
+  "pages": null
+ },
+ "한국벤처투자-3320": {
+  "source": "한국벤처투자",
+  "title": "충청 지역뉴딜 벤처펀드(물산업 펀드) 2021년 출자사업 계획 공고",
+  "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=3320",
+  "published": "2021-07-27",
+  "file": "붙임1. 충청 지역뉴딜 벤처펀드(물산업 펀드) 출자사업 계획 공고문.pdf",
+  "status": "skipped",
+  "note": "robots.txt가 첨부 다운로드 경로를 막고 서버도 직접 다운로드를 거절함",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국성장금융-517": {
+  "source": "한국성장금융",
+  "title": "「정책형 뉴딜펀드(미래차 R&D 펀드)」 위탁운용사 선정계획 공고",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=517&tab=1",
+  "published": "2021-07-26",
+  "file": "『미래차 R&D 펀드』 위탁운용사 선정계획 공고(안).pdf",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2021-08-13",
+    "evidence": "접수일시 및 심사결과 발 표 ○접수 : 2021년 8월 13일"
+   }
+  ],
+  "tried": "2026-12-03",
+  "pages": 7
+ },
+ "수출입은행-64253": {
+  "source": "수출입은행",
+  "title": "차세대 모빌리티 투자를 위한 펀드 출자사업 공고",
+  "url": "https://www.koreaexim.go.kr/HPHKBI039M01/64253",
+  "published": "2021-07-22",
+  "file": "1_(붙임)_사업공고_수출입 차세대 모빌리티_F_암호화해제.hwp",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "서류심사",
+    "date": "2021-08-10",
+    "evidence": "’21. 8. 10(화) (16:00시 限) ◦ 서류 심사"
+   }
+  ],
+  "tried": "2026-12-03",
+  "pages": null
+ },
+ "한국벤처투자-3314": {
+  "source": "한국벤처투자",
+  "title": "한국모태펀드 2021년 7월 수시(도시재생, 고용계정) 출자사업 계획 추가공고",
+  "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=3314",
+  "published": "2021-07-15",
+  "file": "붙임1. 210715_모태펀드 2021년 7월 수시 출자사업 계획 공고(안)_신사업투자1팀.pdf",
+  "status": "skipped",
+  "note": "robots.txt가 첨부 다운로드 경로를 막고 서버도 직접 다운로드를 거절함",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국벤처투자-3311": {
+  "source": "한국벤처투자",
+  "title": "모태펀드 2021년 7월 수시 출자사업 계획 공고",
+  "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=3311",
+  "published": "2021-07-08",
+  "file": "붙임1. 모태펀드 2021년 7월 수시 출자사업 계획 공고.pdf",
+  "status": "skipped",
+  "note": "robots.txt가 첨부 다운로드 경로를 막고 서버도 직접 다운로드를 거절함",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국성장금융-512": {
+  "source": "한국성장금융",
+  "title": "「시스템반도체상생펀드(2차)」 위탁운용사 선정계획 공고",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=512&tab=1",
+  "published": "2021-06-29",
+  "file": "시스템반도체상생펀드 2차년도 출자사업_선정계획공고_VVF.pdf",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2021-07-28",
+    "evidence": "접수일시 ㅇ 2021년 7월 28일"
+   }
+  ],
+  "tried": "2026-12-03",
+  "pages": 7
+ },
+ "한국성장금융-506": {
+  "source": "한국성장금융",
+  "title": "「하나뉴딜국가대표성장펀드」 2021년 위탁운용사 선정계획 공고",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=506&tab=1",
+  "published": "2021-06-18",
+  "file": "「하나뉴딜국가대표성장펀드」 위탁운용사 선정계획 공고.pdf",
+  "status": "no_date",
+  "note": "",
+  "events": [],
+  "tried": "2026-12-03",
+  "pages": 6
+ },
+ "한국벤처투자-3289": {
+  "source": "한국벤처투자",
+  "title": "모태펀드 2021년 6월 수시(영화계정) 출자사업 계획 추가공고",
+  "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=3289",
+  "published": "2021-06-14",
+  "file": "붙임1. 모태펀드 2021년 6월 수시(영화계정) 출자사업 계획 공고.pdf",
+  "status": "skipped",
+  "note": "robots.txt가 첨부 다운로드 경로를 막고 서버도 직접 다운로드를 거절함",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "농업정책보험금융원-12426": {
+  "source": "농업정책보험금융원",
+  "title": "농림수산식품모태펀드 2021년 수시 출자사업 공고",
+  "url": "https://www.apfs.kr/front/board/boardContentsView.do?boardId=10026&menuId=41&contId=12426",
+  "published": "2021-06-11",
+  "file": "농림수산식품모태펀드 2021년 수시 출자사업 계획 공고_최종_홈페이지.pdf",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2021-06-25",
+    "evidence": "2021. 6. 25.(금) 제안서 접수 마감"
+   }
+  ],
+  "tried": "2026-12-03",
+  "pages": 37
+ },
+ "한국벤처투자-3282": {
+  "source": "한국벤처투자",
+  "title": "한국모태펀드 2021년 6월 수시(해양계정) 출자사업 계획 공고",
+  "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=3282",
+  "published": "2021-06-03",
+  "file": "붙임1. 모태펀드 2021년 6월 수시(해양계정) 출자사업 계획 공고.pdf",
+  "status": "skipped",
+  "note": "robots.txt가 첨부 다운로드 경로를 막고 서버도 직접 다운로드를 거절함",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국성장금융-494": {
+  "source": "한국성장금융",
+  "title": "「디지털산업혁신펀드 2호 (정책형 뉴딜펀드)」 위탁운용사 선정계획 공고",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=494&tab=1",
+  "published": "2021-05-28",
+  "file": "「디지털산업혁신펀드 2호 (정책형 뉴딜펀드)」위탁운용사 선정계획 공고.pdf",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2021-06-30",
+    "evidence": "접수일시 2021년 6월 30일"
+   }
+  ],
+  "tried": "2026-12-03",
+  "pages": 7
+ },
+ "한국성장금융-489": {
+  "source": "한국성장금융",
+  "title": "「기업구조혁신펀드(III)」 위탁운용사 선정계획 공고",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=489&tab=1",
+  "published": "2021-05-17",
+  "file": "기업구조혁신펀드(Ⅲ) 위탁운용사 선정계획 공고.pdf",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2021-06-04",
+    "evidence": "접수일시 2021년 6월 4일"
+   },
+   {
+    "type": "선정발표",
+    "date": "2021-06-30",
+    "evidence": "2021.06.30.(수) 최종선정결과 발표"
+   }
+  ],
+  "tried": "2026-12-03",
+  "pages": 14
+ },
+ "한국벤처투자-3272": {
+  "source": "한국벤처투자",
+  "title": "한국모태펀드 2021년 3차 정시 출자사업 계획 공고",
+  "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=3272",
+  "published": "2021-05-10",
+  "file": "붙임1. 모태펀드 2021년 3차 정시 출자사업 계획 공고.hwp",
+  "status": "skipped",
+  "note": "robots.txt가 첨부 다운로드 경로를 막고 서버도 직접 다운로드를 거절함",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "교직원공제회-44569": {
+  "source": "교직원공제회",
+  "title": "2021년 한국교직원공제회 PEF 블라인드 펀드 위탁운용사 선정 공고",
+  "url": "https://www.ktcu.or.kr/PPW-CSB-000101/44569",
+  "published": "2021-04-30",
+  "file": "2021년 한국교직원공제회 PEF 블라인드 펀드 위탁운용사 선정 공고문.hwp",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2021-05-28",
+    "evidence": "2021년 5월 28일 ∙ 제안서 접수일"
+   }
+  ],
+  "tried": "2026-12-03",
+  "pages": null
+ },
+ "한국성장금융-482": {
+  "source": "한국성장금융",
+  "title": "「정책형 뉴딜펀드」 2021년 수시 위탁운용사 선정계획 공고",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=482&tab=1",
+  "published": "2021-04-23",
+  "file": "[붙임2-1]정책형 뉴딜펀드 2021년 수시(기업투자) 선정계획 공고문.pdf",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2021-05-18",
+    "evidence": "접수일시 2021년 5월 18일"
+   }
+  ],
+  "tried": "2026-12-03",
+  "pages": 13
+ },
+ "한국성장금융-481": {
+  "source": "한국성장금융",
+  "title": "「기술금융 투자펀드(7차)」 위탁운용사 선정계획 공고",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=481&tab=1",
+  "published": "2021-04-23",
+  "file": "「기술금융 투자펀드(7차)」 위탁운용사 선정계획 공고문.pdf",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2021-06-17",
+    "evidence": "접수일시 2021년 6월 17일"
+   }
+  ],
+  "tried": "2026-12-03",
+  "pages": 9
+ },
+ "한국성장금융-480": {
+  "source": "한국성장금융",
+  "title": "「은행권일자리펀드(3차)」 출자사업 질의응답 게시",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=480&tab=1",
+  "published": "2021-04-23",
+  "file": "첨부_은행권청년창업재단(D.CAMP 및 FRONT1)소개.pdf",
+  "status": "no_date",
+  "note": "",
+  "events": [],
+  "tried": "2026-12-03",
+  "pages": 25
+ },
+ "KIF-769": {
+  "source": "KIF",
+  "title": "KIF투자조합 업무집행조합원 선정계획 공고",
+  "url": "https://www.ktoa.or.kr/ko/notice/bidding/view?detailsKey=769",
+  "published": "2021-04-22",
+  "file": "(붙임1) 21년 KIF업무집행조합원 선정계획 공고문.pdf",
+  "status": "download_failed",
+  "note": "문서가 아닌 응답(접근 거절 가능성)",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국성장금융-477": {
+  "source": "한국성장금융",
+  "title": "「은행권일자리펀드(3차)」 위탁운용사 선정계획 공고",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=477&tab=1",
+  "published": "2021-04-09",
+  "file": "(공고)은행권일자리펀드 3차년도 하위펀드 결성_vf.pdf",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2021-05-12",
+    "evidence": "접수일시 2021년 5월 12일"
+   }
+  ],
+  "tried": "2026-12-03",
+  "pages": 9
+ },
+ "한국성장금융-471": {
+  "source": "한국성장금융",
+  "title": "「소재·부품·장비 분야 투자 전용 펀드(2차)」 위탁운용사 선정계획 공고",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=471&tab=1",
+  "published": "2021-04-01",
+  "file": "「소재·부품·장비 분야 투자 전용 펀드(2차)」 위탁운용사 선정계획 공고문.pdf",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2021-04-21",
+    "evidence": "접수일시 2021년 4월 21일"
+   }
+  ],
+  "tried": "2026-12-03",
+  "pages": 12
+ },
+ "교직원공제회-44563": {
+  "source": "교직원공제회",
+  "title": "국내주식 위탁운용사 선정 공고",
+  "url": "https://www.ktcu.or.kr/PPW-CSB-000101/44563",
+  "published": "2021-03-31",
+  "file": "제안요청서.hwp",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2021-04-09",
+    "evidence": "접수 기한 : 2021. 4. 9"
+   },
+   {
+    "type": "PT심사",
+    "date": "2021-05-13",
+    "evidence": "현장실사 허위사실 발견 시 제외조치 ’21. 5. 13"
+   }
+  ],
+  "tried": "2026-12-03",
+  "pages": null
+ },
+ "국민연금-KD202100000000141703": {
+  "source": "국민연금",
+  "title": "2021년 국내 사모투자 위탁운용사 선정 공고",
+  "url": "https://fund.nps.or.kr/impa/dlnginstslctnpbanclist/getOHEF0017M0.do?menuId=MN24000492#pstId=KD202100000000141703",
+  "published": "2021-03-26",
+  "file": "[붙임 1] 공고내용(2021년 국내사모투자 위탁운용사 선정계획 공고).hwp",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2021-03-26",
+    "evidence": "2021년 3월 26일 ․제안서 제출"
+   }
+  ],
+  "tried": "2026-12-03",
+  "pages": null
+ },
+ "농업정책보험금융원-12097": {
+  "source": "농업정책보험금융원",
+  "title": "농림수산식품모태펀드 2021년 정기 출자사업(농식품 계정) 공고",
+  "url": "https://www.apfs.kr/front/board/boardContentsView.do?boardId=10026&menuId=41&contId=12097",
+  "published": "2021-03-19",
+  "file": "농림수산식품모태펀드 2021년 정기 출자사업 계획 공고_농식품계정_최종.hwp",
+  "status": "parse_failed",
+  "note": "UnicodeEncodeError",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국벤처투자-3231": {
+  "source": "한국벤처투자",
+  "title": "2021년 해외VC 글로벌 펀드 출자사업 계획 공고",
+  "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=3231",
+  "published": "2021-03-11",
+  "file": "2021년 해외VC 글로벌 펀드 출자사업 공고문.pdf",
+  "status": "skipped",
+  "note": "robots.txt가 첨부 다운로드 경로를 막고 서버도 직접 다운로드를 거절함",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "농업정책보험금융원-11986": {
+  "source": "농업정책보험금융원",
+  "title": "농림수산식품모태펀드 2021년 정기 출자사업(수산 계정) 계획 공고",
+  "url": "https://www.apfs.kr/front/board/boardContentsView.do?boardId=10026&menuId=41&contId=11986",
+  "published": "2021-02-25",
+  "file": "농림수산식품모태펀드 2021년 정기 출자사업 계획 공고_수산계정.pdf",
+  "status": "download_failed",
+  "note": "문서가 아닌 응답(접근 거절 가능성)",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국벤처투자-3221": {
+  "source": "한국벤처투자",
+  "title": "모태펀드 2021년 2차 정시 출자사업 계획 공고",
+  "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=3221",
+  "published": "2021-02-24",
+  "file": "붙임1. 모태펀드 2021년 2차 정시 출자사업 계획 공고(안)(중기소관계정).pdf",
+  "status": "skipped",
+  "note": "robots.txt가 첨부 다운로드 경로를 막고 서버도 직접 다운로드를 거절함",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "수출입은행-63708": {
+  "source": "수출입은행",
+  "title": "글로벌 ESG 투자를 위한 펀드 출자사업 공고",
+  "url": "https://www.koreaexim.go.kr/HPHKBI039M01/63708",
+  "published": "2021-02-22",
+  "file": "1_사업공고_수은 글로벌 ESG 투자.pdf",
+  "status": "download_failed",
+  "note": "ConnectionError",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국성장금융-449": {
+  "source": "한국성장금융",
+  "title": "「IBK 뉴딜펀드」 2021년 정시 위탁운용사 선정계획 공고",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=449&tab=1",
+  "published": "2021-01-15",
+  "file": "붙임1.IBK뉴딜펀드 2021년 정시사업 위탁운용사 선정계획 공고문_vf.pdf",
+  "status": "no_date",
+  "note": "",
+  "events": [],
+  "tried": "2026-12-03",
+  "pages": 7
+ },
+ "한국벤처투자-3188": {
+  "source": "한국벤처투자",
+  "title": "한국모태펀드 2021년 1차 정시 출자사업(문체부 소관) 계획 공고",
+  "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=3188",
+  "published": "2021-01-14",
+  "file": "붙임1. 한국모태펀드 2021년 1차 정시(문체부 소관) 출자사업 계획 공고(안).pdf",
+  "status": "skipped",
+  "note": "robots.txt가 첨부 다운로드 경로를 막고 서버도 직접 다운로드를 거절함",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국성장금융-445": {
+  "source": "한국성장금융",
+  "title": "「정책형 뉴딜펀드」 2021년 정시 출자사업 온라인 설명회",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=445&tab=1",
+  "published": "2021-01-06",
+  "file": "붙임4. (201223)정책형 뉴딜펀드 운용 및 민간참여 활성화 방안.hwp",
+  "status": "parse_failed",
+  "note": "UnicodeEncodeError",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국성장금융-444": {
+  "source": "한국성장금융",
+  "title": "「핀테크혁신펀드(2차)」위탁운용사 선정계획 공고",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=444&tab=1",
+  "published": "2020-12-29",
+  "file": "붙임. 제2차 「핀테크혁신펀드」 위탁운용사 선정계획 공고문_FN.pdf",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2021-01-28",
+    "evidence": "접수일시 2021년 1월 28일"
+   }
+  ],
+  "tried": "2026-12-03",
+  "pages": 10
+ },
+ "한국성장금융-443": {
+  "source": "한국성장금융",
+  "title": "「정책형 뉴딜펀드」 2021년 정시 위탁운용사 선정계획 공고",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=443&tab=1",
+  "published": "2020-12-29",
+  "file": "붙임1.정책형 뉴딜펀드 2021년 정시(기업투자) 위탁운용사 선정계획 공고문.pdf",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2021-01-26",
+    "evidence": "접수일시 2021년 1월 26일"
+   }
+  ],
+  "tried": "2026-12-03",
+  "pages": 13
+ },
+ "한국벤처투자-3178": {
+  "source": "한국벤처투자",
+  "title": "모태펀드 2021년 1차 정시 출자사업 계획 공고",
+  "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=3178",
+  "published": "2020-12-17",
+  "file": "붙임1. 모태펀드 2021년 1차 정시 출자사업 계획 공고.pdf",
+  "status": "skipped",
+  "note": "robots.txt가 첨부 다운로드 경로를 막고 서버도 직접 다운로드를 거절함",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "교직원공제회-44518": {
+  "source": "교직원공제회",
+  "title": "해외채권 일임계정(SMA) 국내 위탁운용사 풀 선정 공고",
+  "url": "https://www.ktcu.or.kr/PPW-CSB-000101/44518",
+  "published": "2020-11-03",
+  "file": "제안요청서.pdf",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2020-11-05",
+    "evidence": "제안서 접수 목 목 정오2020. 11. 05"
+   }
+  ],
+  "tried": "2026-12-03",
+  "pages": 19
+ },
+ "한국성장금융-417": {
+  "source": "한국성장금융",
+  "title": "「사회투자펀드」 위탁운용사 선정계획 공고",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=417&tab=1",
+  "published": "2020-10-12",
+  "file": "2020년 사회투자펀드 위탁운용사 선정계획 공고_vf.pdf",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2020-11-20",
+    "evidence": "제안서 접수 '20.11.20"
+   }
+  ],
+  "tried": "2026-12-03",
+  "pages": 8
+ },
+ "한국성장금융-416": {
+  "source": "한국성장금융",
+  "title": "「과학기술 성장펀드」 위탁운용사 선정계획 공고",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=416&tab=1",
+  "published": "2020-10-07",
+  "file": "201007-(공고문)과학기술 성장펀드 위탁운용사 선정계획 공고.pdf",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2020-10-26",
+    "evidence": "접수일시 2020년 10월 26일"
+   }
+  ],
+  "tried": "2026-12-03",
+  "pages": 7
+ },
+ "한국벤처투자-3139": {
+  "source": "한국벤처투자",
+  "title": "모태펀드 2020년 수시 출자사업 계획 변경공고",
+  "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=3139",
+  "published": "2020-09-29",
+  "file": "붙임1. 모태펀드 2020년 수시 출자사업 계획 변경공고.pdf",
+  "status": "skipped",
+  "note": "robots.txt가 첨부 다운로드 경로를 막고 서버도 직접 다운로드를 거절함",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국벤처투자-3138": {
+  "source": "한국벤처투자",
+  "title": "한국모태펀드 2020년 4차 정시 출자사업 계획 공고",
+  "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=3138",
+  "published": "2020-09-28",
+  "file": "붙임1. 한국모태펀드 2020년 4차 정시 출자사업 계획 공고.hwp",
+  "status": "skipped",
+  "note": "robots.txt가 첨부 다운로드 경로를 막고 서버도 직접 다운로드를 거절함",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "농업정책보험금융원-11594": {
+  "source": "농업정책보험금융원",
+  "title": "농림수산식품모태펀드 2020년 수시2차 출자사업 공고",
+  "url": "https://www.apfs.kr/front/board/boardContentsView.do?boardId=10026&menuId=41&contId=11594",
+  "published": "2020-09-21",
+  "file": "농림수산식품모태펀드 2020년 수시2차 출자사업 계획 공고.hwp",
+  "status": "parse_failed",
+  "note": "UnicodeEncodeError",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국성장금융-411": {
+  "source": "한국성장금융",
+  "title": "「IBK혁신솔루션펀드」 위탁운용사 선정계획 공고",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=411&tab=1",
+  "published": "2020-09-21",
+  "file": "IBK혁신솔루션펀드 위탁운용사 선정계획 공고문.pdf",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2020-10-26",
+    "evidence": "2020년 10월 26일(월) 제안서 접수"
+   }
+  ],
+  "tried": "2026-12-03",
+  "pages": 8
+ },
+ "한국성장금융-408": {
+  "source": "한국성장금융",
+  "title": "「포스코신성장1호펀드」 위탁운용사 선정계획 공고",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=408&tab=1",
+  "published": "2020-09-16",
+  "file": "[공고문] 포스코신성장1호펀드 위탁운용사 선정계획 공고.pdf",
+  "status": "no_date",
+  "note": "",
+  "events": [],
+  "tried": "2026-12-03",
+  "pages": 7
+ },
+ "한국벤처투자-3127": {
+  "source": "한국벤처투자",
+  "title": "한국모태펀드 2020년 9월 수시(특허계정) 출자사업 계획 공고",
+  "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=3127",
+  "published": "2020-09-11",
+  "file": "붙임1. 한국모태펀드 2020년 9월 수시(특허계정) 출자사업 공고.pdf",
+  "status": "skipped",
+  "note": "robots.txt가 첨부 다운로드 경로를 막고 서버도 직접 다운로드를 거절함",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "교직원공제회-44507": {
+  "source": "교직원공제회",
+  "title": "2020년 한국교직원공제회 VC 블라인드 펀드 위탁운용사 선정 공고",
+  "url": "https://www.ktcu.or.kr/PPW-CSB-000101/44507",
+  "published": "2020-08-26",
+  "file": "2020년 한국교직원공제회 VC 블라인드 펀드 위탁운용사 선정 공고문.hwp",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2020-09-24",
+    "evidence": "2020년 9월 24일 ∙ 제안서 접수 마감"
+   }
+  ],
+  "tried": "2026-12-03",
+  "pages": null
+ },
+ "한국벤처투자-3116": {
+  "source": "한국벤처투자",
+  "title": "모태펀드 2020년 3차 정시 출자사업 계획 공고",
+  "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=3116",
+  "published": "2020-08-15",
+  "file": "붙임1.모태펀드2020년3차정시출자사업공고.pdf",
+  "status": "skipped",
+  "note": "robots.txt가 첨부 다운로드 경로를 막고 서버도 직접 다운로드를 거절함",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "국민연금-KD202000000000140526": {
+  "source": "국민연금",
+  "title": "2020년 국내 사모투자 위탁운용사 선정 공고",
+  "url": "https://fund.nps.or.kr/impa/dlnginstslctnpbanclist/getOHEF0017M0.do?menuId=MN24000492#pstId=KD202000000000140526",
+  "published": "2020-08-03",
+  "file": "[붙임 1] 공고내용(2020년 국민연금기금 벤처펀드 위탁운용사 선정계획 공고).hwp",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2020-08-03",
+    "evidence": "8월 3일 ․제안서 제출"
+   }
+  ],
+  "tried": "2026-12-03",
+  "pages": null
+ },
+ "한국성장금융-391": {
+  "source": "한국성장금융",
+  "title": "「GIFT 3차(디지털 산업혁신 펀드)」 위탁운용사 선정계획 공고",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=391&tab=1",
+  "published": "2020-07-16",
+  "file": "GIFT 3차(디지털 산업혁신 펀드) 위탁운용사 선정계획 공고.pdf",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2020-08-19",
+    "evidence": "접수일시 2020년 8월 19일"
+   }
+  ],
+  "tried": "2026-12-03",
+  "pages": 8
+ },
+ "농업정책보험금융원-11203": {
+  "source": "농업정책보험금융원",
+  "title": "농림수산식품모태펀드 2020년 정기2차 출자사업 공고",
+  "url": "https://www.apfs.kr/front/board/boardContentsView.do?boardId=10026&menuId=41&contId=11203",
+  "published": "2020-07-01",
+  "file": "농림수산식품모태펀드 2020년 정기 2차(하반기) 출자사업 계획 공고_홈페이지.hwp",
+  "status": "parse_failed",
+  "note": "UnicodeEncodeError",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국벤처투자-3080": {
+  "source": "한국벤처투자",
+  "title": "2020년 7월 수시(스포츠계정)  출자사업 계획 공고",
+  "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=3080",
+  "published": "2020-07-01",
+  "file": "붙임1. 한국모태펀드 2020년 7월 수시(스포츠계정) 출자사업 계획 공고(안).pdf",
+  "status": "skipped",
+  "note": "robots.txt가 첨부 다운로드 경로를 막고 서버도 직접 다운로드를 거절함",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국성장금융-383": {
+  "source": "한국성장금융",
+  "title": "「2020년 글로벌 스케일업 펀드」 위탁운용사 선정계획 공고",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=383&tab=1",
+  "published": "2020-06-30",
+  "file": "[공고문] 글로벌스케일업펀드 위탁운용사 선정계획 공고.pdf",
+  "status": "no_date",
+  "note": "",
+  "events": [],
+  "tried": "2026-12-03",
+  "pages": 7
+ },
+ "KIF-748": {
+  "source": "KIF",
+  "title": "KIF투자조합 업무집행조합원 선정계획 공고",
+  "url": "https://www.ktoa.or.kr/ko/notice/bidding/view?detailsKey=748",
+  "published": "2020-06-15",
+  "file": "(붙임1) KIF투자조합 업무집행조합원 선정계획 공고문.pdf",
+  "status": "download_failed",
+  "note": "문서가 아닌 응답(접근 거절 가능성)",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국성장금융-376": {
+  "source": "한국성장금융",
+  "title": "「FRONT1 펀드」 출자사업 제안 관련 디캠프 및 프론트원 소개자료",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=376&tab=1",
+  "published": "2020-06-08",
+  "file": "첨부 1. 디캠프 및 프론트원 소개자료.pdf",
+  "status": "no_date",
+  "note": "",
+  "events": [],
+  "tried": "2026-12-03",
+  "pages": 25
+ },
+ "한국성장금융-375": {
+  "source": "한국성장금융",
+  "title": "「기업구조혁신펀드(II)」 위탁운용사 선정계획 공고",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=375&tab=1",
+  "published": "2020-06-05",
+  "file": "[공고문] 기업구조혁신펀드(II) 위탁운용사 선정계획 공고.pdf",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2020-06-30",
+    "evidence": "접수일시 2020년 6월 30일"
+   },
+   {
+    "type": "선정발표",
+    "date": "2020-07-31",
+    "evidence": "2020.07.31.(금) 최종선정결과 발표"
+   }
+  ],
+  "tried": "2026-12-03",
+  "pages": 11
+ },
+ "농업정책보험금융원-10838": {
+  "source": "농업정책보험금융원",
+  "title": "농림수산식품모태펀드 2020년 수시 출자사업 공고",
+  "url": "https://www.apfs.kr/front/board/boardContentsView.do?boardId=10026&menuId=41&contId=10838",
+  "published": "2020-05-15",
+  "file": "농림수산식품모태펀드 2020년 수시 출자사업 계획 공고_홈페이지.hwp",
+  "status": "parse_failed",
+  "note": "UnicodeEncodeError",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국성장금융-367": {
+  "source": "한국성장금융",
+  "title": "「은행권 스타트업 동행펀드」 출자사업 제안 관련 디캠프 및 프론트원 소개자료",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=367&tab=1",
+  "published": "2020-05-15",
+  "file": "은행권청년창업재단 소개.pdf",
+  "status": "no_date",
+  "note": "",
+  "events": [],
+  "tried": "2026-12-03",
+  "pages": 1
+ },
+ "교직원공제회-44480": {
+  "source": "교직원공제회",
+  "title": "해외채권 재간접 위탁운용사 풀 선정 공고",
+  "url": "https://www.ktcu.or.kr/PPW-CSB-000101/44480",
+  "published": "2020-05-14",
+  "file": "제안요청서.pdf",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2020-05-15",
+    "evidence": "제안서 접수 금 금 정오2020. 05. 15"
+   },
+   {
+    "type": "PT심사",
+    "date": "2020-05-29",
+    "evidence": "’20. 05. 29( ) ] 제안서를 기반으로 한 구술심사"
+   }
+  ],
+  "tried": "2026-12-03",
+  "pages": 18
+ },
+ "한국벤처투자-3042": {
+  "source": "한국벤처투자",
+  "title": "하나-KVIC 유니콘 모펀드 출자사업 계획 공고",
+  "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=3042",
+  "published": "2020-05-08",
+  "file": "붙임1. 하나-KVIC 유니콘 모펀드 출자사업 계획 공고문.pdf",
+  "status": "skipped",
+  "note": "robots.txt가 첨부 다운로드 경로를 막고 서버도 직접 다운로드를 거절함",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "교직원공제회-44477": {
+  "source": "교직원공제회",
+  "title": "한국교직원공제회 외화거래은행 선정 공고",
+  "url": "https://www.ktcu.or.kr/PPW-CSB-000101/44477",
+  "published": "2020-05-06",
+  "file": "제안요청서.hwp",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2020-06-05",
+    "evidence": "제출기한 : 2020년 6월 5일"
+   }
+  ],
+  "tried": "2026-12-03",
+  "pages": null
+ },
+ "한국성장금융-357": {
+  "source": "한국성장금융",
+  "title": "기술금융, 은행권스타트업, FRONT1, 시스템반도체펀드 위탁운용사 선정계획 공고",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=357&tab=1",
+  "published": "2020-04-29",
+  "file": "「기술금융 투자펀드(6차)」 위탁운용사 선정 계획 공고문_vf.pdf",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2020-06-30",
+    "evidence": "접수일시 2020년 6월 30일"
+   }
+  ],
+  "tried": "2026-12-03",
+  "pages": 9
+ },
+ "교직원공제회-44476": {
+  "source": "교직원공제회",
+  "title": "국내주식 위탁운용사 선정 공고",
+  "url": "https://www.ktcu.or.kr/PPW-CSB-000101/44476",
+  "published": "2020-04-29",
+  "file": "제안요청서.hwp",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2020-05-12",
+    "evidence": "접수 기한 : 2020. 5. 12"
+   },
+   {
+    "type": "PT심사",
+    "date": "2020-06-04",
+    "evidence": "현장실사 허위사실 발견 시 제외조치 ’20. 6. 4"
+   }
+  ],
+  "tried": "2026-12-03",
+  "pages": null
+ },
+ "수출입은행-62512": {
+  "source": "수출입은행",
+  "title": "「K-BIO 신성장 펀드」 사업공고",
+  "url": "https://www.koreaexim.go.kr/HPHKBI039M01/62512",
+  "published": "2020-04-28",
+  "file": "1_수은_KBIO_신성장펀드_사업공고(안)_f.hwp",
+  "status": "download_failed",
+  "note": "ConnectionError",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국벤처투자-3035": {
+  "source": "한국벤처투자",
+  "title": "한국모태펀드 2020년 2차 정시 출자사업 변경공고",
+  "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=3035",
+  "published": "2020-04-28",
+  "file": "붙임1. 한국모태펀드 2020년 2차 정시 출자사업 계획 변경공고(안).pdf",
+  "status": "skipped",
+  "note": "robots.txt가 첨부 다운로드 경로를 막고 서버도 직접 다운로드를 거절함",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국성장금융-353": {
+  "source": "한국성장금융",
+  "title": "「기술혁신전문펀드 1차(제조업R&D펀드)」 위탁운용사 선정계획 공고",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=353&tab=1",
+  "published": "2020-04-22",
+  "file": "기술혁신전문펀드 1차(제조업R&D펀드) 위탁운용사 선정계획 공고.pdf",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2020-05-21",
+    "evidence": "접수일시 2020년 5월 21일"
+   }
+  ],
+  "tried": "2026-12-03",
+  "pages": 7
+ },
+ "한국벤처투자-3030": {
+  "source": "한국벤처투자",
+  "title": "한국모태펀드 2020년 1차 정시 출자사업 추가공고 안내",
+  "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=3030",
+  "published": "2020-04-13",
+  "file": "한국모태펀드 2020년 1차정시 출자사업 추가공고.pdf",
+  "status": "skipped",
+  "note": "robots.txt가 첨부 다운로드 경로를 막고 서버도 직접 다운로드를 거절함",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "수출입은행-62404": {
+  "source": "수출입은행",
+  "title": "수은 글로벌 바이오헬스-K 펀드(가칭) 사업공고(접수마감)",
+  "url": "https://www.koreaexim.go.kr/HPHKBI039M01/62404",
+  "published": "2020-04-03",
+  "file": "1_(첨부)_수은 글로벌 바이오헬스K 펀드_사업공고(안).pdf",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2020-04-17",
+    "evidence": "제안서 접수 마감일 : ’20. 4. 17"
+   }
+  ],
+  "tried": "2026-12-03",
+  "pages": 4
+ },
+ "국민연금-KD202000000000138084": {
+  "source": "국민연금",
+  "title": "2020년 국내 사모투자 위탁운용사 선정 공고",
+  "url": "https://fund.nps.or.kr/impa/dlnginstslctnpbanclist/getOHEF0017M0.do?menuId=MN24000492#pstId=KD202000000000138084",
+  "published": "2020-03-27",
+  "file": "[붙임1] 공고내용(2020년 국내사모투자 위탁운용사 선정계획 공고).hwp",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2020-03-27",
+    "evidence": "2020년 3월 27일 ․제안서 제출"
+   }
+  ],
+  "tried": "2026-12-03",
+  "pages": null
+ },
+ "한국성장금융-343": {
+  "source": "한국성장금융",
+  "title": "「소재·부품·장비 기업 성장 펀드」위탁운용사 추가 선정계획 공고",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=343&tab=1",
+  "published": "2020-03-17",
+  "file": "붙임_소부장기업성장펀드 추가 선정계획 공고문.pdf",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2020-04-06",
+    "evidence": "접수일시 o 2020년 4월 6일"
+   }
+  ],
+  "tried": "2026-12-03",
+  "pages": 7
+ },
+ "한국성장금융-342": {
+  "source": "한국성장금융",
+  "title": "「은행권일자리펀드(2차)」 출자사업 질의응답 게시",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=342&tab=1",
+  "published": "2020-03-13",
+  "file": "첨부1_은행권청년창업재단 소개.pdf",
+  "status": "no_date",
+  "note": "",
+  "events": [],
+  "tried": "2026-12-03",
+  "pages": 1
+ },
+ "한국벤처투자-3010": {
+  "source": "한국벤처투자",
+  "title": "한국모태펀드 2020년 1차 정시 출자사업 추가안내",
+  "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=3010",
+  "published": "2020-03-02",
+  "file": "1. 한국모태펀드 2020년 1차 정시 출자사업 추가안내.pdf",
+  "status": "skipped",
+  "note": "robots.txt가 첨부 다운로드 경로를 막고 서버도 직접 다운로드를 거절함",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국성장금융-338": {
+  "source": "한국성장금융",
+  "title": "2020년 제1차 성장지원펀드 제안서 접수방식 변경 재안내",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=338&tab=1",
+  "published": "2020-02-28",
+  "file": "2020년 제1차 성장지원펀드 제안서 접수 재안내.pdf",
+  "status": "no_date",
+  "note": "",
+  "events": [],
+  "tried": "2026-12-03",
+  "pages": 1
+ },
+ "한국성장금융-337": {
+  "source": "한국성장금융",
+  "title": "「은행권일자리펀드(2차)」 위탁운용사 선정계획 공고",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=337&tab=1",
+  "published": "2020-02-28",
+  "file": "은행권일자리펀드(2차) 위탁운용사 선정계획 공고.pdf",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2020-03-31",
+    "evidence": "접수일시 2020년 3월 31일"
+   }
+  ],
+  "tried": "2026-12-03",
+  "pages": 9
+ },
+ "한국벤처투자-3007": {
+  "source": "한국벤처투자",
+  "title": "한국모태펀드 2020년 교육계정 출자사업 계획 변경 공고",
+  "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=3007",
+  "published": "2020-02-27",
+  "file": "1. (수정공고)한국모태펀드 2020년 교육계정 출자사업 공고(안)_수정.pdf",
+  "status": "skipped",
+  "note": "robots.txt가 첨부 다운로드 경로를 막고 서버도 직접 다운로드를 거절함",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "농업정책보험금융원-10153": {
+  "source": "농업정책보험금융원",
+  "title": "농림수산식품모태펀드 2020년 정기 출자사업 공고",
+  "url": "https://www.apfs.kr/front/board/boardContentsView.do?boardId=10026&menuId=41&contId=10153",
+  "published": "2020-02-25",
+  "file": "농림수산식품모태펀드 2020년 정기 출자사업 계획 공고_홈페이지.hwp",
+  "status": "parse_failed",
+  "note": "UnicodeEncodeError",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국벤처투자-3003": {
+  "source": "한국벤처투자",
+  "title": "한국모태펀드 2020년 교육계정 출자사업 계획 공고",
+  "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=3003",
+  "published": "2020-02-13",
+  "file": "1. 한국모태펀드 2020년 교육계정 출자사업 공고(안)_최종.pdf",
+  "status": "skipped",
+  "note": "robots.txt가 첨부 다운로드 경로를 막고 서버도 직접 다운로드를 거절함",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국벤처투자-3002": {
+  "source": "한국벤처투자",
+  "title": "한국모태펀드 2020년 1차 정시 출자사업 계획 공고",
+  "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=3002",
+  "published": "2020-02-13",
+  "file": "붙임1. 한국모태펀드 2020년 1차 정시 출자사업 계획 공고(안)_중기소관.pdf",
+  "status": "skipped",
+  "note": "robots.txt가 첨부 다운로드 경로를 막고 서버도 직접 다운로드를 거절함",
+  "events": [],
+  "tried": "2026-12-03"
+ },
+ "한국성장금융-329": {
+  "source": "한국성장금융",
+  "title": "2020년 제1차 성장지원펀드 위탁운용사 선정계획 공고",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=329&tab=1",
+  "published": "2020-02-07",
+  "file": "2020년 제1차 성장지원펀드 위탁운용사 선정계획 공고문.pdf",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2020-03-03",
+    "evidence": "접수일시 2020년 3월 3일"
+   }
+  ],
+  "tried": "2026-12-03",
+  "pages": 14
+ },
+ "한국성장금융-323": {
+  "source": "한국성장금융",
+  "title": "「소재·부품·장비분야 투자 전용 펀드」위탁운용사 선정계획 공고",
+  "url": "https://www.kgrowth.or.kr/notice_view.asp?idx=323&tab=1",
+  "published": "2020-01-07",
+  "file": "붙임_소재·부품·장비분야 투자 전용 펀드 위탁운용사 선정계획 공고문.pdf",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2020-01-31",
+    "evidence": "접수일시 : 2020.1.31"
+   }
+  ],
+  "tried": "2026-12-03",
+  "pages": 10
  }
 }
