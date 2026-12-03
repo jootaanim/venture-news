@@ -75,8 +75,8 @@ buttonbutton.stat{cursor:pointer}button.stat:hover b{color:var(--accent)}
  #cardCal h2,#cardA h2,#cardNF h2,#cardNews h2{font-size:24px}}
 .stat .tg{font-style:normal}
 .ortab{width:100%;max-width:560px;border-collapse:collapse;font-size:14px}.ortab th,.ortab td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line)}
-.ortab th{font-size:12px;color:var(--mute);font-weight:600}.ortab td:nth-child(n+2),.ortab th:nth-child(n+2){text-align:right;width:72px;font-variant-numeric:tabular-nums}
-.ortab td span{font-size:12px;color:var(--mute)}.ortab tr.sum td{font-weight:700;border-bottom:0}
+.ortab th{font-size:12px;color:var(--mute);font-weight:600}.ortab td:nth-child(n+2),.ortab th:nth-child(n+2){text-align:right;width:104px;font-variant-numeric:tabular-nums}
+.ortab td span{font-size:12px;color:var(--mute)}.ortab td small{display:block;font-size:12px;color:var(--mute);white-space:nowrap}.ortab tr.sum td small{color:var(--ink)}.ortab tr.sum td{font-weight:700;border-bottom:0}
 @media (min-width:900px){.subnav{display:none}}
 /* 데스크톱: 맨 위 검은 띠와 메뉴 줄 밑선을 화면 끝까지 늘이지 않고 본문(뉴스 카드 오른쪽 끝)까지만 */
 @media (min-width:900px){.topbar{background:none}.topbar .wrap{background:var(--ink);background-clip:content-box;color:var(--bg)}
@@ -393,7 +393,10 @@ $("upd").textContent=window.BUILT?`· ${window.BUILT} 업데이트`:"";
   `<div class="stat" title="출자계획 공고문에서 총 출자금액을 확인한 사업만 합산(${O.y}년 ${A.now.n}건, 작년 ${A.prev.n}건). 모태 등 첨부를 못 읽는 기관과 재공고·변경공고는 제외, 여러 기관이 함께 낸 같은 사업은 주관기관 몫으로 한 번만&#10;&#10;${(A.now.by||[]).map(([s,e])=>`${SHORT[s]||s} ${won(e)}원`).join("&#10;")}"><b class="amt">${won(A.now.eok)}<small>원</small></b><span>${A.y}년 출자계획 총액<i class="py"><i class="dot"> </i>작년 ${won(A.prev.eok)}원</i> <em class="fine">(금액 확인된 사업, 모태 제외)</em></span></div>`+
   `<div class="oglist" id="ogList" hidden><p class="ognote">출자계획을 공고한 뒤 최종 선정결과가 아직 없는 사업(공고일 또는 접수마감일로부터 3개월이 지난 사업 제외)</p><ol>${og.map(o=>`<li><a href="${o.url}" target="_blank" rel="noopener">${esc(o.title)}</a><span>${esc(SHORT[o.src]||o.src)} · 공고 ${md(o.date)}${o.due?` · 마감 ${md(o.due)}`:""}</span></li>`).join("")}</ol></div>`+
   (()=>{const C=O.cnt||{},cn=C[O.y]||{},cp=C[O.y-1]||{},all=[...new Set([...O.now,...O.prev])].sort((a,b)=>(cn[b]||0)-(cn[a]||0)||(cp[b]||0)-(cp[a]||0)||a.localeCompare(b,"ko"));
-   return `<div class="oglist" id="orList" hidden><p class="ognote">${O.y}년·${O.y-1}년에 출자계획 공고를 올린 기관(공고 수). 같은 기관은 한 번만 셉니다.</p><table class="ortab"><thead><tr><th>기관</th><th>${O.y}년</th><th>${O.y-1}년</th></tr></thead><tbody>${all.map(s=>`<tr><td>${esc(s)}${SHORT[s]?` <span>${esc(SHORT[s])}</span>`:""}</td><td>${cn[s]?cn[s]+"건":"–"}</td><td>${cp[s]?cp[s]+"건":"–"}</td></tr>`).join("")}<tr class="sum"><td>합계</td><td>${O.now.length}곳</td><td>${O.prev.length}곳</td></tr></tbody></table></div>`})();
+   const an=Object.fromEntries((A.now&&A.now.by)||[]),ap=Object.fromEntries((A.prev&&A.prev.by)||[]);
+   const cell=(n,a)=>`${n?n+"건":"–"}${a?`<small>${won(a)}원</small>`:""}`;
+   const un=an["주관기관 미확인"]||0,up=ap["주관기관 미확인"]||0;
+   return `<div class="oglist" id="orList" hidden><p class="ognote">${O.y}년·${O.y-1}년에 출자계획 공고를 올린 기관(공고 수)과 공고문에서 확인한 출자계획 금액. 같은 기관은 한 번만 셉니다. 금액은 모태 등 첨부를 못 읽은 공고가 빠져 실제보다 적고, 여러 기관이 함께 낸 사업은 주관기관 몫으로 한 번만 넣었습니다.</p><table class="ortab"><thead><tr><th>기관</th><th>${O.y}년</th><th>${O.y-1}년</th></tr></thead><tbody>${all.map(s=>`<tr><td>${esc(s)}${SHORT[s]?` <span>${esc(SHORT[s])}</span>`:""}</td><td>${cell(cn[s],an[s])}</td><td>${cell(cp[s],ap[s])}</td></tr>`).join("")}${un||up?`<tr><td>주관기관 미확인 <span>공동 사업 중 남은 몫</span></td><td>${cell(0,un)}</td><td>${cell(0,up)}</td></tr>`:""}<tr class="sum"><td>합계</td><td>${O.now.length}곳<small>${won(A.now.eok)}원</small></td><td>${O.prev.length}곳<small>${won(A.prev.eok)}원</small></td></tr></tbody></table></div>`})();
  $("stUp").onclick=()=>{const t=wk.find(e=>e.d>=today)||wk[0];if(t){ym=t.d.slice(0,7);selDay=t.d;dlimit=40;render()}$("cardCal").scrollIntoView({behavior:"smooth"})};
  $("stOr").onclick=()=>{const l=$("orList");l.hidden=!l.hidden;$("stOr").querySelector(".tg").textContent=`목록 ${l.hidden?"▾":"▴"}`};
  $("stOg").onclick=()=>{const l=$("ogList");l.hidden=!l.hidden;$("stOg").querySelector("span").textContent=`진행 중 출자사업 · 목록 ${l.hidden?"▾":"▴"}`};
