@@ -336,10 +336,14 @@ function fitCal(){const cal=$("cal");if(!cal)return;
  const fs=Math.max(8,Math.min(calFsMax(),Math.floor((avail-fixed)/w100*1000-3)/10));
  cal.style.setProperty("--chipfs",fs+"px")}
 // 폴드 펼친 화면(640~1023px): 한 줄 제목의 오른쪽 끝을 뉴스 카드 오른쪽 끝에 맞춘다.
-function fitTitle(){const h=document.querySelector(".hero h1"),nf=$("cardNF");if(!h||!nf)return;h.style.fontSize="";
+function fitTitle(){const h=document.querySelector(".hero h1"),nf=$("cardNF");if(!h||!nf)return;h.style.fontSize="";const p0=h.parentNode.querySelector("h1 + p");if(p0){p0.style.whiteSpace="";p0.style.maxWidth="";p0.style.fontSize=""}
  if(innerWidth<640||innerWidth>=1024)return;
  const r=document.createRange();r.selectNodeContents(h);const tw=r.getBoundingClientRect().width,target=nf.getBoundingClientRect().right-h.getBoundingClientRect().left;
- if(tw>0&&target>0)h.style.fontSize=(parseFloat(getComputedStyle(h).fontSize)*target/tw).toFixed(2)+"px"}
+ if(tw>0&&target>0)h.style.fontSize=(parseFloat(getComputedStyle(h).fontSize)*target/tw).toFixed(2)+"px";
+ // 제목 아래 소개 문장도 한 줄로: 넘치면 글자를 줄인다
+ const p=h.parentNode.querySelector("h1 + p");if(p){p.style.whiteSpace="nowrap";p.style.maxWidth="none";p.style.fontSize="";const r2=document.createRange();r2.selectNodeContents(p);
+  const pw=r2.getBoundingClientRect().width,pt=nf.getBoundingClientRect().right-p.getBoundingClientRect().left;
+  if(pw>pt)p.style.fontSize=(parseFloat(getComputedStyle(p).fontSize)*pt/pw-0.1).toFixed(2)+"px"}}
 addEventListener("resize",fitTitle);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fitTitle);fitTitle();
 addEventListener("resize",fitCal);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fitCal);
 // 창 크기 이벤트가 오지 않는 환경에서도 달력 카드 폭이 바뀌면 다시 맞춘다.
