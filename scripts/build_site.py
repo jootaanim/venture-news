@@ -224,7 +224,7 @@ def _rank(src):
 def _amount(y):
     seen = []  # [금액, 낱말, 공고]
     for it in sorted(plans, key=lambda x: x["date"]):
-        if not it["date"].startswith(str(y)) or re.search(r"재공고|변경", it["title"]):
+        if not it["date"].startswith(str(y)) or re.search(r"재\)?\s*공고|변경", it["title"]):
             continue
         a = (ev_recs.get(it["id"]) or {}).get("amount")
         if not a:
