@@ -367,7 +367,12 @@ def find_amount(text):
             jo, eok = m.group("jo"), m.group("eok")
             v = float(eok.replace(",", "")) + (float(jo.replace(",", "")) * 10000 if jo else 0)
             if v > 0:
-                return {"amount": v, "amount_ev": " ".join(m.group(0).split())[:80]}
+                out = {"amount": v, "amount_ev": " ".join(m.group(0).split())[:80]}
+                # '(주관기관별 각 1,500억원)'처럼 공동 주관기관이 나눠 맡는 금액이 함께 적힌 경우
+                e = re.match(r"[^\n]{0,10}?주관\s*기관\s*별\s*각\s*" + _NUM, text[m.end():])
+                if e:
+                    out["amount_each"] = float(e.group("eok").replace(",", "")) + (float(e.group("jo").replace(",", "")) * 10000 if e.group("jo") else 0)
+                return out
     return {}
 
 
@@ -430,7 +435,7 @@ def main():
     if args.amount_from_cache:
         n = 0
         for key, rec in records.items():
-            rec.pop("amount", None), rec.pop("amount_ev", None)
+            rec.pop("amount", None), rec.pop("amount_ev", None), rec.pop("amount_each", None)
             for k in (key, f"{key}__1", f"{key}__2"):
                 cfile = CACHE / (re.sub(r"[^0-9A-Za-z가-힣_-]", "_", k) + ".txt")
                 if cfile.exists() and (a := find_amount(cfile.read_text(encoding="utf-8"))):

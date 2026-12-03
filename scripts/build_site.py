@@ -212,6 +212,7 @@ def _orgs(y):
 # 총 출자금액: 출자계획 공고문(첨부)에서 '총 …억원'을 읽은 공고만 더한다. 재공고·변경공고는 원래 공고와
 # 같은 사업이라 빼고, 기관이 달라도 금액이 같고 제목이 겹치면 한 번만 센다.
 # 여러 기관이 함께 공고한 사업은 주관기관 몫으로 센다. 공고만으로는 주관기관을 알 수 없어
+# 공고문에 '주관기관별 각 N억원'이 있으면 공고한 주관기관마다 N억씩 나누고, 그 밖에는
 # 정책 모펀드 운용기관 우선순위로 정한다(앞일수록 주관): 산업은행 > 한국벤처투자 > 한국성장금융 > 수출입은행 > 기업은행 > 그 외.
 LEAD_ORDER = ["산업은행", "한국벤처투자", "한국성장금융", "수출입은행", "기업은행"]
 
@@ -231,12 +232,23 @@ def _amount(y):
         tk = _toks(it["title"])
         dup = next((g for g in seen if a == g[0] and _same(tk, g[1], 0.5)), None)
         if dup:
+            dup[3].append(it)
             if _rank(it["src"]) < _rank(dup[2]["src"]):
                 dup[2] = it  # 주관기관 공고로 바꿔 단다
             continue
-        seen.append([a, tk, it])
+        seen.append([a, tk, it, [it]])
     by = {}
-    for a, _, it in seen:
+    for a, _, it, members in seen:
+        each = max((ev_recs.get(m["id"]) or {}).get("amount_each") or 0 for m in members)
+        if each:
+            # 공고문에 '주관기관별 각 N억원'이 있으면 공고한 주관기관마다 N억씩, 남는 몫은 '주관기관 미확인'
+            srcs = sorted({m["src"] for m in members}, key=_rank)
+            for sname in srcs:
+                by[sname] = by.get(sname, 0) + each
+            rest = a - each * len(srcs)
+            if rest > 0:
+                by["주관기관 미확인"] = by.get("주관기관 미확인", 0) + rest
+            continue
         by[it["src"]] = by.get(it["src"], 0) + a
     return {"eok": sum(g[0] for g in seen), "n": len(seen),
             "by": sorted(by.items(), key=lambda x: -x[1])}
