@@ -347,6 +347,28 @@ def extract_events(text, published):
     return events
 
 
+# 출자계획 공고문에서 이번 출자사업의 총 출자(위탁운용) 금액을 읽는다. 단위는 억 원.
+# '위탁운용 총액 : 총 6,950억원', '출자 규모 · 총 600억원 이내', 또는 줄 머리의 '◦ 총 2,000억원 이내'처럼
+# '총 …억원'으로 적힌 첫 금액만 쓴다. 약정총액·제작비·조성 목표·펀드당 금액 같은 다른 숫자는 쓰지 않는다.
+_NUM = r"(?:(?P<jo>\d[\d,]*(?:\.\d+)?)\s*조\s*)?(?P<eok>\d[\d,]*(?:\.\d+)?)\s*억\s*원"
+AMT_LABELED = re.compile(r"(위탁\s*운용\s*(총액|금액)|출자\s*(예정\s*)?(규모|금액|총액)|본회\s*출자\s*규모)[^\n]{0,30}?총\s*" + _NUM)
+AMT_BULLET = re.compile(r"(?m)^[ \t]*[◦ㅇ○•·Ÿ\-□▪]?[ \t]*총\s*" + _NUM + r"\s*(이내|내외)?")
+AMT_NOT = re.compile(r"약정\s*총액|제작비|조성\s*목표|펀드당|운용사당|각\s*사당|투자금액")
+
+
+def find_amount(text):
+    for rx in (AMT_LABELED, AMT_BULLET):
+        for m in rx.finditer(text):
+            ctx = text[max(0, m.start() - 30):m.end()]
+            if AMT_NOT.search(ctx):
+                continue
+            jo, eok = m.group("jo"), m.group("eok")
+            v = float(eok.replace(",", "")) + (float(jo.replace(",", "")) * 10000 if jo else 0)
+            if v > 0:
+                return {"amount": v, "amount_ev": " ".join(m.group(0).split())[:80]}
+    return {}
+
+
 def load():
     return json.loads(OUT.read_text(encoding="utf-8")) if OUT.exists() else {}
 
@@ -383,6 +405,7 @@ def read_one(cache_key, it, att, last_hit):
                 rec["status"], rec["note"] = "no_text", "텍스트가 없는 문서(스캔본 가능성)"
             else:
                 rec["events"] = extract_events(text, it["published"])
+                rec.update(find_amount(text))
                 rec["status"] = "ok" if rec["events"] else "no_date"
         except Exception as e:
             rec["status"], rec["note"] = "parse_failed", type(e).__name__
@@ -398,9 +421,23 @@ def main():
     ap.add_argument("--redo-status", default="", help="이 상태(쉼표로 여러 개)로 기록된 공고만 다시 처리. 예: no_date,parse_failed")
     ap.add_argument("--skip-source", default="", help="이번에 건너뛸 기관(쉼표로 여러 개)")
     ap.add_argument("--only-source", default="", help="이번에 처리할 기관만(쉼표로 여러 개)")
+    ap.add_argument("--amount-from-cache", action="store_true", help="내려받지 않고 캐시된 글자에서 출자금액만 다시 읽는다")
     args = ap.parse_args()
 
     records = load()
+    if args.amount_from_cache:
+        n = 0
+        for key, rec in records.items():
+            rec.pop("amount", None), rec.pop("amount_ev", None)
+            for k in (key, f"{key}__1", f"{key}__2"):
+                cfile = CACHE / (re.sub(r"[^0-9A-Za-z가-힣_-]", "_", k) + ".txt")
+                if cfile.exists() and (a := find_amount(cfile.read_text(encoding="utf-8"))):
+                    rec.update(a)
+                    n += 1
+                    break
+        save(records)
+        print(f"출자금액을 읽은 공고 {n}건")
+        return
     todo = []
     for f in sorted((ROOT / "data").glob("*.json")):
         if f.name == "events.json":

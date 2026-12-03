@@ -150,10 +150,95 @@ if ev_file.exists():
                 })
 events.sort(key=lambda x: (x["d"], x["t"]))
 ev_payload = json.dumps(events, ensure_ascii=False).replace("</", "<\\/")
+
+# ── 상단 숫자 카드용 통계 ──────────────────────────────────────────────
+# 같은 출자사업을 여러 기관이 함께 공고하거나(예: 국민성장펀드를 산은·성장금융·신한자산이 각각 게시)
+# 재공고·변경공고가 따로 올라오므로, 제목의 핵심 낱말이 겹치는 공고는 하나의 사업으로 본다.
+_STOP = set("출자사업 출자 사업 위탁운용사 운용사 선정 선정계획 계획 공고 결과 선정결과 최종 최종선정 정시 수시 모집 공모 "
+            "위탁 운용 기관 건 관련 안내 재공고 재 변경 변경공고 선정공고 펀드 출자계획 게시 게시의".split())
+
+
+def _toks(t):
+    t = re.sub(r"[「」『』\[\]()（）·,.\-–~/:]", " ", t)
+    out = set()
+    for w in t.split():
+        w = re.sub(r"(의|을|를|에|및)$", "", w)
+        if w and w not in _STOP and not re.fullmatch(r"\d{1,2}", w):
+            out.add(w)
+    return out
+
+
+def _same(a, b, th=0.6):
+    return bool(a and b) and len(a & b) / min(len(a), len(b)) >= th
+
+
+TODAY = datetime.now(timezone(timedelta(hours=9))).date()
+YEAR = TODAY.year
+ev_recs = json.loads((ROOT / "data" / "events.json").read_text(encoding="utf-8")) if (ROOT / "data" / "events.json").exists() else {}
+notices = [it for it in slim if it["kind"] == "notice"]
+plans = [it for it in notices if it["cat"] == "출자계획"]
+results = [it for it in notices if it["cat"] == "선정결과"]
+
+
+def _due(it):
+    rec = ev_recs.get(it["id"]) or {}
+    return next((e["date"] for e in rec.get("events", []) if e["type"] == "접수마감"), None)
+
+
+# 진행 중인 출자사업: 최근 12개월 안에 출자계획을 공고했고, 그 뒤 같은 사업의 최종 선정결과 공고가 없으며,
+# 접수마감일(첨부에서 찾은 경우)로부터 3개월이 지나지 않은 사업. 같은 사업은 한 번만 센다.
+cut12 = str(TODAY - timedelta(days=365))
+cut_due = str(TODAY - timedelta(days=91))
+ongoing = []
+for p in sorted(plans, key=lambda x: x["date"], reverse=True):
+    if p["date"] < cut12:
+        continue
+    tp = _toks(p["title"])
+    if any(r["date"] >= p["date"] and _same(tp, _toks(r["title"])) for r in results):
+        continue
+    due = _due(p)
+    if due and due < cut_due:
+        continue
+    if any(_same(tp, _toks(o["title"])) for o in ongoing):
+        continue
+    ongoing.append(p)
+
+
+# 출자기관 수: 그 해에 출자계획 공고를 한 번 이상 올린 기관(중복 제거)
+def _orgs(y):
+    return sorted({it["src"] for it in plans if it["date"].startswith(str(y))})
+
+
+# 총 출자금액: 출자계획 공고문(첨부)에서 '총 …억원'을 읽은 공고만 더한다. 재공고·변경공고는 원래 공고와
+# 같은 사업이라 빼고, 기관이 달라도 금액이 같고 제목이 겹치면 한 번만 센다.
+def _amount(y):
+    seen, total = [], 0.0
+    for it in sorted(plans, key=lambda x: x["date"]):
+        if not it["date"].startswith(str(y)) or re.search(r"재공고|변경", it["title"]):
+            continue
+        a = (ev_recs.get(it["id"]) or {}).get("amount")
+        if not a:
+            continue
+        tk = _toks(it["title"])
+        if any(a == sa and _same(tk, st, 0.5) for sa, st in seen):
+            continue
+        seen.append((a, tk))
+        total += a
+    return {"eok": total, "n": len(seen)}
+
+
+stats = {
+    "today": str(TODAY),
+    "ongoing": [{"src": o["src"], "title": o["title"], "date": o["date"], "url": o["url"], "due": _due(o)} for o in ongoing],
+    "orgs": {"y": YEAR, "now": _orgs(YEAR), "prev": _orgs(YEAR - 1)},
+    "amount": {"y": YEAR, "now": _amount(YEAR), "prev": _amount(YEAR - 1)},
+}
+stats_payload = json.dumps(stats, ensure_ascii=False).replace("</", "<\\/")
+
 # 사이트를 만든 시각(한국 시간). 서버(GitHub)는 UTC라서 시간대를 명시한다.
 KST = timezone(timedelta(hours=9))
 built = datetime.now(KST).strftime("%Y-%m-%d %H:%M")
-html = tpl.replace(tag, f'<script>window.DATA={payload};window.EVENTS={ev_payload};window.BUILT="{built}";</script>')
+html = tpl.replace(tag, f'<script>window.DATA={payload};window.EVENTS={ev_payload};window.STATS={stats_payload};window.BUILT="{built}";</script>')
 
 out = ROOT / "site" / "index.html"
 out.write_text(html, encoding="utf-8")
