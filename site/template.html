@@ -63,6 +63,8 @@ buttonbutton.stat{cursor:pointer}button.stat:hover b{color:var(--accent)}
 .stat .py,.stat .py .dot{font-style:normal}
 /* 스마트폰: '작년 …'은 다음 줄에 */
 @media (max-width:560px){.stat .py{display:block;margin-top:-1px;line-height:1.25}.stat .py .dot{display:none}}
+/* 데스크톱 제목 크기(운영자 요청으로 60px→48px) */
+@media (min-width:1024px){.hero h1{font-size:clamp(36px,3.4vw,48px)}}
 @media (min-width:900px){.subnav{display:none}}
 /* 데스크톱: 맨 위 검은 띠와 메뉴 줄 밑선을 화면 끝까지 늘이지 않고 본문(뉴스 카드 오른쪽 끝)까지만 */
 @media (min-width:900px){.topbar{background:none}.topbar .wrap{background:var(--ink);background-clip:content-box;color:var(--bg)}
