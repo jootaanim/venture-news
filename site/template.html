@@ -355,7 +355,7 @@ function fitTitle(){const h=document.querySelector(".hero h1"),nf=$("cardNF"),p=
  h.style.fontSize="";if(p){p.style.whiteSpace="";p.style.maxWidth="";p.style.fontSize=""}
  if(innerWidth<520)return;
  const right=nf.getBoundingClientRect().right,fold=innerWidth<1024;
- fitLine(h,right-h.getBoundingClientRect().left,true);  // 폴드·데스크톱 모두 한 줄로 오른쪽 끝(뉴스 카드 끝)까지 채운다
+ fitLine(h,right-h.getBoundingClientRect().left,fold);  // 폴드는 딱 맞추고, 데스크톱은 원래 크기(넘칠 때만 줄임)
  if(p&&fold){p.style.whiteSpace="nowrap";p.style.maxWidth="none";fitLine(p,right-p.getBoundingClientRect().left-1,false)}}
 addEventListener("resize",fitTitle);addEventListener("load",fitTitle);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fitTitle);fitTitle();setTimeout(fitTitle,800);
 addEventListener("resize",fitCal);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fitCal);
