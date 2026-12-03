@@ -211,8 +211,17 @@ def _orgs(y):
 
 # 총 출자금액: 출자계획 공고문(첨부)에서 '총 …억원'을 읽은 공고만 더한다. 재공고·변경공고는 원래 공고와
 # 같은 사업이라 빼고, 기관이 달라도 금액이 같고 제목이 겹치면 한 번만 센다.
+# 여러 기관이 함께 공고한 사업은 주관기관 몫으로 센다. 공고만으로는 주관기관을 알 수 없어
+# 정책 모펀드 운용기관 우선순위로 정한다(앞일수록 주관): 산업은행 > 한국벤처투자 > 한국성장금융 > 수출입은행 > 기업은행 > 그 외.
+LEAD_ORDER = ["산업은행", "한국벤처투자", "한국성장금융", "수출입은행", "기업은행"]
+
+
+def _rank(src):
+    return LEAD_ORDER.index(src) if src in LEAD_ORDER else len(LEAD_ORDER)
+
+
 def _amount(y):
-    seen, total = [], 0.0
+    seen = []  # [금액, 낱말, 공고]
     for it in sorted(plans, key=lambda x: x["date"]):
         if not it["date"].startswith(str(y)) or re.search(r"재공고|변경", it["title"]):
             continue
@@ -220,11 +229,17 @@ def _amount(y):
         if not a:
             continue
         tk = _toks(it["title"])
-        if any(a == sa and _same(tk, st, 0.5) for sa, st in seen):
+        dup = next((g for g in seen if a == g[0] and _same(tk, g[1], 0.5)), None)
+        if dup:
+            if _rank(it["src"]) < _rank(dup[2]["src"]):
+                dup[2] = it  # 주관기관 공고로 바꿔 단다
             continue
-        seen.append((a, tk))
-        total += a
-    return {"eok": total, "n": len(seen)}
+        seen.append([a, tk, it])
+    by = {}
+    for a, _, it in seen:
+        by[it["src"]] = by.get(it["src"], 0) + a
+    return {"eok": sum(g[0] for g in seen), "n": len(seen),
+            "by": sorted(by.items(), key=lambda x: -x[1])}
 
 
 stats = {
