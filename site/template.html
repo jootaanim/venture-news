@@ -58,6 +58,8 @@ buttonbutton.stat{cursor:pointer}button.stat:hover b{color:var(--accent)}
 .subnav{display:flex;flex-wrap:wrap;gap:6px 26px;margin:0;padding:18px 0 20px}
 .subnav a{font-size:17px;font-weight:800;color:var(--ink);letter-spacing:-.01em}
 .subnav a:hover{text-decoration:none;color:var(--accent)}
+/* 폴드 펼침·태블릿·데스크톱: 소개 문장은 스크립트 없이도 항상 한 줄. 좁으면 화면 폭에 맞춰 글자를 줄인다 */
+@media (min-width:480px){.hero h1 + p{white-space:nowrap!important;max-width:none!important;font-size:min(15px,calc((100vw - 40px) / 34))}}
 @media (min-width:900px){.subnav{display:none}}
 /* 데스크톱: 맨 위 검은 띠와 메뉴 줄 밑선을 화면 끝까지 늘이지 않고 본문(뉴스 카드 오른쪽 끝)까지만 */
 @media (min-width:900px){.topbar{background:none}.topbar .wrap{background:var(--ink);background-clip:content-box;color:var(--bg)}
