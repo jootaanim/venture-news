@@ -42,6 +42,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Pretendard","
 .hero{padding-top:52px;padding-bottom:8px}
 .hero h1{margin:0;font-size:clamp(34px,5.6vw,60px);line-height:1.15;font-weight:800;letter-spacing:-.035em;word-break:keep-all;text-wrap:balance}
 .hero h1 span{color:var(--accent)}
+@media (min-width:640px){.hero h1 .m-br{display:none}.hero h1{white-space:nowrap;font-size:clamp(28px,4.6vw,60px)}}
 .hero p{margin:16px 0 0;font-size:15px;line-height:1.6;color:var(--mute);max-width:640px;word-break:keep-all}
 /* 숫자 띠: 큰 굵은 숫자 + 작은 설명 */
 .stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin:34px 0 0;border-top:2px solid var(--ink);border-bottom:1px solid var(--line)}
@@ -167,7 +168,7 @@ footer b{display:block;color:var(--ink);font-size:15px;font-weight:800;letter-sp
   <span class="meta" id="info"></span></div></nav>
 <div class="wrap hero">
   <span class="eyebrow">Fund of Funds &amp; Venture News</span>
-  <h1>출자사업 일정과<br>벤처 뉴스를 <span>한 곳에서</span></h1>
+  <h1>출자사업 일정과<br class="m-br"> 벤처 뉴스를 <span>한 곳에서</span></h1>
   <p>모태·성장금융·산은 등 출자기관의 공고와 접수마감일, 벤처캐피탈·벤처기업 소식을 자동으로 모아 보여줍니다.</p>
   <div class="stats" id="stats"></div>
   <nav class="subnav"><a href="#cardA">출자사업</a><a href="#cardCal">달력</a><a href="#cardNF">뉴스</a><a href="#cardNews">최근 소식</a></nav>
