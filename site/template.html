@@ -344,6 +344,12 @@ function fitTitle(){const h=document.querySelector(".hero h1"),nf=$("cardNF");if
  const p=h.parentNode.querySelector("h1 + p");if(p){p.style.whiteSpace="nowrap";p.style.maxWidth="none";p.style.fontSize="";const r2=document.createRange();r2.selectNodeContents(p);
   const pw=r2.getBoundingClientRect().width,pt=nf.getBoundingClientRect().right-p.getBoundingClientRect().left;
   if(pw>pt)p.style.fontSize=(parseFloat(getComputedStyle(p).fontSize)*pt/pw-0.1).toFixed(2)+"px"}}
+// 주소 끝에 #size 를 붙이면 화면 폭과 글자 크기를 왼쪽 아래에 보여 준다(기기별 화면 확인용).
+function showSize(){let b=$("sizeDbg");if(location.hash!=="#size"){if(b)b.remove();return}
+ if(!b){b=document.createElement("div");b.id="sizeDbg";b.style.cssText="position:fixed;left:6px;bottom:6px;z-index:99;background:#000;color:#fff;font:12px/1.4 monospace;padding:6px 8px;border-radius:4px";document.body.appendChild(b)}
+ const h=document.querySelector(".hero h1"),p=document.querySelector(".hero h1 + p");
+ b.textContent=`폭 ${innerWidth}px · 배율 ${devicePixelRatio} · 제목 ${getComputedStyle(h).fontSize} · 소개 ${getComputedStyle(p).fontSize}`}
+addEventListener("hashchange",showSize);addEventListener("resize",()=>setTimeout(showSize,50));setTimeout(showSize,600);
 addEventListener("resize",fitTitle);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fitTitle);fitTitle();
 addEventListener("resize",fitCal);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fitCal);
 // 창 크기 이벤트가 오지 않는 환경에서도 달력 카드 폭이 바뀌면 다시 맞춘다.
