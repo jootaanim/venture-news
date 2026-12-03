@@ -40,7 +40,6 @@ CACHE = ROOT / ".cache" / "pdf_text"
 UA = "venture-news-bot/0.1"
 SKIP_HOSTS = {
     "www.kvic.or.kr": "robots.txt가 첨부 다운로드 경로를 막고 서버도 직접 다운로드를 거절함",
-    "www.kpasset.go.kr": "구형 암호화 방식 허용 여부가 정해지지 않음",
 }
 # robots.txt로는 막혀 있지만 기관에서 첨부파일 수집까지 허용 답변을 받은 곳(docs/수집허용.md). robots 확인 대신 이 기록을 따른다.
 PERMITTED_HOSTS = {"www.ibk.co.kr": 3.0, "www.apfs.kr": 3.0}  # 값: 요청 간격(초)
@@ -81,7 +80,11 @@ def robots_for(url, cache={}):
     cache[base] = False  # 확인 실패 = 안전하게 받지 않음
     for attempt in range(3):  # 연결을 자주 끊는 서버(수출입은행)가 있어 몇 번 다시 시도한다
         try:
-            r = requests.get(base + "/robots.txt", headers={"User-Agent": UA}, timeout=20, verify=CA)
+            s = requests.Session()
+            if p.netloc == "www.kpasset.go.kr":  # 우정사업본부: 구형 암호군만 지원(인증서 검증은 유지)
+                from collect_koreapost import LegacyTLS
+                s.mount("https://", LegacyTLS())
+            r = s.get(base + "/robots.txt", headers={"User-Agent": UA}, timeout=20, verify=CA)
         except requests.RequestException:
             time.sleep(3 * (attempt + 1))
             continue
@@ -122,6 +125,9 @@ def fetch_pdf(item, att, last_hit):
     s = requests.Session()
     s.headers["User-Agent"] = UA
     s.verify = CA
+    if host == "www.kpasset.go.kr":  # 우정사업본부: 구형 암호군만 지원. 인증서 검증은 그대로 두고 암호군만 낮춘다
+        from collect_koreapost import LegacyTLS
+        s.mount("https://", LegacyTLS())
     headers = {"Referer": item["url"]}  # 공지 페이지에서 링크를 누른 것과 같은 정상 흐름
     for attempt in range(2):
         try:
@@ -352,7 +358,7 @@ def extract_events(text, published):
 # '총 …억원'으로 적힌 첫 금액만 쓴다. 약정총액·제작비·조성 목표·펀드당 금액 같은 다른 숫자는 쓰지 않는다.
 _NUM = r"(?:(?P<jo>\d[\d,]*(?:\.\d+)?)\s*조\s*)?(?P<eok>\d[\d,]*(?:\.\d+)?)\s*억\s*원"
 AMT_LABELED = re.compile(r"(?m)(위탁\s*운용\s*(총액|금액)|출자\s*(예정\s*)?(규모|금액|총액)|본회\s*출자\s*규모|^[ \t]*금\s*액)[^\n]{0,30}?총\s*" + _NUM)
-AMT_BULLET = re.compile(r"(?m)^[ \t]*[◦ㅇ○•·Ÿ\-□▪]?[ \t]*총\s*" + _NUM + r"\s*(이내|내외)?")
+AMT_BULLET = re.compile(r"(?m)^[ \t]*[◦ㅇ○•·Ÿ\-□▪▶►▷]?[ \t]*총\s*" + _NUM + r"\s*(이내|내외)?")
 # '…블라인드펀드에 총 500억원 이내'처럼 문장 가운데 적힌 경우
 AMT_INLINE = re.compile(r"(펀드|분야|계정)에\s*총\s*" + _NUM + r"\s*(이내|내외)")
 AMT_NOT = re.compile(r"약정\s*총액|제작비|조성\s*목표|펀드당|운용사당|각\s*사당|투자금액")

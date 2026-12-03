@@ -33,6 +33,7 @@ JOBS = {
     "sema": ("sema.json", []),
     "kbiz": ("kbiz.json", ["--max-pages", "5"]),
     "poba": ("poba.json", []),
+    "koreapost": ("koreapost.json", []),
     "kgrowth": ("kgrowth.json", ["--max-pages", "200"]),  # 요청 간격 60초라 가장 오래 걸림. 이미 받은 자료가 있으면
     # backfill 대신 collect_kgrowth.py --since ... --resume 으로 이어 받는 편이 훨씬 빠르다
 }

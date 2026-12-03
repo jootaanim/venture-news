@@ -141,10 +141,27 @@
   "url": "https://www.kpasset.go.kr/board.es?mid=a10510000000&bid=0042&bid2=&bid3=&act=view&list_no=434&tag=&nPage=1",
   "published": "2026-10-12",
   "file": "우체국보험 국내주식 인덱스형 신규 위탁운용사 선정 공고문.hwp",
-  "status": "skipped",
-  "note": "구형 암호화 방식 허용 여부가 정해지지 않음",
-  "events": [],
-  "tried": "2026-11-27"
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2026-10-12",
+    "evidence": "제안서 접수기간 2026. 10. 12"
+   },
+   {
+    "type": "PT심사",
+    "date": "2026-11-26",
+    "evidence": "’26. 11. 26. 현장실사"
+   },
+   {
+    "type": "선정발표",
+    "date": "2026-11-10",
+    "evidence": "결과 발표(‘26. 11. 10"
+   }
+  ],
+  "tried": "2026-12-03",
+  "pages": null
  },
  "우정사업본부-koreapost-0042-433": {
   "source": "우정사업본부",
@@ -152,10 +169,22 @@
   "url": "https://www.kpasset.go.kr/board.es?mid=a10510000000&bid=0042&bid2=&bid3=&act=view&list_no=433&tag=&nPage=1",
   "published": "2026-09-30",
   "file": "우체국보험 해외채권 글로벌크레딧형 운용사 선정 공고(안)_국문.hwp",
-  "status": "skipped",
-  "note": "구형 암호화 방식 허용 여부가 정해지지 않음",
-  "events": [],
-  "tried": "2026-11-27"
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2026-09-30",
+    "evidence": "접수기간 2026.9.30"
+   },
+   {
+    "type": "PT심사",
+    "date": "2026-11-23",
+    "evidence": "2026.11.23.(월) ~ 11.27.(금) 현장실사"
+   }
+  ],
+  "tried": "2026-12-03",
+  "pages": null
  },
  "우정사업본부-koreapost-0041-398": {
   "source": "우정사업본부",
@@ -163,10 +192,17 @@
   "url": "https://www.kpasset.go.kr/board.es?mid=a10510000000&bid=0041&bid2=&bid3=&act=view&list_no=398&tag=&nPage=1",
   "published": "2026-08-24",
   "file": "2026년도 우체국예금 해외인프라 지분전략 펀드(미드캡) 위탁운용사 모집공고(KOR).hwp",
-  "status": "skipped",
-  "note": "구형 암호화 방식 허용 여부가 정해지지 않음",
-  "events": [],
-  "tried": "2026-11-27"
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2026-09-07",
+    "evidence": "’26.9.7.(월) 제안서 접수 마감"
+   }
+  ],
+  "tried": "2026-12-03",
+  "pages": null
  },
  "우정사업본부-koreapost-0042-430": {
   "source": "우정사업본부",
@@ -174,10 +210,19 @@
   "url": "https://www.kpasset.go.kr/board.es?mid=a10510000000&bid=0042&bid2=&bid3=&act=view&list_no=430&tag=&nPage=1",
   "published": "2026-07-30",
   "file": "(공고문) 2026년 우체국보험 국내VC 위탁운용사 선정 공고문.hwp",
-  "status": "skipped",
-  "note": "구형 암호화 방식 허용 여부가 정해지지 않음",
-  "events": [],
-  "tried": "2026-11-27"
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2026-08-13",
+    "evidence": "접수마감일시 : 2026. 8. 13"
+   }
+  ],
+  "tried": "2026-12-03",
+  "pages": null,
+  "amount": 600.0,
+  "amount_ev": "▶ 총 600억원 이내"
  },
  "우정사업본부-koreapost-0041-377": {
   "source": "우정사업본부",
@@ -185,10 +230,27 @@
   "url": "https://www.kpasset.go.kr/board.es?mid=a10510000000&bid=0041&bid2=&bid3=&act=view&list_no=377&tag=&nPage=1",
   "published": "2026-06-22",
   "file": "(우정사업본부 공고 제2026-80호) 우체국금융 해외채권 자문운용사 선정 공고.hwp",
-  "status": "skipped",
-  "note": "구형 암호화 방식 허용 여부가 정해지지 않음",
-  "events": [],
-  "tried": "2026-11-27"
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2026-06-22",
+    "evidence": "제안서 접수기간 2026. 6. 22"
+   },
+   {
+    "type": "PT심사",
+    "date": "2026-07-28",
+    "evidence": "`26.7.28.(화) 현장실사"
+   },
+   {
+    "type": "선정발표",
+    "date": "2026-07-24",
+    "evidence": "결과 발표 : 7.21.(화) `26.7.24"
+   }
+  ],
+  "tried": "2026-12-03",
+  "pages": null
  },
  "우정사업본부-koreapost-0042-406": {
   "source": "우정사업본부",
@@ -196,10 +258,27 @@
   "url": "https://www.kpasset.go.kr/board.es?mid=a10510000000&bid=0042&bid2=&bid3=&act=view&list_no=406&tag=&nPage=1",
   "published": "2026-06-15",
   "file": "2026년 우체국예금 보험 국내주식 대형주형 신규 위탁운용사 선정 공고문_게시용.hwp",
-  "status": "skipped",
-  "note": "구형 암호화 방식 허용 여부가 정해지지 않음",
-  "events": [],
-  "tried": "2026-11-27"
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2026-06-15",
+    "evidence": "제안서 접수기간 2026. 6. 15"
+   },
+   {
+    "type": "PT심사",
+    "date": "2026-07-29",
+    "evidence": "’26. 7. 29. 현장실사"
+   },
+   {
+    "type": "선정발표",
+    "date": "2026-07-15",
+    "evidence": "결과 발표(‘26. 7. 15"
+   }
+  ],
+  "tried": "2026-12-03",
+  "pages": null
  },
  "우정사업본부-koreapost-0042-405": {
   "source": "우정사업본부",
@@ -207,10 +286,22 @@
   "url": "https://www.kpasset.go.kr/board.es?mid=a10510000000&bid=0042&bid2=&bid3=&act=view&list_no=405&tag=&nPage=1",
   "published": "2026-05-29",
   "file": "우체국보험 해외주식 글로벌형 신규 위탁운용사 선정 공고.hwp",
-  "status": "skipped",
-  "note": "구형 암호화 방식 허용 여부가 정해지지 않음",
-  "events": [],
-  "tried": "2026-11-27"
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2026-05-29",
+    "evidence": "제안서 접수기간 2026.5.29"
+   },
+   {
+    "type": "PT심사",
+    "date": "2026-07-20",
+    "evidence": "’26.7.20.(월)∼7.27.(월) 현장실사"
+   }
+  ],
+  "tried": "2026-12-03",
+  "pages": null
  },
  "교직원공제회-61383": {
   "source": "교직원공제회",
@@ -437,10 +528,17 @@
   "url": "https://www.kpasset.go.kr/board.es?mid=a10510000000&bid=0041&bid2=&bid3=&act=view&list_no=400&tag=&nPage=1",
   "published": "2026-09-10",
   "file": "2026년도 우체국금융 국내 블라인드 PEF 위탁운용사 선정 공고문.pdf",
-  "status": "skipped",
-  "note": "구형 암호화 방식 허용 여부가 정해지지 않음",
-  "events": [],
-  "tried": "2026-11-27"
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2026-09-28",
+    "evidence": "`26. 9. 28. 제안서 접수 마감"
+   }
+  ],
+  "tried": "2026-12-03",
+  "pages": 7
  },
  "산업은행-187108": {
   "source": "산업은행",
@@ -645,10 +743,19 @@
   "url": "https://www.kpasset.go.kr/board.es?mid=a10510000000&bid=0041&bid2=&bid3=&act=view&list_no=389&tag=&nPage=1",
   "published": "2026-07-22",
   "file": "2026년 우체국예금 국내부동산 대출전략 펀드 위탁운용사 모집 공고문.pdf",
-  "status": "skipped",
-  "note": "구형 암호화 방식 허용 여부가 정해지지 않음",
-  "events": [],
-  "tried": "2026-11-27"
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2026-08-03",
+    "evidence": "접수마감) 2026. 8. 3"
+   }
+  ],
+  "tried": "2026-12-03",
+  "pages": 19,
+  "amount": 5000.0,
+  "amount_ev": "출자규모 · 총 5,000억원"
  },
  "우정사업본부-koreapost-0041-387": {
   "source": "우정사업본부",
@@ -656,10 +763,19 @@
   "url": "https://www.kpasset.go.kr/board.es?mid=a10510000000&bid=0041&bid2=&bid3=&act=view&list_no=387&tag=&nPage=1",
   "published": "2026-07-20",
   "file": "2026년 우체국예금 국내부동산 대출전략 펀드 위탁운용사 모집 공고문.pdf",
-  "status": "skipped",
-  "note": "구형 암호화 방식 허용 여부가 정해지지 않음",
-  "events": [],
-  "tried": "2026-11-27"
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2026-08-03",
+    "evidence": "접수마감) 2026. 8. 3"
+   }
+  ],
+  "tried": "2026-12-03",
+  "pages": 19,
+  "amount": 5000.0,
+  "amount_ev": "출자규모 · 총 5,000억원"
  },
  "한국성장금융-1086": {
   "source": "한국성장금융",

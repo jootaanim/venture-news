@@ -27,8 +27,8 @@ BASE = "https://www.kpasset.go.kr"
 MID = "a10510000000"
 BOARDS = {"0041": "예금", "0042": "보험"}
 OUT = Path(__file__).resolve().parent.parent / "data" / "koreapost.json"
-UA = "MoheomJabonNewsBot/1.0 (venture-news research collector; polite 1 req/s)"
-DELAY = 1.0
+UA = "Mozilla/5.0 (compatible; venture-news-bot/0.1)"  # 다른 수집기와 같은 UA
+DELAY = 2.0
 KEYWORDS = ["출자", "위탁운용", "운용사", "VC", "벤처", "펀드", "GP", "PEF", "선정"]
 
 
