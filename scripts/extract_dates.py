@@ -351,13 +351,15 @@ def extract_events(text, published):
 # '위탁운용 총액 : 총 6,950억원', '출자 규모 · 총 600억원 이내', 또는 줄 머리의 '◦ 총 2,000억원 이내'처럼
 # '총 …억원'으로 적힌 첫 금액만 쓴다. 약정총액·제작비·조성 목표·펀드당 금액 같은 다른 숫자는 쓰지 않는다.
 _NUM = r"(?:(?P<jo>\d[\d,]*(?:\.\d+)?)\s*조\s*)?(?P<eok>\d[\d,]*(?:\.\d+)?)\s*억\s*원"
-AMT_LABELED = re.compile(r"(위탁\s*운용\s*(총액|금액)|출자\s*(예정\s*)?(규모|금액|총액)|본회\s*출자\s*규모)[^\n]{0,30}?총\s*" + _NUM)
+AMT_LABELED = re.compile(r"(?m)(위탁\s*운용\s*(총액|금액)|출자\s*(예정\s*)?(규모|금액|총액)|본회\s*출자\s*규모|^[ \t]*금\s*액)[^\n]{0,30}?총\s*" + _NUM)
 AMT_BULLET = re.compile(r"(?m)^[ \t]*[◦ㅇ○•·Ÿ\-□▪]?[ \t]*총\s*" + _NUM + r"\s*(이내|내외)?")
+# '…블라인드펀드에 총 500억원 이내'처럼 문장 가운데 적힌 경우
+AMT_INLINE = re.compile(r"(펀드|분야|계정)에\s*총\s*" + _NUM + r"\s*(이내|내외)")
 AMT_NOT = re.compile(r"약정\s*총액|제작비|조성\s*목표|펀드당|운용사당|각\s*사당|투자금액")
 
 
 def find_amount(text):
-    for rx in (AMT_LABELED, AMT_BULLET):
+    for rx in (AMT_LABELED, AMT_BULLET, AMT_INLINE):
         for m in rx.finditer(text):
             ctx = text[max(0, m.start() - 30):m.end()]
             if AMT_NOT.search(ctx):
