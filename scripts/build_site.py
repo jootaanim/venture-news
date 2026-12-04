@@ -231,6 +231,12 @@ def _rank(src, title=""):
     return LEAD_ORDER.index(src) if src in LEAD_ORDER else len(LEAD_ORDER)
 
 
+_kv = ROOT / "data" / "kvic.json"
+KVIC_RAW = json.loads(_kv.read_text(encoding="utf-8")) if _kv.exists() else []
+KVIC_AMT = re.compile(r"(?m)^[ \t]*-?[ \t]*(출자\s*요청\s*액|모태\s*출자\s*액|모펀드\s*출자\s*액)\s*[:：]\s*"
+                      r"(?:(?P<jo>\d[\d,]*(?:\.\d+)?)\s*조\s*)?(?P<eok>\d[\d,]*(?:\.\d+)?)\s*억\s*원")
+
+
 def _amount(y):
     seen = []  # [금액, 낱말, 공고]
     for it in sorted(plans, key=lambda x: x["date"]):
@@ -264,7 +270,24 @@ def _amount(y):
                 by["주관기관 미확인"] = by.get("주관기관 미확인", 0) + rest
             continue
         by[it["src"]] = by.get(it["src"], 0) + a
-    return {"eok": sum(g[0] for g in seen), "n": len(seen),
+    # 한국벤처투자(모태)는 첨부 공고문을 robots.txt가 막아 출자계획 금액을 읽을 수 없다.
+    # 대신 게시글 본문의 '선정 결과'에 적힌 모태 출자액(출자요청액·모태출자액·모펀드 출자액)을 더한다.
+    # 연도는 제목의 사업연도('2025년 12월 수시'), 없으면 게시일 연도. 지역성장펀드 '결성예정액'은 출자액이 아니라 뺀다.
+    kv, kn = 0.0, 0
+    for it in KVIC_RAW:
+        if it.get("category") != "선정결과" or re.search(r"재\)?\s*공고|변경|정정", it["title"]):
+            continue
+        ty = re.search(r"(20\d\d)\s*년", it["title"])
+        if (ty.group(1) if ty else it["published"][:4]) != str(y):
+            continue
+        vals = [float(m.group("eok").replace(",", "")) + (float(m.group("jo").replace(",", "")) * 10000 if m.group("jo") else 0)
+                for m in KVIC_AMT.finditer(it.get("body") or "")]
+        if vals:
+            kv += sum(vals)
+            kn += 1
+    if kv:
+        by["한국벤처투자"] = by.get("한국벤처투자", 0) + kv
+    return {"eok": sum(g[0] for g in seen) + kv, "n": len(seen) + kn, "kvic_n": kn,
             "by": sorted(by.items(), key=lambda x: -x[1])}
 
 
