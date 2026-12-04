@@ -8185,5 +8185,25 @@
   "status": "no_pdf",
   "events": [],
   "tried": "2026-12-04"
+ },
+ "기업은행-317347": {
+  "source": "기업은행",
+  "title": "「2026 IBK 혁신펀드」 출자사업 위탁운용사 선정계획 공고",
+  "url": "https://www.ibk.co.kr/cyber/noticeDetailCyber.ibk?pageId=IR03010400&srno=317347",
+  "published": "2026-12-04",
+  "file": "「2026 IBK 혁신펀드」 위탁운용사 선정계획 공고.pdf",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2026-12-28",
+    "evidence": "2026.12.28.(월) 15시 까지 제안서 접수"
+   }
+  ],
+  "tried": "2026-12-04",
+  "pages": 7,
+  "amount": 1500.0,
+  "amount_ev": "금 액 ▪ 총 1,500억원"
  }
 }
