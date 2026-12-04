@@ -379,7 +379,64 @@ def find_amount(text):
                 if e:
                     out["amount_each"] = float(e.group("eok").replace(",", "")) + (float(e.group("jo").replace(",", "")) * 10000 if e.group("jo") else 0)
                 return out
+    return find_amount_loose(text)
+
+
+# '총'이 없는 표기: '위탁운용금액 : 200억원 이내', '◦ 출자 규모 : 1,163억원', '출자금액 ㅇ 200억원'
+AMT_LABELED2 = re.compile(r"(?m)(위탁\s*운용\s*(총액|금액)|출자\s*(예정\s*)?(규모|금액|총액)|^[ 	]*금\s*액)[ 	]*[:：]?[ \t]*[◦ㅇ○•·\-□▪]?[ \t]*(\n[ \t]*[◦ㅇ○•·\-□▪]?[ \t]*)?" + _NUM + r"\s*(이내|내외)?")
+# 펀드별 줄: '○ 「IBK 혁신성장펀드 3호」 : 900억원 이내', '▪ IBK 생산적금융펀드 1호 : 350억원 이내' → 서로 다른 펀드만 더한다
+AMT_FUNDLINE = re.compile(r"(?m)^[ 	]*(금\s*액[ 	]*)?[◦ㅇ○•·\-□▪][ 	]*「?(?P<name>[^\n:：」]{2,40}?(펀드|모펀드)[^\n:：」]{0,10})」?[ 	]*[:：][ 	]*" + _NUM + r"\s*(이내|내외)?")
+# 표: 농금원 '합계 5 50% 300 …'(모태펀드 출자액), 수은 '출자금액 및 비율 … 합계 1,500'
+AMT_SUMROW = re.compile(r"합계\s+\d+\s+\d+%\s+(?P<eok>\d[\d,]*)\s")
+AMT_EXIM = re.compile(r"출자금액\s*및\s*비율[\s\S]{0,600}?합계\s+(?P<eok>\d[\d,]*)\s")
+
+
+def _v(m):
+    jo = m.groupdict().get("jo")
+    return float(m.group("eok").replace(",", "")) + (float(jo.replace(",", "")) * 10000 if jo else 0)
+
+
+def find_amount_loose(text):
+    for m in AMT_LABELED2.finditer(text):
+        if AMT_NOT.search(text[max(0, m.start() - 30):m.end()]) or "%" in m.group(0):
+            continue
+        if (v := _v(m)) > 0:
+            return {"amount": v, "amount_ev": " ".join(m.group(0).split())[:80]}
+    funds = {}
+    for m in AMT_FUNDLINE.finditer(text):
+        if AMT_NOT.search(m.group(0)):
+            continue
+        funds.setdefault(re.sub(r"\s", "", m.group("name")), (_v(m), m.group(0)))
+    if funds:
+        v = sum(a for a, _ in funds.values())
+        return {"amount": v, "amount_ev": " + ".join(" ".join(e.split())[:40] for _, e in funds.values())[:160]}
+    for rx in (AMT_EXIM, AMT_SUMROW):
+        if (m := rx.search(text)) and (v := _v(m)) > 0:
+            return {"amount": v, "amount_ev": " ".join(m.group(0).split())[-80:]}
     return {}
+
+
+def body_amounts(records):
+    """첨부에서 금액을 못 읽은 출자계획은 게시글 본문(예: 군인공제회 '총 3,000억원 내외')에서 읽는다."""
+    n = 0
+    for f in sorted((ROOT / "data").glob("*.json")):
+        if f.name == "events.json":
+            continue
+        for it in json.loads(f.read_text(encoding="utf-8")):
+            if it.get("kind") != "notice" or it.get("category") != "출자계획" or not it.get("body"):
+                continue
+            key = f'{it["source"]}-{it["id"]}'
+            rec = records.get(key)
+            if rec and rec.get("amount"):
+                continue
+            if a := find_amount(it["body"]):
+                a["amount_ev"] = "본문: " + a["amount_ev"]
+                if rec is None:
+                    rec = records[key] = {"source": it["source"], "title": it["title"], "url": it["url"],
+                                          "published": it["published"], "status": "no_pdf", "events": [], "tried": str(date.today())}
+                rec.update(a)
+                n += 1
+    return n
 
 
 def load():
@@ -441,13 +498,17 @@ def main():
     if args.amount_from_cache:
         n = 0
         for key, rec in records.items():
+            files = [f for k in (key, f"{key}__1", f"{key}__2")
+                     if (f := CACHE / (re.sub(r"[^0-9A-Za-z가-힣_-]", "_", k) + ".txt")).exists()]
+            if not files:
+                continue  # 캐시가 없는 곳(다른 PC·CI에서 읽은 공고)은 기존 금액을 그대로 둔다
             rec.pop("amount", None), rec.pop("amount_ev", None), rec.pop("amount_each", None)
-            for k in (key, f"{key}__1", f"{key}__2"):
-                cfile = CACHE / (re.sub(r"[^0-9A-Za-z가-힣_-]", "_", k) + ".txt")
-                if cfile.exists() and (a := find_amount(cfile.read_text(encoding="utf-8"))):
+            for cfile in files:
+                if a := find_amount(cfile.read_text(encoding="utf-8")):
                     rec.update(a)
                     n += 1
                     break
+        n += body_amounts(records)
         save(records)
         print(f"출자금액을 읽은 공고 {n}건")
         return
@@ -495,6 +556,7 @@ def main():
         records[key] = rec
         print(f"[{rec['status']}] {it['source']} {it['published']} {it['title'][:36]} -> {[(e['type'], e['date']) for e in rec['events']]} {rec['note']}")
         save(records)
+    body_amounts(records)
     save(records)
     print(f"완료: 전체 {len(records)}건 기록 -> {OUT}")
 
