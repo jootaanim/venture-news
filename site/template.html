@@ -49,7 +49,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Pretendard","
 .stat b small{font-size:.5em;margin-left:2px;font-weight:700}.stat .fine{display:block;font-style:normal;font-size:11.5px;opacity:.8}
 .oglist{grid-column:1/-1;border-top:1px solid var(--line);padding:12px 0 14px}.oglist .ognote{margin:0 0 8px;font-size:12px;color:var(--mute)}.oglist ol{margin:0;padding-left:20px}.oglist li{margin:6px 0;line-height:1.4}.oglist li a{color:var(--ink);font-weight:600;text-decoration:none}.oglist li a:hover{text-decoration:underline}.oglist li span{display:block;font-size:12px;color:var(--mute)}
 .stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin:34px 0 0;border-top:2px solid var(--ink);border-bottom:1px solid var(--line)}
-.stat{padding:16px 16px 18px;border-left:1px solid var(--line);min-width:0;background:none;border-top:0;border-right:0;border-bottom:0;text-align:left;color:inherit;font:inherit}
+.stat{padding:16px 16px 18px;overflow:hidden;overflow-wrap:anywhere;border-left:1px solid var(--line);min-width:0;background:none;border-top:0;border-right:0;border-bottom:0;text-align:left;color:inherit;font:inherit}
 .stat:first-child{border-left:0;padding-left:0}
 .stat b{display:block;font-size:clamp(28px,3.6vw,40px);font-weight:800;letter-spacing:-.03em;line-height:1.1;font-variant-numeric:tabular-nums}
 .stat span{display:block;margin-top:6px;font-size:13px;line-height:1.45;color:var(--mute);word-break:keep-all}
@@ -374,7 +374,8 @@ function fitTitle(){const h=document.querySelector(".hero h1"),nf=$("cardNF"),p=
 // 태블릿·폴드·데스크톱(561px 이상): 숫자 카드 설명('2026년 출자기관 목록 ▾ 작년 13곳' 등)을 한 줄로, 넘치면 그만큼만 글자를 줄인다.
 function fitStats(){document.querySelectorAll("#stats .stat>span").forEach(sp=>{sp.style.whiteSpace="";sp.style.fontSize="";
   if(innerWidth<=560)return;sp.style.whiteSpace="nowrap";
-  for(let i=0;i<3&&sp.scrollWidth>sp.clientWidth+1;i++){const fs=parseFloat(getComputedStyle(sp).fontSize);sp.style.fontSize=(fs*sp.clientWidth/sp.scrollWidth-0.05).toFixed(2)+"px"}})}
+  for(let i=0;i<3&&sp.scrollWidth>sp.clientWidth+1;i++){const fs=parseFloat(getComputedStyle(sp).fontSize);sp.style.fontSize=Math.max(10,fs*sp.clientWidth/sp.scrollWidth-0.05).toFixed(2)+"px"}
+  if(sp.scrollWidth>sp.clientWidth+1){sp.style.whiteSpace="";sp.style.fontSize=""}})}
 addEventListener("resize",fitStats);addEventListener("load",fitStats);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fitStats);setTimeout(fitStats,0);setTimeout(fitStats,800);
 addEventListener("resize",fitTitle);addEventListener("load",fitTitle);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fitTitle);fitTitle();setTimeout(fitTitle,800);
 addEventListener("resize",fitCal);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fitCal);
