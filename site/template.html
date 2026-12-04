@@ -372,7 +372,7 @@ function fitTitle(){const h=document.querySelector(".hero h1"),nf=$("cardNF"),p=
  fitLine(h,right-h.getBoundingClientRect().left,fold);  // 폴드는 딱 맞추고, 데스크톱은 원래 크기(넘칠 때만 줄임)
  if(p&&fold){p.style.whiteSpace="nowrap";p.style.maxWidth="none";fitLine(p,right-p.getBoundingClientRect().left-1,false)}}
 // 태블릿·폴드·데스크톱(561px 이상): 숫자 카드 설명('2026년 출자기관 목록 ▾ 작년 13곳' 등)을 한 줄로, 넘치면 그만큼만 글자를 줄인다.
-function fitStats(){document.querySelectorAll("#stats .stat>span").forEach(sp=>{sp.style.whiteSpace="";sp.style.fontSize="";
+function fitStats(){document.querySelectorAll("#stats .stat>b").forEach(b=>{b.style.fontSize="";for(let i=0;i<4&&b.scrollWidth>b.clientWidth+1;i++){const fs=parseFloat(getComputedStyle(b).fontSize);b.style.fontSize=Math.max(14,fs*b.clientWidth/b.scrollWidth-0.3).toFixed(2)+"px"}});document.querySelectorAll("#stats .stat>span").forEach(sp=>{sp.style.whiteSpace="";sp.style.fontSize="";
   if(innerWidth<=560)return;sp.style.whiteSpace="nowrap";
   for(let i=0;i<3&&sp.scrollWidth>sp.clientWidth+1;i++){const fs=parseFloat(getComputedStyle(sp).fontSize);sp.style.fontSize=Math.max(10,fs*sp.clientWidth/sp.scrollWidth-0.05).toFixed(2)+"px"}
   if(sp.scrollWidth>sp.clientWidth+1){sp.style.whiteSpace="";sp.style.fontSize=""}})}
