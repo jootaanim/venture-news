@@ -410,10 +410,23 @@ def find_amount_loose(text):
     if funds:
         v = sum(a for a, _ in funds.values())
         return {"amount": v, "amount_ev": " + ".join(" ".join(e.split())[:40] for _, e in funds.values())[:160]}
-    for rx in (AMT_EXIM, AMT_SUMROW):
+    for rx in (AMT_EXIM, AMT_SUMROW, AMT_SUMROW2, AMT_GARBLED):
         if (m := rx.search(text)) and (v := _v(m)) > 0:
             return {"amount": v, "amount_ev": " ".join(m.group(0).split())[-80:]}
+    # 농금원 표의 줄 하나짜리 사업: '미래혁신성장 1 55% 110 90 이상 200 이상' → 모태펀드 출자액 110
+    if AMT_APFS_HEAD.search(text):
+        rows = [m for m in AMT_APFS_ROW.finditer(text)]
+        if rows:
+            return {"amount": sum(_v(m) for m in rows), "amount_ev": " + ".join(" ".join(m.group(0).split())[:40] for m in rows)[:160]}
     return {}
+
+
+# 농금원 표: '합계 7 - 656 414 이상 1,070 이상', '합계 4 180 160 이상 340 이상'(개수 다음이 모태펀드 출자액)
+AMT_SUMROW2 = re.compile(r"합\s*계\s+\d+\s+(?:-\s+|\d+%\s+)?(?P<eok>\d[\d,]*)\s+[\d,]+\s*이상")
+AMT_APFS_HEAD = re.compile(r"모태\s*펀드\s+민간\s*출자\s+결성\s*총액")
+AMT_APFS_ROW = re.compile(r"(?m)\s\d+\s+(?:\d+%|-)\s+(?P<eok>\d[\d,]*)\s+[\d,]+\s*이상\s+[\d,]+\s*이상")
+# PDF 글자 순서가 뒤섞인 경우: '출자 규모 억원 : 1,163'
+AMT_GARBLED = re.compile(r"출자\s*규모\s*억\s*원\s*[:：]\s*(?P<eok>\d[\d,]*)")
 
 
 def body_amounts(records):
