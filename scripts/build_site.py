@@ -219,6 +219,12 @@ LEAD_ORDER = ["산업은행", "한국벤처투자", "한국성장금융", "수�
 OWN_NAME = {"기업은행": re.compile(r"IBK"), "산업은행": re.compile(r"KDB"), "수출입은행": re.compile(r"수출입은행|수은")}
 
 
+# 공동 주관기관이 공고를 모두 올리지 않는 사업의 주관기관 목록(운영자 확인). '주관기관별 각 N억원' 나누기에 쓴다.
+KNOWN_CO_LEADS = [
+    (re.compile(r"글로벌\s*스케일업\s*협력\s*펀드"), ["산업은행", "기업은행", "수출입은행"]),  # 2026-12-04 운영자 확인
+]
+
+
 def _rank(src, title=""):
     if src in OWN_NAME and OWN_NAME[src].search(title):
         return -1
@@ -246,7 +252,11 @@ def _amount(y):
         each = max((ev_recs.get(m["id"]) or {}).get("amount_each") or 0 for m in members)
         if each:
             # 공고문에 '주관기관별 각 N억원'이 있으면 공고한 주관기관마다 N억씩, 남는 몫은 '주관기관 미확인'
-            srcs = sorted({m["src"] for m in members}, key=_rank)
+            srcs = {m["src"] for m in members}
+            for rx, leads in KNOWN_CO_LEADS:  # 공고를 올리지 않았거나 수집하지 않는 공동 주관기관
+                if rx.search(it["title"]):
+                    srcs |= set(leads)
+            srcs = sorted(srcs, key=_rank)
             for sname in srcs:
                 by[sname] = by.get(sname, 0) + each
             rest = a - each * len(srcs)
