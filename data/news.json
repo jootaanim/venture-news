@@ -1,5 +1,55 @@
 [
  {
+  "id": "fd47e3d4d711",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "딜사이트",
+  "title": "티이엠씨씨엔에스, 자사주 10.6%로 늘었지만…주주환원 '안갯속'",
+  "published": "2026-12-04",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1WUWxrRUFTOHlNU2xESm1IdTdFUXRhY2ltZnRPWGNTR1VuWWJjZkJORUtLMkwtb0kwc0lFN0c0WXR0dzByS3FQUmVCeEZWMjg?oc=5"
+ },
+ {
+  "id": "fa3360084592",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "딜사이트",
+  "title": "'1거래소 1은행' 유지…법인시장 개방 앞두고 '엇갈린 셈법'",
+  "published": "2026-12-04",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBfcThWMTZFUXBvYzd0QXcwM3hKUGwwVEpsMmhqVGRhNkVGeld3NzR5Zk1GeE02VThfV21MZ29jQ21QMVpBdEVGem0tXzQtV1E?oc=5"
+ },
+ {
+  "id": "f599f60c6385",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "중앙일보",
+  "title": "📈 벤처캐피털(VC)은 어떻게 ‘1만 배’ 수익을 낼까",
+  "published": "2026-12-04",
+  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1TeUFiTXN3V0ZYN3hnV3JEMEI5QTRXbGtLc0JGN1F3UHJPeHlKNkFFSzZjcWNHbzMwV3pSMDZ5QVBkVXlZU21aVlUtdEJBUHZqNS1mSF93RjZObTJmTFNCQlFBcVQwM3M?oc=5"
+ },
+ {
+  "id": "e8d2d0cc282f",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "딜사이트",
+  "title": "피노, '삼원계 전구체 세계 1위' CNGR 니켈 광산 사들인다",
+  "published": "2026-12-04",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9SVlF6blZ4bFRSazBCeFdNVmNRSHlnVmRLLUphWk5xNEhCb0tvYUJkOWdNSFlzaGwteUgxUGZrOGhHRlZZUm1TTzRoaENYR2s?oc=5"
+ },
+ {
+  "id": "e489e0115ade",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "딜사이트",
+  "title": "[지배구조 분석] 미래에셋 IB 독립사업부 구상, 1년 만에 접었다",
+  "published": "2026-12-04",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9LYXJlbl94SFNobHFjY3FFeE5CdEM4ejI4NFA0Rlp2TWs0bFFSM1BHM0daNUJPeDB4anVzZkRJMC1RWFlLUDVKZGh1RnBWQU0?oc=5"
+ },
+ {
   "id": "e38eed5d40c8",
   "source": "뉴스",
   "kind": "article",
@@ -8,6 +58,166 @@
   "title": "서울 바이오·디지털헬스케어 스타트업 6곳, 실리콘밸리 현지 검증 프로그램 마쳐",
   "published": "2026-12-04",
   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9KdFVSd2gtTUhubG1jTDVZdkVmR1VlWEwwTFg4cFY5LWNpLU9ZVlhuY1RJb19MRjZBUnhTVWxfUlFEQ1U5NHZUcA?oc=5"
+ },
+ {
+  "id": "e01edad9f42c",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "딜사이트",
+  "title": "박윤영號 KT, 미디어 재편 '교통정리'…위성·케이블 합친다",
+  "published": "2026-12-04",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0zbE55ZUVVaEJrMkk1cjh0VFpEZk1ZZDRoUzhWck1ZTUNiTlo4VFNwS2RDV29ZNTFCWV9ab1Zkc3RzWU94WUNoTVNqTXotelU?oc=5"
+ },
+ {
+  "id": "df4fbfbc351f",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "딜사이트",
+  "title": "[ETF리그테이블] [2026년 11월] 역풍 탄 美 AI 투자…미래 -30.91% 삼성 -28.11%",
+  "published": "2026-12-04",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1sOEkzczd0amJ1VWc5TUR1ak96c292Vm9BdVNrOThYdjNLVzZZc0FyY3RYWEZONEpQQWVBS0ZMcHZxNTFYSHRQMnpIYjRYazg?oc=5"
+ },
+ {
+  "id": "dc6b6e9c4dbc",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "딜사이트",
+  "title": "[충정로에서] 코스닥은 소외된 의무공개매수 제도",
+  "published": "2026-12-04",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0yeDZMcXRLcnZEazFkS0ZGNTRQU1YwX2NWdk56SGN0WUtpai03dkk1Z0drdUNGMEFiYi1UZEdqWm5EN3VLSWh5RldTZWFtNE0?oc=5"
+ },
+ {
+  "id": "c1810be1d52f",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "딜사이트",
+  "title": "삼성SDS, 3분기 물류 호조 4분기엔 '주춤'…운임 상승 효과 약화",
+  "published": "2026-12-04",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9BYkt2cE9ScW50V0dDVDlyWFpHMVlnVnQ0VnhlNkxYd0N1S2I1bXdDWmt4VEJTQWF3QVlld2dLenhHaHpadjVzTU1TMFgwSm8?oc=5"
+ },
+ {
+  "id": "adf5d8ff8e31",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "딜사이트",
+  "title": "[ETF 리그테이블] [2026년 11월] KB운용 점유율 8% 눈앞…급락장서 채권형으로 방어",
+  "published": "2026-12-04",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1LTW9qZUw2UENsSkp1ZGszMDVmMmpuYnV5TmZqb1g0dFp1WjhqWEdkY0NmLWZLMFlYUFNqeGNFY3NXU3gtRkVISDVYbHFXams?oc=5"
+ },
+ {
+  "id": "9fc0bdd76b66",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "딜사이트",
+  "title": "[테크메이트 금융사태] 중복된 담보대출 흔들…신한·JB우리 2500억 물렸다",
+  "published": "2026-12-04",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9HZEphSUlBcWZncHluSWFaN3ZNNkVMRmFhSk9wNjh1OTRmMkE3c1FRMFRLV3hDRi1rV1BRaFFjVkFjTVJybnlCZGY1TzhMb3c?oc=5"
+ },
+ {
+  "id": "80fffc7c8618",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "딜사이트",
+  "title": "[두나무 체질진단] 본업 흔들리는데 투자 법인에 300억…새 수익원 될까",
+  "published": "2026-12-04",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1jakNRV2NvR0Q2TlhYYzVCdnVGMWJXclFzSU9QNzR0cVNHX280YXFaUEw3M2FMVFE0MldCM1BQYmtoc0VCc1dIZTUtTU9aVTg?oc=5"
+ },
+ {
+  "id": "75d7bf2cdaf0",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "딜사이트",
+  "title": "[금융지주 계열 CEO 인사] [하나금융] 부행장 1년 차 김미숙의 돌풍…차세대 CEO 부상",
+  "published": "2026-12-04",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9RX0hSRjZYMGt6MGJhWVBsckpHNDd3ZFlkX3djdlJBZV9GX2JfSGlQQnFtMk5Sc29lVERWcmcweDF5ZHNUWXJtTkFLc2dBUEk?oc=5"
+ },
+ {
+  "id": "697d495df9c6",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "딜사이트",
+  "title": "[머니 취향템 연구소] 노후 용돈으로 쓸까, 사망보장 키울까…ABL생명 종신보험 따져보니",
+  "published": "2026-12-04",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE41eDdNdF9fRWNjMjZzOVVpcFdobC1PRzFqR25DMEdEX25pOFJkTUhQR0xQeTF1TmlBQ0ltSWlNUnFLRlpRbUJlbzlvbFBFbDg?oc=5"
+ },
+ {
+  "id": "4974f9e34a6b",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "출자·LP",
+  "outlet": "딜사이트",
+  "title": "[LP Scope] 장상익의 성장금융 AUM 14조…내년 1조3000억+a 쏜다",
+  "published": "2026-12-04",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9nd3g0TUtNakhvc0lxSndzQ1dsVGpCdVdnNTVJaHZGaHRaaEJDVnNVYjhzaTY4OThkcWRzenQzc0ZQU3doTGYxMGozYkV1Y1U?oc=5"
+ },
+ {
+  "id": "466f218e78bb",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "딜사이트",
+  "title": "[금융지주 계열 CEO 인사] [하나금융] 은행장 날개 단 강성묵, 함영주 후계 구도 굳히나",
+  "published": "2026-12-04",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBSN0YyUFp6Vno0d2p4dEtTcE9CdjhrOGhMZFNGWUNWZVRUUmg0SGxUNVhwRWVKbDktLTBnajRma1dFYmdlUGNPT3Mxd3JDNDQ?oc=5"
+ },
+ {
+  "id": "43d66f1da5d2",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "동행일보",
+  "title": "여성벤처 투자 비중 1.8% 벽 깨기…협회, 연례행사 실전 비즈니스 무대로",
+  "published": "2026-12-04",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9lMHkwbEI5Q29MYndzLVlrUmpxNlh3dUREOWZYdk9kVmFNQi12Sk9kZnFpanJ2eVVPUVB2MVlVaXdTd3MzOFBrLXlHcmdJTVpZT1BGQW9YRkttemtpOXRWTlZmSkFKYkpB?oc=5"
+ },
+ {
+  "id": "1d24e9a89555",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "딜사이트",
+  "title": "마마무 재계약 앞둔 RBW, 한한령 완화 수혜 볼까",
+  "published": "2026-12-04",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9rTkZDVUlKbVk0djB4b0s5Q1lqRkR4R3ZpQVRWTG4xZkhiWUZZU0phSEE0NWhCSEtEZjhsTkVtckZNLV8tZVFpSnBjNmExa28?oc=5"
+ },
+ {
+  "id": "1c9b6aa191d3",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "딜사이트",
+  "title": "인카금융, 몸집 키운 심두섭 발탁…정착률 숙제",
+  "published": "2026-12-04",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE40cFN0ZklydHhxMnozeHM0QmlRWG9QMFhDM0JzU2NtS0JiYmh6bnhrdjZ5TlJzU3NDTkI5clpuVjFZVWVoOFZ4QUVRV0RsU2c?oc=5"
+ },
+ {
+  "id": "1266a00ddb9b",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "딜사이트",
+  "title": "[ETF 리그테이블] [2026년 11월] 마이다스운용 1조 고지 눈앞…MMF로 체급 키웠다",
+  "published": "2026-12-04",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAwVDVMbnJ2ZVE4SWRsMWpEbFFrMEJpd0FDR0hDVTdoNmRwTkpXaUVvLUVGWmxiMzBvWGtjZDFGWUlGc0hjamlUNS02bVl2d3c?oc=5"
+ },
+ {
+  "id": "125774a557a1",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "딜사이트",
+  "title": "[ETF 리그테이블] [2026년 11월] 코스피 흔들렸지만…K팝·로봇은 30% 점프업",
+  "published": "2026-12-04",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9wOGlGN2dEQXAwQzVIOU1VS3JkdDVZTzJkTkRvNFVHREVMRlpFdUIxNVdWVjZERHNPVFJqejdCazFzNDFLeUx4UDVrVWJZUzA?oc=5"
  },
  {
   "id": "fddbb2e363a5",
