@@ -2,7 +2,7 @@
 
 출자기관·LP 담당자를 위해 국내 출자사업(모펀드) 공고와 VC 뉴스를 모아 보여주는 공개 정적 사이트.
 - 사이트: https://jootaanim.github.io/venture-news/
-- 갱신: GitHub Actions `.github/workflows/collect.yml`가 매시 17분에 수집 → 일정 추출 → 사이트 빌드 → 커밋 → Pages 배포
+- 갱신: GitHub Actions `.github/workflows/collect.yml`가 15분마다(7·22·37·52분) 수집 → 일정 추출 → 사이트 빌드 → 커밋 → Pages 배포
 - 이 문서는 새 세션(다른 계정 포함)이 바로 이어서 작업할 수 있도록 현재 상태와 지켜야 할 규칙을 적어 둔 것이다.
 
 ## 폴더

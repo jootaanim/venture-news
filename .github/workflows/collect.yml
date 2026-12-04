@@ -1,7 +1,8 @@
 name: collect-and-deploy
 on:
   schedule:
-    - cron: "17 * * * *"   # 매시 17분 (정각은 혼잡해서 피함)
+    # GitHub가 예약 실행을 자주 늦추거나 건너뛰어(매시로 걸면 실제로는 2~3시간 간격) 15분마다 요청한다. 정각은 혼잡해서 피함
+    - cron: "7,22,37,52 * * * *"
   workflow_dispatch: {}
   push:
     branches: [main]

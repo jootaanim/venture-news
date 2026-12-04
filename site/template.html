@@ -60,9 +60,9 @@ buttonbutton.stat{cursor:pointer}button.stat:hover b{color:var(--accent)}
 .subnav a:hover{text-decoration:none;color:var(--accent)}
 /* 폴드 펼침·태블릿·데스크톱: 소개 문장은 스크립트 없이도 항상 한 줄. 좁으면 화면 폭에 맞춰 글자를 줄인다 */
 @media (min-width:480px){.hero h1 + p{white-space:nowrap!important;max-width:none!important;font-size:min(15px,calc((100vw - 40px) / 34))}}
-.stat .py,.stat .py .dot{font-style:normal}
+.stat .py,.stat .py .pysep{font-style:normal}
 /* 스마트폰: '작년 …'은 다음 줄에 */
-@media (max-width:560px){.stat .py{display:block;margin-top:-1px;line-height:1.25}.stat .py .dot{display:none}}
+@media (max-width:560px){.stat .py{display:block;margin-top:-1px;line-height:1.25}.stat .py .pysep{display:none}}
 /* 데스크톱 제목 크기(운영자 요청으로 60px→48px) */
 @media (min-width:1024px){.hero h1{font-size:clamp(36px,3.4vw,48px)}}
 /* 데스크톱(1200px 이상): 출자사업·달력·뉴스 카드 글자를 줄 수가 늘지 않는 만큼만 키운다.
@@ -84,7 +84,7 @@ buttonbutton.stat{cursor:pointer}button.stat:hover b{color:var(--accent)}
  .nav{border-bottom:0}.nav .wrap{position:relative}
  .nav .wrap::after{content:"";position:absolute;left:max(20px,env(safe-area-inset-left,0px));right:max(20px,env(safe-area-inset-left,0px));bottom:0;height:1px;background:var(--ink)}}
 @media (max-width:899px){.nav .links{display:none}}
-@media (max-width:760px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.stat:nth-child(3){border-left:0;padding-left:0}.stat:nth-child(n+3){border-top:1px solid var(--line)}}
+@media (max-width:900px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.stat:nth-child(3){border-left:0;padding-left:0}.stat:nth-child(n+3){border-top:1px solid var(--line)}}
 @media (max-width:560px){.nav .meta{display:none}.hero{padding-top:30px}.topbar .wrap{justify-content:flex-start}}
 .meta{font-size:13px;color:var(--mute)}
 /* 한 열로 쌓는 카드: 출자사업 → 달력 → (날짜 클릭 시) 공고문 → 뉴스전체 → 최근 소식 */
@@ -371,6 +371,11 @@ function fitTitle(){const h=document.querySelector(".hero h1"),nf=$("cardNF"),p=
  const right=nf.getBoundingClientRect().right,fold=innerWidth<1024;
  fitLine(h,right-h.getBoundingClientRect().left,fold);  // 폴드는 딱 맞추고, 데스크톱은 원래 크기(넘칠 때만 줄임)
  if(p&&fold){p.style.whiteSpace="nowrap";p.style.maxWidth="none";fitLine(p,right-p.getBoundingClientRect().left-1,false)}}
+// 태블릿·폴드·데스크톱(561px 이상): 숫자 카드 설명('2026년 출자기관 목록 ▾ 작년 13곳' 등)을 한 줄로, 넘치면 그만큼만 글자를 줄인다.
+function fitStats(){document.querySelectorAll("#stats .stat>span").forEach(sp=>{sp.style.whiteSpace="";sp.style.fontSize="";
+  if(innerWidth<=560)return;sp.style.whiteSpace="nowrap";
+  for(let i=0;i<3&&sp.scrollWidth>sp.clientWidth+1;i++){const fs=parseFloat(getComputedStyle(sp).fontSize);sp.style.fontSize=(fs*sp.clientWidth/sp.scrollWidth-0.05).toFixed(2)+"px"}})}
+addEventListener("resize",fitStats);addEventListener("load",fitStats);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fitStats);setTimeout(fitStats,0);setTimeout(fitStats,800);
 addEventListener("resize",fitTitle);addEventListener("load",fitTitle);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fitTitle);fitTitle();setTimeout(fitTitle,800);
 addEventListener("resize",fitCal);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fitCal);
 // 창 크기 이벤트가 오지 않는 환경에서도 달력 카드 폭이 바뀌면 다시 맞춘다.
@@ -389,8 +394,8 @@ $("upd").textContent=window.BUILT?`· ${window.BUILT} 업데이트`:"";
  const won=e=>{e=Math.round(e);const jo=Math.floor(e/10000),r=e%10000;return jo?`${jo}조${r?" "+fmt(r)+"억":""}`:`${fmt(r)}억`};
  $("stats").innerHTML=`<button class="stat hot" id="stUp" title="이번 주 접수마감일로 이동"><b>${fmt(wk.length)}</b><span>이번 주 접수마감 · ${md(ws)}~${md(we)}</span></button>`+
   `<button class="stat" id="stOg" title="진행 중인 출자사업 목록 보기"><b>${fmt(og.length)}</b><span>진행 중 출자사업 · 목록 ▾</span></button>`+
-  `<button class="stat" id="stOr" title="출자기관 목록 보기"><b>${fmt(O.now.length)}<small>곳</small></b><span>${O.y}년 출자기관 <em class="tg">목록 ▾</em><i class="py"><i class="dot"> </i>작년 ${fmt(O.prev.length)}곳</i></span></button>`+
-  `<div class="stat" title="출자계획 공고문에서 총 출자금액을 확인한 사업만 합산(${O.y}년 ${A.now.n}건, 작년 ${A.prev.n}건). 모태 등 첨부를 못 읽는 기관과 재공고·변경공고는 제외, 여러 기관이 함께 낸 같은 사업은 주관기관 몫으로 한 번만&#10;&#10;${(A.now.by||[]).map(([s,e])=>`${SHORT[s]||s} ${won(e)}원`).join("&#10;")}"><b class="amt">${won(A.now.eok)}<small>원</small></b><span>${A.y}년 출자계획 총액<i class="py"><i class="dot"> </i>작년 ${won(A.prev.eok)}원</i> <em class="fine">(금액 확인된 사업, 모태 제외)</em></span></div>`+
+  `<button class="stat" id="stOr" title="출자기관 목록 보기"><b>${fmt(O.now.length)}<small>곳</small></b><span>${O.y}년 출자기관 <em class="tg">목록 ▾</em><i class="py"><i class="pysep"> </i>작년 ${fmt(O.prev.length)}곳</i></span></button>`+
+  `<div class="stat" title="출자계획 공고문에서 총 출자금액을 확인한 사업만 합산(${O.y}년 ${A.now.n}건, 작년 ${A.prev.n}건). 모태 등 첨부를 못 읽는 기관과 재공고·변경공고는 제외, 여러 기관이 함께 낸 같은 사업은 주관기관 몫으로 한 번만&#10;&#10;${(A.now.by||[]).map(([s,e])=>`${SHORT[s]||s} ${won(e)}원`).join("&#10;")}"><b class="amt">${won(A.now.eok)}<small>원</small></b><span>${A.y}년 출자계획 총액<i class="py"><i class="pysep"> </i>작년 ${won(A.prev.eok)}원</i> <em class="fine">(금액 확인된 사업, 모태 제외)</em></span></div>`+
   `<div class="oglist" id="ogList" hidden><p class="ognote">출자계획을 공고한 뒤 최종 선정결과가 아직 없는 사업(공고일 또는 접수마감일로부터 3개월이 지난 사업 제외)</p><ol>${og.map(o=>`<li><a href="${o.url}" target="_blank" rel="noopener">${esc(o.title)}</a><span>${esc(SHORT[o.src]||o.src)} · 공고 ${md(o.date)}${o.due?` · 마감 ${md(o.due)}`:""}</span></li>`).join("")}</ol></div>`+
   (()=>{const C=O.cnt||{},cn=C[O.y]||{},cp=C[O.y-1]||{},all=[...new Set([...O.now,...O.prev])].sort((a,b)=>(cn[b]||0)-(cn[a]||0)||(cp[b]||0)-(cp[a]||0)||a.localeCompare(b,"ko"));
    const an=Object.fromEntries((A.now&&A.now.by)||[]),ap=Object.fromEntries((A.prev&&A.prev.by)||[]);
