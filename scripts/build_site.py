@@ -130,8 +130,21 @@ link_of = {f'{it["source"]}-{it["id"]}': pick_url(it) for it in items if it.get(
 kept = {f'{it["source"]}-{it["id"]}' for it in items if it.get("kind") == "notice"}
 events = []
 ev_file = ROOT / "data" / "events.json"
-if ev_file.exists():
-    for key, rec in json.loads(ev_file.read_text(encoding="utf-8")).items():
+ALL_RECS = json.loads(ev_file.read_text(encoding="utf-8")) if ev_file.exists() else {}
+# 첨부를 자동으로 읽을 수 없는 기관(모태 등)의 일정을 운영자가 직접 적은 파일.
+# 형식: {"한국벤처투자-5235": [{"type": "접수마감", "date": "2026-12-10"}], ...}  (키 = 기관-게시글번호)
+_man = ROOT / "data" / "manual" / "events.json"
+_by_key = {f'{it["source"]}-{it["id"]}': it for it in items if it.get("kind") == "notice"}
+for key, evs in (json.loads(_man.read_text(encoding="utf-8")) if _man.exists() else {}).items():
+    it = _by_key.get(key)
+    if not it:
+        continue
+    rec = ALL_RECS.setdefault(key, {"source": it["source"], "title": it["title"], "url": it["url"], "events": []})
+    rec["status"] = "ok"
+    rec["events"] = [e for e in rec.get("events", []) if e["type"] not in {m["type"] for m in evs}] + [
+        {"type": m["type"], "date": m["date"], "evidence": m.get("evidence", "운영자 직접 입력")} for m in evs]
+if True:
+    for key, rec in ALL_RECS.items():
         if key not in kept or rec.get("status") != "ok":
             continue
         # 이미 저장된 추출 결과에도 같은 검증을 적용한다: 심사·발표는 접수마감보다 뒤여야 한다.
@@ -172,7 +185,7 @@ def _same(a, b, th=0.6):
 
 TODAY = datetime.now(timezone(timedelta(hours=9))).date()
 YEAR = TODAY.year
-ev_recs = json.loads((ROOT / "data" / "events.json").read_text(encoding="utf-8")) if (ROOT / "data" / "events.json").exists() else {}
+ev_recs = ALL_RECS  # 자동 추출 + 운영자 입력(data/manual/events.json)
 notices = [it for it in slim if it["kind"] == "notice"]
 plans = [it for it in notices if it["cat"] == "출자계획"]
 results = [it for it in notices if it["cat"] == "선정결과"]
