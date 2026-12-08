@@ -8367,5 +8367,25 @@
   "pages": null,
   "amount": 230.0,
   "amount_ev": "○ 「IBK 국민성장펀드 1호」 : 230억원 이내"
+ },
+ "농업정책보험금융원-15292": {
+  "source": "농업정책보험금융원",
+  "title": "농림수산식품모태펀드 '26년 6차 추가 출자사업(농식품 계정) 공고",
+  "url": "https://www.apfs.kr/front/board/boardContentsView.do?boardId=10026&menuId=41&contId=15292",
+  "published": "2026-12-08",
+  "file": "261208 (붙임) `26년 6차 추가 출자사업(농식품투자 계정) 계획 공고(안)_홈페이지.pdf",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2026-12-16",
+    "evidence": "2026. 12. 16. 제안서 접수 마감"
+   }
+  ],
+  "tried": "2026-12-08",
+  "pages": 12,
+  "amount": 250.0,
+  "amount_ev": "1 50% 250 250 이상 500 이상"
  }
 }
