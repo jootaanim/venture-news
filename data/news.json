@@ -1,5 +1,15 @@
 [
  {
+  "id": "d8074adae008",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "딜사이트",
+  "title": "ESS 배터리값 23% 껑충…K배터리, 美 공급 선점 전쟁",
+  "published": "2026-12-09",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBmcS01N2pyUVFZN2NjdjZSWGp2Z21jUllmN092ZXlmaDhBTWdndm0wZURHQlREdFZsSHRUcTA3LXZZdHIyVEY5TlRmQXIzTEk?oc=5"
+ },
+ {
   "id": "d802b730f89f",
   "source": "뉴스",
   "kind": "article",
@@ -18,6 +28,16 @@
   "title": "'강남 대표 갈빗집' 삼원가든 영업적자…2세 가족회사는 로열티 수익",
   "published": "2026-12-09",
   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA0S0NPSWpRQy03S3hQNmY3SXF2TEF3Mmd0dE5XVFJLdHNiZ2VOOTlnSWlRZEhCdjVGZlNwbzFvQ1J6R1hnM1NoUXBVUXFVc2M?oc=5"
+ },
+ {
+  "id": "c52eee130ca2",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "딜사이트",
+  "title": "'실적 부진' 신한라이프, 영업·운용 수장 교체",
+  "published": "2026-12-09",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8wcE92Vk9YRmctdkx1M1VxUmtiemNQVmNfaXNoQUJOay1Od1ZKM2U2TU5wQTU3aFJZX1lUZmxWOVZHczdSNklmQV92bzEwNDQ?oc=5"
  },
  {
   "id": "bc6fb81e2175",
@@ -68,6 +88,16 @@
   "title": "[모덱서스 M&A] 포드 엔진 식히던 110년 美기업…AX로 삼성 20조 타깃",
   "published": "2026-12-09",
   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9qNTFFSEItR1RLTU9md3FkVWpsdmlYUjUyeThBcnpOQXg5TkNoWERNVDZQVGR0SGFWX0NxbVBNTkJOVktJNWlWQlptUG9HMk0?oc=5"
+ },
+ {
+  "id": "7cc89fb874aa",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "딜사이트",
+  "title": "[충정로에서] 포스코 CEO 3년 임기의 무게",
+  "published": "2026-12-09",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5PSThRcFJKOURhejczbEFYeGY3WVYybWFMMlRHVG5uTTZyUkIzeGFKbjRxQWNHR2dCYzg0dnZ4SXVZS29qTnRRSDNtdElXVTQ?oc=5"
  },
  {
   "id": "7bb19a530e9f",
@@ -130,6 +160,16 @@
   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE02b0sxbFhmeDU0M2puMUwyOVI4SVJRNERNVVBhNHB6R1FSSUFId3BPT1AtVW5UcGdsYXV4LW84UENIeHRkZ0NTM3owRGVFblU?oc=5"
  },
  {
+  "id": "45f3f247e8a6",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "딜사이트",
+  "title": "[In&Out] 정몽규家 87% 가진 HDC운용…가신 경영 바통터치",
+  "published": "2026-12-09",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9ZM1JYcjRfMk5fVGJnUzRLTzRFZlJpVGVwRkF5RThFQXdWUk9wM0VjdmZOUDN5QnpSMlRPWHZ4LUdTMVA0c1FmdElEcWlVTFE?oc=5"
+ },
+ {
   "id": "3ed78205a7d9",
   "source": "뉴스",
   "kind": "article",
@@ -140,6 +180,16 @@
   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5hRVFDUlA3eUxhbzlMaFpiaVZ5czVvNlI2cFVmRmxKX2gxVVpwNE5TQUJuN3RyNmcwSEtBajVYR0NSWTZFdklzaktncjVpVFE?oc=5"
  },
  {
+  "id": "3b5a50551876",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "딜사이트",
+  "title": "[배터리 ESS 빌드업] [LG에너지솔루션] CATL 안방서 각형 LFP 승부수…공급망 다변화 '틈새 공략'",
+  "published": "2026-12-09",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBTbHhGa1diUzVXWWtpcnlXM2ZydWRBdE96YTBoN3lZX1AxcmdOOXd4QjI4MDlaM1B5ZlZxNkh1SmI5VVNIZTVwNHRTN0Z4azg?oc=5"
+ },
+ {
   "id": "39c5857b8192",
   "source": "뉴스",
   "kind": "article",
@@ -148,6 +198,16 @@
   "title": "연기금 벤처투자 늘린다… 李 “모태펀드 안전 위주 투자 안돼”",
   "published": "2026-12-09",
   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE05YXdiQkZtNnh1emtpSW00MkN1djlzdmtrdkQ3RVFrYUVvaldrM0U4cnczTjJwYXVhTVZDZm82UDRUamh5RVQ4SnJOT2V6TnpwVG52MlBhajdSVXpBX2J5MldLbHRhelZBbXRRQ19GdmMxR3RqTkHSAWZBVV95cUxOY284c0VoVmdCeERkMXpKdmNhNFVzSkN1dldVMmFzcEpiMnhmMy1hYldTTlRJWDFXbVFHVDI2Z2JMUHRHb1RXWkVGcFc4NzhQT1A5QTUyWjFlVFhqNWdEWmtlVzRscmc?oc=5"
+ },
+ {
+  "id": "253bd159c2d2",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "딜사이트",
+  "title": "[수협은행장 레이스] 길어진 회의 간격…경영진 재편도 차질",
+  "published": "2026-12-09",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1zWDNKR2lGMHJoaEFXOFFDc2ctYkt4QkFGN2dLUExFTTVGVFpBWUVEdDl4RzN4QWp6VDZLWVNRMXdvQjhFdUkzUExGZnB0UWM?oc=5"
  },
  {
   "id": "17d33448ab68",
@@ -178,6 +238,26 @@
   "title": "해킹 당한 산은, 보안인력 줄고 정부 평가도 뒷걸음",
   "published": "2026-12-09",
   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5pZF9pTDVRODd1X1N1b2JtMFlTSWdzeGVJSzR0LXFRUFlmSExTelQ5T29ySVV3bjVPY1ZkVnhaYXJYSEVQZjhMazBPYndpNmc?oc=5"
+ },
+ {
+  "id": "0c0149b17551",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "딜사이트",
+  "title": "[LG 재무조직 변천사] 지주사 요직부터 계열사 CEO까지…LG전자 재무라인은 '등용문'",
+  "published": "2026-12-09",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBSQjNiMHJYS3Jnc2ZpcW5sSkcxdlJiM21ibVhnNHJIN0VsTm9CMUluSXp6ajMzWTg4TEM3dWtzaGQtWW05aENlTDEtbzZqclE?oc=5"
+ },
+ {
+  "id": "0220aa8738e2",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "더벨",
+  "title": "'AC 1호 상장' 도전, 길어진 예심 속 막바지 검증",
+  "published": "2026-12-09",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZTRtRTQyaEpZQ0J0SmVBdkRsTWI2Mnp5RlhiNWZSbWV0STR3dE9YQUJYQTJVWldGcnlabTNnQjVEYkp4UWdYVlNBX3RNd2xSamZ0NUlfelpxZ2wxNHBfWmFKLUJiTzhkNzczNWJXUXhrZ0tHeFdHRGhFUFRvTzdxd24yalRTXzd0ZVJ3?oc=5"
  },
  {
   "id": "ff63e6195f47",
@@ -268,6 +348,16 @@
   "title": "[속보]李대통령 “연기금도 벤처 모태펀드 참여…벤처는 위험 투자해야”",
   "published": "2026-12-08",
   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBrU1kwYm5SXzQzWVlPOUtsS0kzMVZqcERrSkRpV3U4WkROdWRHdEp6ejZYb0lTa3VkUFdiM3l4aGVZaUxzMEJMM2RvbTdYb3o0?oc=5"
+ },
+ {
+  "id": "ed542982dc64",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "딜사이트",
+  "title": "테슬라·스페이스X 합병 무산…삼성전자 22조 계약에 쏠리는 눈",
+  "published": "2026-12-08",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE83NUl0ekJXWjlYdG5PcXhIaVlpR2dqbE9OblpmNVkxaGw3R3VCaGEzb1dSNXhEYzRJUGdkUEUwNU9KV3ZvQkNySW5wRUlaZUU?oc=5"
  },
  {
   "id": "ed2617c1bf9f",
@@ -3150,6 +3240,16 @@
   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4zUS1qbEEybUJQeTZtYlYwcldpUjRIbG1sdWJoLUZ5SS1aSHFSemV3NjFrODhLVXVwdVpma0NKVlFyLVJReTZQSjFIaktXdHdKYkhLckJLU2lmYVpLMFhtT09waUtic2dXa3BlMHl0SXcwbXJt?oc=5"
  },
  {
+  "id": "67ddfc814bf7",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "벤처기업",
+  "outlet": "더벨",
+  "title": "SK하이닉스, 솔리다임 美 투자 공백에 성장투자 '셈법' 복잡",
+  "published": "2026-12-07",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQamZxeXFpMGlYZF9scmx4dmR6SU9Ob0hSRk5IUUE1VXc5ZmZSV095MC1faThhM0t3Y0NGTnloQ2R5SnNqaWJRS284MjQ5Wlp4dUpYTkZJTktjb05yM3I3SS1sNE40MmVWREZQOExqelhPMWZSSW9tMVhPRlh5dEQyZ005X1hOUWFRYUhv?oc=5"
+ },
+ {
   "id": "6740351f5d2b",
   "source": "뉴스",
   "kind": "article",
@@ -3400,6 +3500,16 @@
   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBVa05rdzVFZ2c1SGRFQkVGMTdLNXlyZ2YyMmdvcW52WXJWQUF0dWdZdEk4V3hqWU9GeHNEeDgtUUhWOWVzWHdtNGVwa1VLS0E?oc=5"
  },
  {
+  "id": "4243d8054793",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "벤처기업",
+  "outlet": "더벨",
+  "title": "SK하이닉스, 메모리 공급자 우위에 달라진 생산 셈법",
+  "published": "2026-12-07",
+  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcGR3ZklHWHdNVjBhaGNRYTE5dkdQRE1ucjIySkJsdGQ0NFV6dENaRUdmRy1XQVlDVjdWNnNydFpDNm43M2VwOTcwbV96NTR4ZXZjbjZxWnVRMzhhcE55UEpVNGo2a1QwQkZDeC1GR3BYYzNLS3UyTGFIMTNNN2YxNTN2cUs0Z2JT?oc=5"
+ },
+ {
   "id": "3fe6017a5015",
   "source": "뉴스",
   "kind": "article",
@@ -3478,6 +3588,16 @@
   "title": "세종시, 405억 규모 ‘행정수도 완성 펀드’ 출범…벤처투자 생태계 시동",
   "published": "2026-12-07",
   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5KdjQ3V3dENUI5MF82TTYteG1ScVk4SFBHaEhDbW1CTVBGQ2k5NEFpV0VNUERndmdxTjMxTjRMZXlGXzN1SVI0aUhDZW5Va2xISlFHRm05ZFJKb19ybmM4eUw3ekF0S29qMlN6ZVBn?oc=5"
+ },
+ {
+  "id": "34bd72f6ccaf",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "벤처기업",
+  "outlet": "더벨",
+  "title": "[하우스 분석 | 한국투자증권] 조건형 종합금융본부장 복귀, 운용·리스크관리 임원 승진",
+  "published": "2026-12-07",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPM1lVTV9xWjRUZDBLYldBaDRkV1RPQVk0bF9FLWlRZGtIMHhiTHdMbHNGbktwWFl6aHI3eXRKU1JnR1NWUGxpOEw0azRsZUc0SGJ1RlhNV0thbDV4cUZUMWNUUFhxSmxQb3NyNHFqVlV0emRwbFctalF2bTd4bDVUM2F4V04wYUZWYk5v?oc=5"
  },
  {
   "id": "34b9685375d4",
@@ -4648,6 +4768,16 @@
   "title": "[다비오 IPO] 상장 후 SI와 사업 협력 확대…방산·해외 시장 공략",
   "published": "2026-12-04",
   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5NVmc2bEtXb09zYUFPc3Azdk5HWUdabUVVMnMyWlpaWDJLY3FETUF6ejRudnhxZW1ER2RxU2JKbDBoMXI3M3RCdGRpTUlOdVM4OUNxcmZvam9VX21aWFJwemx2QWV4eHdYd0R5VFlJVy1FckxhckwzOE1IMmxxUQ?oc=5"
+ },
+ {
+  "id": "b49e6bea082c",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "벤처기업",
+  "outlet": "더벨",
+  "title": "[이슈 & 보드] 의장·CEO 미리 넘긴 버핏…국내 총수 사망 뒤 이사회는",
+  "published": "2026-12-04",
+  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8tYklfdjBNMDVnbXhLamk3U3UyaWtXNEdHbTRLa0IwVEc0MVBTZlg2RTd5R0dJR29XY29GTUZtWkNQVERZQ25RRUc5TGpnU1VycVlrRmR1TnY1MDJ3YUxvM2FmWUEyMUdoV1FWQ0VfbU03U3UzSE04VV81OVZoQQ?oc=5"
  },
  {
   "id": "b3ee24f6da59",
