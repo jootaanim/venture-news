@@ -332,20 +332,115 @@ for it in items:
         continue
     gp_rows.append({"s": it["source"], "d": it["published"], "t": " ".join(it["title"].split()), "u": pick_url(it), "l": rec["lines"]})
 gp_rows.sort(key=lambda r: r["d"], reverse=True)
-# 모태(한국벤처투자)는 선정결과 첨부를 받을 수 없어, 모태가 공공데이터포털에 공개한
-# '한국벤처투자_모태펀드 자조합 운용사정보'(이용허락 제한 없음, data/manual/kvic_gp_opendata.csv)로 운용사별 자조합 수·규모를 보여 준다.
+# 모태(한국벤처투자)는 선정결과 첨부파일을 robots.txt가 막아 읽을 수 없다. 대신 모태가 공공데이터포털에 공개한
+# 「한국모태펀드 자조합 현황」(이용허락범위 제한 없음, data/manual/kvic_jojohap.csv: 조합명·대표GP·조합결성일·결성총액)으로
+# 운용사별 자조합을 조합 단위로 보여 주고, 운용사 구분(벤처투자회사 등)은 「모태펀드 자조합 운용사정보」
+# (data/manual/kvic_gp_opendata.csv)에서 가져온다. 두 파일 모두 scripts/update_kvic_opendata.py가 새 판을 확인한다.
 import csv  # noqa: E402
-kv_gp = {}
-_kv_csv = ROOT / "data" / "manual" / "kvic_gp_opendata.csv"
-if _kv_csv.exists():
-    with _kv_csv.open(encoding="utf-8-sig") as fh:
-        for r in list(csv.reader(fh))[1:]:
-            if len(r) >= 4 and r[1].strip():
-                a = kv_gp.setdefault(r[1].strip(), [0, 0.0])
-                a[0] += 1
-                a[1] += float(re.sub(r"[^\d.]", "", r[3]) or 0) / 100  # 백만원 -> 억원
-gp_out = {"r": gp_rows, "k": [[n, c, round(e)] for n, (c, e) in sorted(kv_gp.items())],
-          "kd": (json.loads(_m.read_text(encoding="utf-8")).get("asof", "") if (_m := ROOT / "data" / "manual" / "kvic_gp_opendata.json").exists() else "")}  # 공공데이터 판의 기준일
+
+
+def _manual_csv(stem):
+    p = ROOT / "data" / "manual" / f"{stem}.csv"
+    if not p.exists():
+        return []
+    with p.open(encoding="utf-8-sig", newline="") as fh:
+        rows = list(csv.reader(fh))
+    return rows[1:] if rows else []
+
+
+def _manual_meta(stem):
+    p = ROOT / "data" / "manual" / f"{stem}.json"
+    return json.loads(p.read_text(encoding="utf-8")) if p.exists() else {}
+
+
+fund_rows, gp_kind = [], {}
+for r in _manual_csv("kvic_jojohap"):
+    if len(r) >= 5 and r[1].strip() and r[2].strip():
+        try:
+            eok = round(float(re.sub(r"[^\d.]", "", r[4]) or 0) / 100, 1)  # 백만원 -> 억원
+        except ValueError:
+            continue
+        fund_rows.append([r[2].strip(), " ".join(r[1].split()), r[3].strip(), eok])
+fund_rows.sort(key=lambda x: (x[2], x[1]), reverse=True)  # 운용사 안에서 최근 결성 순으로 보이도록
+for r in _manual_csv("kvic_gp_opendata"):
+    if len(r) >= 3 and r[1].strip() and r[2].strip():
+        gp_kind.setdefault(r[1].strip(), r[2].strip())
+
+# 모태 선정결과 공고는 본문에 조합명이 없고(선정조합 수·출자요청액·최소결성규모만) 첨부파일은 내려받을 수 없다.
+# 그래서 수집 중인 뉴스(data/news.json) 기사 제목에서 운용사 이름과 그 공고의 사업 이름(핵심 낱말)이 함께 나오는
+# 경우만 '보도로 확인된 연결'로 남긴다. 선정 사실 자체는 기사 원문에서 확인해야 하므로 화면에도 그렇게 적는다.
+IS_RESULT = re.compile(r"선정\s*결과|최종\s*선정")
+MODAE_NEWS = re.compile(r"모태|모펀드|한국벤처투자|출자사업|위탁운용사|GP|선정|품다|낙점")
+LINK_STOP = _STOP | {"글로벌", "지역", "모펀드", "벤처펀드", "자펀드", "조합", "계정", "사업", "지원", "투자", "출자"}
+GP_NAMES = sorted({r[0] for r in fund_rows}, key=len, reverse=True)
+
+
+def _squash(s):
+    return re.sub(r"\(주\)|㈜|주식회사|\s+", "", s).lower()
+
+
+# 기사 제목은 운용사 이름을 줄여 쓰기도 한다("대덕벤처파트너스" → "대덕벤처").
+# 이름 끝의 흔한 꼬리말을 떼어 낸 짧은 이름(3자 이상)도 제목에 있으면 보도 목록에 넣는다.
+# (보도 줄은 제목을 그대로 보여 주므로, 검색어가 제목에 있는지만 확인하면 된다. 선정 연결에는 쓰지 않는다.)
+_SUFFIX = ("파트너스", "인베스트먼트", "벤처투자", "인베스트", "캐피탈", "캐피털", "벤처스", "파트너", "컴퍼니", "홀딩스", "그룹", "투자", "운용", "벤처")
+
+
+def _gp_core(g):
+    for s in sorted(_SUFFIX, key=len, reverse=True):
+        if g.endswith(s) and len(g) - len(s) >= 3:
+            return g[: -len(s)]
+    return g if len(g) >= 3 else ""
+
+
+GP_CORES = {c for g in GP_NAMES if (c := _gp_core(g))}
+
+
+def _link_tokens(t):
+    t = re.sub(r"[「」『』\[\]()（）·,.~\-–/:]", " ", t)
+    return {w for w in t.split() if len(w) >= 2 and w not in LINK_STOP and not re.fullmatch(r"\d+", w)}
+
+
+_news_file = ROOT / "data" / "news.json"
+NEWS = json.loads(_news_file.read_text(encoding="utf-8")) if _news_file.exists() else []
+news_rows, link_rows = [], []
+for x in NEWS:
+    if x.get("kind") != "article":
+        continue
+    sq = _squash(x["title"])
+    names = [g for g in GP_NAMES if _squash(g) in sq]
+    if names or any(_squash(c) in sq for c in GP_CORES):
+        news_rows.append([x["published"], OUTLET_ALIAS.get(x.get("outlet", ""), x.get("outlet", "")), x["title"], x["url"]])
+for it in KVIC_RAW:
+    if norm_cat(it["category"], it["title"]) != "선정결과" or _NOT_FINAL.search(it["title"]):
+        continue
+    try:
+        adate = datetime.fromisoformat(it["published"]).date()
+    except ValueError:
+        continue
+    tk = _link_tokens(it["title"])
+    found = []
+    for x in NEWS:
+        if x.get("kind") != "article" or not MODAE_NEWS.search(x["title"]):
+            continue
+        try:
+            ndate = datetime.fromisoformat(x["published"]).date()
+        except ValueError:
+            continue
+        if not (adate - timedelta(days=2) <= ndate <= adate + timedelta(days=12)):
+            continue
+        sq = _squash(x["title"])
+        names = [g for g in GP_NAMES if g != "한국벤처투자" and _squash(g) in sq]  # 한국벤처투자는 공고를 낸 기관
+        if names and any(w in x["title"] for w in tk):
+            found += [[g, x["published"], OUTLET_ALIAS.get(x.get("outlet", ""), x.get("outlet", "")), x["title"], x["url"]]
+                      for g in names]
+    if found:
+        link_rows.append([pick_url(it), it["published"], " ".join(it["title"].split()), found])
+news_rows.sort(key=lambda x: x[0], reverse=True)
+link_rows.sort(key=lambda x: x[1], reverse=True)
+
+_mm = _manual_meta("kvic_jojohap")
+gp_out = {"r": gp_rows, "f": fund_rows, "g": sorted(gp_kind.items()), "m": link_rows, "n": news_rows,
+          "kd": _mm.get("asof", ""), "kn": _mm.get("name", "")}  # 공공데이터 판 이름·기준일
 (ROOT / "site" / "gp.json").write_text(json.dumps(gp_out, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
 
 out = ROOT / "site" / "index.html"

@@ -11,7 +11,9 @@
 | `scripts/collect_*.py` | 기관별 수집기(18개). 결과는 `data/<이름>.json` |
 | `scripts/collect_news.py` | 언론사 RSS 뉴스 → `data/news.json` |
 | `scripts/extract_dates.py` | 공고 첨부파일(PDF·HWP·HWPX·DOCX·DOC)에서 접수마감 등 일정 추출 → `data/events.json` |
-| `scripts/build_site.py` | `site/template.html`에 자료를 넣어 `site/index.html` 생성 |
+| `scripts/extract_results.py` | 선정결과 공고의 본문·첨부에서 운용사 이름 줄을 모아 `data/results_gp.json` |
+| `scripts/update_kvic_opendata.py` | 공공데이터포털 모태펀드 자료 두 가지(자조합 운용사정보 3060708, 자조합 현황 15123555) 새 판 확인 → `data/manual/kvic_*.csv` |
+| `scripts/build_site.py` | `site/template.html`에 자료를 넣어 `site/index.html` 생성, 운용사 검색 색인 `site/gp.json` 생성 |
 | `scripts/backfill.py` | 과거 자료 한꺼번에 채우기(손으로 한 번 돌리는 용도) |
 | `scripts/cabundle.py` | certifi + `certs/*.pem` 중간 인증서를 합친 CA 묶음 |
 | `scripts/kdb_url.py` | 산업은행 공고 상세 주소(서명값 계산) |
@@ -66,6 +68,28 @@
 - 화면 확인 폭: 휴대폰 412px, 폴드 펼침 673·884px, 데스크톱 1440px.
   640px 이상은 왼쪽 출자사업·오른쪽 뉴스 2단, 그 미만은 1단. 900px 이하는 글자를 키우고 좌우 여백을 줄임.
   달력 칸(계획·접수·기타·마감·심사·발표)은 모두 같은 `.dots .dot` 칩이며 `fitCal()`이 글자 크기를 맞춘다.
+
+## 운용사 검색 (site/gp.json, build_site.py가 만든다)
+검색창 하나로 세 가지를 찾는다. `site/gp.json`은 처음 검색할 때만 내려받는다.
+- `r`: 다른 기관 최종선정 공고(본문·첨부)에서 읽은 이름 줄(`data/results_gp.json`).
+- `f`: 모태 자조합. 공공데이터포털 「한국벤처투자_한국모태펀드 자조합 현황」(15123555, 이용허락범위 제한 없음,
+  `data/manual/kvic_jojohap.csv`)의 조합별 `[대표GP, 조합명, 조합결성일, 결성총액(억원)]` 1,446행. 운용사명·조합명 어느 쪽으로도 찾는다.
+- `g`: 운용사 구분(벤처투자회사·신기술사 등). 「모태펀드 자조합 운용사정보」(3060708)에서 가져온다.
+- `m`: 모태 선정결과 공고 ↔ 운용사 연결. 공고 본문에는 조합명이 없고(선정조합 수·출자요청액·최소결성규모뿐) 첨부는 robots.txt가 막는다.
+  그래서 `data/news.json` 기사 제목에 운용사 이름과 그 공고 사업 이름(핵심 낱말)이 함께 나오고 공고일 -2~+12일 안에 실린 경우만 잇는다.
+  화면에서도 '기사 제목으로 이어 둔 것'이라고 밝힌다. 오탐이 보이면 이 규칙(기간·낱말)만 고치면 된다.
+- `n`: 기사 제목에 운용사 이름이 들어간 보도(최근 90일 수집분).
+- `kd`: 자조합 자료의 기준일(판 이름은 `kn`). 포털 갱신은 연 1회, `update_kvic_opendata.py`가 30일에 한 번 새 판을 확인한다.
+
+## 모태(한국벤처투자) 일정 — 첨부는 아직 막혀 있음 (2026-12-09)
+- `kvic.or.kr/robots.txt`가 `/fileDown/`·`/upload/`를 막아 공고문 첨부를 받지 않는다(`extract_dates.py`의 SKIP_HOSTS).
+  운영자가 한국벤처투자에 허용 문의를 해 두고 답변을 기다리는 중이다.
+- 그래서 첨부를 못 읽은 공고는 게시글 본문(`body`)에서 일정을 찾는다(`body_events`). 본문에 날짜가 적혀 있을 때만 쓰고
+  근거 문장 앞에 '본문'을 붙인다. 2026-12-09 확인: 모태 출자계획 공고 162건 중 본문에 접수마감 날짜가 있는 것은 없었다
+  (일정은 첨부 공고문에만 있다). 본문 규칙은 다른 기관에도 같이 적용된다.
+- 허용 답변을 받으면 `SKIP_HOSTS`에서 `www.kvic.or.kr`을 빼고 `PERMITTED_HOSTS`에 요청 간격과 함께 넣은 뒤
+  `docs/수집허용.md`에 답변을 적고, `python scripts/extract_dates.py --since 2024-01-01 --only-source 한국벤처투자 --redo --limit 200`으로 다시 읽는다.
+- 기업마당(bizinfo.go.kr) 재개시 공고도 살폈으나 2026년에는 한국벤처투자 공고가 없다(금융 10쪽·창업·경영 3쪽 확인, 2026-12-09).
 
 ## 상단 숫자 카드 (build_site.py의 stats → window.STATS)
 - 이번 주 접수마감: 월~일 사이 접수마감 일정 수.

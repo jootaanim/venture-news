@@ -429,13 +429,34 @@ AMT_APFS_ROW = re.compile(r"(?m)\s\d+\s+(?:\d+%|-)\s+(?P<eok>\d[\d,]*)\s+[\d,]+\
 AMT_GARBLED = re.compile(r"출자\s*규모\s*억\s*원\s*[:：]\s*(?P<eok>\d[\d,]*)")
 
 
+def body_events(it):
+    """첨부를 읽지 못한 공고는 게시글 본문(body, 공고 상세 HTML에서 이미 모은 글자)에서 일정을 읽는다.
+
+    모태(한국벤처투자)처럼 첨부 다운로드가 robots.txt로 막힌 기관의 유일한 합법 경로다.
+    본문에 날짜가 적혀 있을 때만 쓰고(없으면 비워 둠), 근거 문장 앞에 '본문'이라고 밝힌다.
+    """
+    body = (it.get("body") or "").strip()
+    if len(body) < 20:
+        return []
+    evs = extract_events(body, it["published"])
+    for e in evs:
+        e["evidence"] = "본문: " + e["evidence"]
+    return evs
+
+
+def notices_in(f):
+    """data/<기관>.json의 공고 목록. results_gp.json처럼 사전({기관-번호: …})인 파일은 건너뛴다."""
+    data = json.loads(f.read_text(encoding="utf-8"))
+    return data if isinstance(data, list) else []
+
+
 def body_amounts(records):
     """첨부에서 금액을 못 읽은 출자계획은 게시글 본문(예: 군인공제회 '총 3,000억원 내외')에서 읽는다."""
     n = 0
     for f in sorted((ROOT / "data").glob("*.json")):
         if f.name == "events.json":
             continue
-        for it in json.loads(f.read_text(encoding="utf-8")):
+        for it in notices_in(f):
             if it.get("kind") != "notice" or it.get("category") != "출자계획" or not it.get("body"):
                 continue
             key = f'{it["source"]}-{it["id"]}'
@@ -529,7 +550,7 @@ def main():
     for f in sorted((ROOT / "data").glob("*.json")):
         if f.name == "events.json":
             continue
-        for it in json.loads(f.read_text(encoding="utf-8")):
+        for it in notices_in(f):
             if it.get("kind") != "notice" or it["category"] not in TARGET_CATEGORIES or it["published"] < args.since:
                 continue
             key = f'{it["source"]}-{it["id"]}'
@@ -546,8 +567,11 @@ def main():
                 continue
             pdfs = [a for a in it.get("attachments", []) if a.get("url") and bare_name(a["name"]).lower().endswith(DOC_EXT) and not SKIP_NAME.search(a["name"])]
             if not pdfs:
-                records[key] = {"source": it["source"], "title": it["title"], "url": it["url"], "published": it["published"],
-                                "status": "no_pdf", "events": [], "tried": str(date.today())}
+                rec = {"source": it["source"], "title": it["title"], "url": it["url"], "published": it["published"],
+                       "status": "no_pdf", "events": [], "tried": str(date.today())}
+                if evs := body_events(it):  # 첨부가 없어도 본문에 일정이 적혀 있으면 쓴다
+                    rec.update({"status": "ok", "events": evs, "note": "본문에서 읽음"})
+                records[key] = rec
                 continue
             # 공고문 이름이 들어간 파일을 먼저, 같은 조건이면 PDF를 한글 파일보다 먼저 쓴다.
             pdfs.sort(key=lambda a: (0 if re.search(r"공고|계획", a["name"]) else 1, 0 if bare_name(a["name"]).lower().endswith(".pdf") else 1))
@@ -566,6 +590,11 @@ def main():
                 rec = r
             if r["status"] == "ok":
                 break
+        # 첨부를 읽지 못했거나(모태: robots.txt가 막음·서버 거절) 날짜가 없으면 게시글 본문에서 읽는다.
+        if rec["status"] != "ok":
+            if evs := body_events(it):
+                rec.update({"status": "ok", "events": evs,
+                            "note": " / ".join(n for n in (rec.get("note", ""), "본문에서 읽음") if n)})
         records[key] = rec
         print(f"[{rec['status']}] {it['source']} {it['published']} {it['title'][:36]} -> {[(e['type'], e['date']) for e in rec['events']]} {rec['note']}")
         save(records)
