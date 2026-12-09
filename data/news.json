@@ -180,6 +180,16 @@
   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1LS1c2bzIxWEZUNlktOUpGQm1mOHdfVXdXaWJTRXBTeXhDeC10UXJLRTJ0MjVIby1XazBZWmx0RThuYjl4OTh2UWpneFRVYU0?oc=5"
  },
  {
+  "id": "cf758e93ae99",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "벤처기업",
+  "outlet": "사례뉴스",
+  "title": "영업이익 내기 어려운 스타트업 법인의 정리는 간이파산으로",
+  "published": "2026-12-09",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9sTzk0ZDViLURVSWdZd2dUOUowNWkyY3pSQks1VEx2MERISUNuVGxQRklYbFhMa2dvd0N0dC0yMHA5VGJodkVrc2tRYTdRZ2tQUlo4M09kcGxXZmtvX3lJYVBFd3NlX2NPSGV30gFvQVVfeXFMTzZEa0hSSDIzbTkxbGhFRlN5UjNzNmhlaGd0c2lnZ2txQTJjRHBseFNFc1VCVnZ1eWhJcDZjRnhlWmUwTEpWMXpVZFZPYkQyMDRaeGs1Z3RzYnVLTGdRZ2Y0cXhtdDVNNm11MUE2am9n?oc=5"
+ },
+ {
   "id": "ce3c0697551d",
   "source": "뉴스",
   "kind": "article",
@@ -258,6 +268,26 @@
   "title": "[그룹 & 보드] NICE그룹, 오너 2세 의장 체제 속 지주사 이사회 영향력 확대",
   "published": "2026-12-09",
   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcndmSXp4U2xJRXV0MTZuZWJtWHBDY1FBVlVRWW5wLW5INFpIVU9WS0FyMTdFcmZzVmpsTHpIYkJIOXlYNGRFb0g5MVZld0pXNlFXMFVLQW9rZUVnZ0JjNzN3TElrSDZSMHFPM2dwRGpXS2dVUkh0ZU5vX0Itakk5WjREbnBuSVZlcFE?oc=5"
+ },
+ {
+  "id": "c09218c85b6d",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "출자·LP",
+  "outlet": "비즈니스포스트",
+  "title": "이재명 정부 모태펀드의 창업초기 투자 확대, '위험 분담·성과 보상'으로 민간 모험투자 이끌까",
+  "published": "2026-12-09",
+  "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5xMzY4OFU4dW0wSU9BZTB5dXJwLV96Tk1UMDhXVEc2RmxzbDkxUkxOckthQWJiRHE2cjBGemwzRzBGVWx5YnV3eTNTWWEwZVlfLXFvWHZZZ3RPS0VodWY1cDdtNWZadmNRc3NRWmxDU05CLTA?oc=5"
+ },
+ {
+  "id": "bf06e3ade3d2",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "출자·LP",
+  "outlet": "뉴시스",
+  "title": "국민 앞에 솔직…이소영 \"모태펀드, 손실도 있다\"",
+  "published": "2026-12-09",
+  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1oV1YxdHFvY2FScHBncGVIbGtsSjk2TXdvM1FHblNLWFpKeklQeFF6ZVN3cTFxb1hrS1J2RThPNElhaGxqRFdUcDV6U3dpcnlVenFFQTVvUlRxX0M4WFNzSNIBeEFVX3lxTE1qMHZLNU1TdWp1cWJTZ2RUTTJtS0I2VWFEaVRBREdRTEdDOHlCbXZVQ29tR0haR013RUhwZkpCcU50Ql9lV0F0a1p5bkk4MEpCc2VxeDBBdnF1TFJZV1RHTkZtRXcxLUVCTmlFLXFmcTJuWTN5dVdpag?oc=5"
  },
  {
   "id": "be99dd0ccb6c",
@@ -540,6 +570,16 @@
   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBENmtRajZNSEpMOVowMFVZdm9pN0NfOWZ6VkQ1S05GWTJqR29idTQ5TmVjLWJzR3lmeFBfS05JMHBLREZKUW9UbzRsQXZQWGJhT1NUTEowek5Fc0FfTGJyVUUyVzEtaXpvYmc?oc=5"
  },
  {
+  "id": "72f1492adb4b",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "출자·LP",
+  "outlet": "환경일보",
+  "title": "유니콘 키운 모태펀드, 벤처 생태계 성장 지원",
+  "published": "2026-12-09",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9zVU5yRG9Wck1kdlE1QVp4TGVSdXctSEpjNm1LMmhwN0E2a0hHOWxOdkhZbTVqMmNvZ1dnSXp1VEI3M0FYeGxtUkwzelpoOU95NG1jQXZ6bDV4TnNZbjNZZVZ5ODd5blkx?oc=5"
+ },
+ {
   "id": "71580ff89e35",
   "source": "뉴스",
   "kind": "article",
@@ -688,6 +728,16 @@
   "title": "회생위기 버틴 웅진 오너 골프장, 매각 배경 '프리드 청구서'",
   "published": "2026-12-09",
   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9UekJmcWZBTTNoX2pBX1E3VWx4TGdySmlpTlFYRVpfc1owTTQ0YmlsNlBpdkF6TWk2UFA5dEtfdHVUcWxXcmRrTnhIZHRzdi1kV2x1WXlLVXBlQnZiMENoMDBCeUJ4Q0pRaFpvM3I2Z21ZaHBBWUFsUXdwWQ?oc=5"
+ },
+ {
+  "id": "5a3902aa4a13",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "더벨",
+  "title": "[i-point] 엔켐, 회생절차 개시 신청 \"경영 정상화 총력\"",
+  "published": "2026-12-09",
+  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdVhsNEU1ZUc0dWhudmpydS1maXNNcnlZSkVwVXgtSXNzV0ZTNlJFb1EzMnZTM2tSNFBFV2dLRlhVUzN2X2lhc05WMTJqT1NaZGNDTU1GUTQta0J5WUtLX1BQc0EyRXowTWhHLTlzcVV3STFVVTJ1OFFOM29NMTFtakIzNExHSmxS?oc=5"
  },
  {
   "id": "5892f4382ac2",
@@ -1158,6 +1208,16 @@
   "title": "정부, 연기금 등 민간자본 벤처투자 참여 촉진..2030년까지 지역·초기기업 전용펀드 5조 원 조성",
   "published": "2026-12-08",
   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA1c2FvVnQ5X2tqVjZsYUNiZ05lcG40ZUkxbmROUDE0a29HZ1Zkb0NtYTdIZ3FYblBpdmZSdDJWaEhrR0c0TS1zbUNOVjJvem5ISElnVzBOMUV1YUZPS0hIM1ktckVvZUlyanNSUQ?oc=5"
+ },
+ {
+  "id": "fdca8516ee26",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "더벨",
+  "title": "[Company Watch] 현대제철, 자동차강판 비중 46%로 확대…고부가 전략 강화",
+  "published": "2026-12-08",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNT0xjLVljRm5Dc2hxOVNiVm5YVVhhYzN0dU1BcWVHWGJ6dXo3M2tIdERLUnJVUFJSMWFCd3ZmbjJzWWZDWHdtRmM3NU5NUHlIRG55cmpjNFBHX01HRDA2a21ka090ZTI4X19OU0tjOF9PUUNYUmFURWtwbEpzZzRvdGVSLU9ibGFaUENJ?oc=5"
  },
  {
   "id": "f8c4ece261f1",
@@ -4050,6 +4110,16 @@
   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1wS2VhbjUwYTNNY21OUDhZRkdDTmhRLXYtZVowVzZpN0QwZjA5WjMtQlZQYzh5Zy1oNFd1Y0ZmNDd2bEh6VXhpS3J2UnlVQ2s?oc=5"
  },
  {
+  "id": "9057667afa9c",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "벤처기업",
+  "outlet": "더벨",
+  "title": "예스24, 카카오뱅크 주식 활용 EB 발행 추진",
+  "published": "2026-12-07",
+  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUldLQUNwelphTnltOUpaNldMTGVOeVNDWFp6TUt0Slh6NWFEZVNSZGZ0cUtySFZCRVdPN3Bia3VzdGVCb2FHdjRmeHp3eVpvWl9mR3gtc1dQOVNDUHcyT3RCUFh4R3RRalRfZUtRQ3AxNEQ3U1pzNk5GeTBFdzBZVjdYbFl1em94WVE?oc=5"
+ },
+ {
   "id": "8fa2ce63bcc5",
   "source": "뉴스",
   "kind": "article",
@@ -6628,6 +6698,16 @@
   "title": "올해의 벤처캐피탈에 인터베스트·위벤처스·패스파인더에이치",
   "published": "2026-12-04",
   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBQQnVQSGM2SUhabkdRZ1RfLVBWNldEMElXd1Y5V3ZmU1laNHp4ZlFRLVJJR0hWbVRZNHdPUXlGajdITGltWWcyVU12TUxfS1VGM3RPeDFXb3kya25qV2ZRQ2l2ZzNmOW53VXFhag?oc=5"
+ },
+ {
+  "id": "4ee6ec477314",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "벤처기업",
+  "outlet": "더벨",
+  "title": "은행장 출신 첫 증권 CEO…신한금융의 자본시장 승부수",
+  "published": "2026-12-04",
+  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORkZWXzlIeS1sRW1qd2V4M3F6WVFkd1R2WW5qbGJfQ2RDMnNURy1yQ0FiU0FRdmcwc240ZWZtV0N3d2g4ZmtVRFYzQUU2MmRzcHlrYnhGNmUxb0NYSEh3NDJyZGZnYjhXTmNWdjZ4OC1NU1dhQzFuT0x2eUtNbS1IbEpYbXlHRk05d3c?oc=5"
  },
  {
   "id": "4bcacbcf0ca7",
