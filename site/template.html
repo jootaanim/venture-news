@@ -228,7 +228,7 @@ footer b{display:block;color:var(--ink);font-size:15px;font-weight:800;letter-sp
       <p class="meta" id="gpmeta"></p>
       <ul class="list" id="gplist"></ul>
       <button class="more" id="gpmore" hidden>더 보기</button>
-      <p class="meta note">최종 선정결과 공고의 본문과 첨부파일에서 찾습니다. 모태(한국벤처투자)처럼 첨부파일을 자동으로 읽을 수 없는 기관의 선정결과는 검색되지 않습니다.</p>
+      <p class="meta note">최종 선정결과 공고의 본문과 첨부파일에서 찾습니다. 모태(한국벤처투자)는 선정결과 첨부를 자동으로 읽을 수 없어, 모태가 공공데이터포털에 공개한 자조합 운용사 정보(운용 조합 수·규모)를 함께 보여 줍니다.</p>
     </section>
 
     <!-- 3. 공고문 종류 내용 카드 (날짜를 누르거나 출자사업 조건·검색을 쓰면 달력 바로 아래에 나타남) -->
@@ -423,16 +423,19 @@ render();
 
 // 운용사 검색: 이름 일부로도 찾는다(공백·(주)·주식회사 무시, 대소문자 무시).
 (function(){
- let GP=null,loading=null,glimit=30,timer=0;
+ let GP=null,KV=[],KD="",loading=null,glimit=30,timer=0;
  const norm=x=>x.replace(/\(주\)|㈜|주식회사|\s+/g,"").toLowerCase();
- const load=()=>loading||(loading=fetch("gp.json",{cache:"no-cache"}).then(r=>r.json()).then(j=>{GP=j.map(r=>({...r,n:r.l.map(norm)}));return GP}).catch(()=>{GP=[];return GP}));
+ const load=()=>loading||(loading=fetch("gp.json",{cache:"no-cache"}).then(r=>r.json()).then(j=>{const rows=Array.isArray(j)?j:j.r;KV=(j.k||[]).map(k=>({nm:k[0],c:k[1],e:k[2],n:norm(k[0])}));KD=j.kd||"";GP=rows.map(r=>({...r,n:r.l.map(norm)}));return GP}).catch(()=>{GP=[];return GP}));
  function run(){
   const raw=$("qg").value.trim(),q=norm(raw);
   if(q.length<2){$("gplist").innerHTML="";$("gpmore").hidden=true;$("gpmeta").textContent=raw?"두 글자 이상 입력하세요.":"";return}
   if(!GP){$("gpmeta").textContent="색인을 불러오는 중…";load().then(run);return}
   const hit=[];for(const r of GP){const m=r.l.filter((_,i)=>r.n[i].includes(q));if(m.length)hit.push([r,m])}
-  $("gpmeta").textContent=hit.length?`'${raw}' 선정 공고 ${hit.length}건 (최근 순)`:`'${raw}'이(가) 들어간 최종선정 공고를 찾지 못했습니다.`;
-  $("gplist").innerHTML=hit.slice(0,glimit).map(([r,m])=>`<li><div class="tags"><span class="tag">${esc(SHORT[r.s]||r.s)}</span><span class="meta">${r.d}</span></div><div><a href="${r.u}" target="_blank" rel="noopener">${esc(r.t)}</a></div><div class="meta">${m.slice(0,3).map(esc).join(" · ")}${m.length>3?` 외 ${m.length-3}줄`:""}</div></li>`).join("");
+  const kv=KV.filter(k=>k.n.includes(q));
+  $("gpmeta").textContent=hit.length?`'${raw}' 선정 공고 ${hit.length}건 (최근 순)`:(kv.length?"":`'${raw}'이(가) 들어간 최종선정 공고를 찾지 못했습니다.`);
+  const won=e=>{const jo=Math.floor(e/10000),r=e%10000;return jo?`${jo}조${r?" "+r.toLocaleString("ko-KR")+"억":""}`:`${r.toLocaleString("ko-KR")}억`};
+  const kvHtml=kv.length?`<li class="kvgp"><div class="tags"><span class="tag">모태</span><span class="meta">공공데이터 ${KD} 기준</span></div><div>모태펀드 자조합 운용 현황</div><div class="meta">${kv.slice(0,8).map(k=>`${esc(k.nm)} ${k.c}개 조합 · ${won(k.e)}원`).join("<br>")}${kv.length>8?`<br>외 ${kv.length-8}곳`:""}</div><div class="meta">모태 선정결과는 첨부를 자동으로 읽을 수 없어, 모태가 공개한 「모태펀드 자조합 운용사정보」(공공데이터포털)로 대신 보여 줍니다. 어떤 출자사업에서 선정됐는지는 이 자료에 없습니다.</div></li>`:"";
+  $("gplist").innerHTML=kvHtml+hit.slice(0,glimit).map(([r,m])=>`<li><div class="tags"><span class="tag">${esc(SHORT[r.s]||r.s)}</span><span class="meta">${r.d}</span></div><div><a href="${r.u}" target="_blank" rel="noopener">${esc(r.t)}</a></div><div class="meta">${m.slice(0,3).map(esc).join(" · ")}${m.length>3?` 외 ${m.length-3}줄`:""}</div></li>`).join("");
   $("gpmore").hidden=hit.length<=glimit;
  }
  $("qg").addEventListener("focus",load,{once:true});

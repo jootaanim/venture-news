@@ -332,7 +332,21 @@ for it in items:
         continue
     gp_rows.append({"s": it["source"], "d": it["published"], "t": " ".join(it["title"].split()), "u": pick_url(it), "l": rec["lines"]})
 gp_rows.sort(key=lambda r: r["d"], reverse=True)
-(ROOT / "site" / "gp.json").write_text(json.dumps(gp_rows, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+# 모태(한국벤처투자)는 선정결과 첨부를 받을 수 없어, 모태가 공공데이터포털에 공개한
+# '한국벤처투자_모태펀드 자조합 운용사정보'(이용허락 제한 없음, data/manual/kvic_gp_opendata.csv)로 운용사별 자조합 수·규모를 보여 준다.
+import csv  # noqa: E402
+kv_gp = {}
+_kv_csv = ROOT / "data" / "manual" / "kvic_gp_opendata.csv"
+if _kv_csv.exists():
+    with _kv_csv.open(encoding="utf-8-sig") as fh:
+        for r in list(csv.reader(fh))[1:]:
+            if len(r) >= 4 and r[1].strip():
+                a = kv_gp.setdefault(r[1].strip(), [0, 0.0])
+                a[0] += 1
+                a[1] += float(re.sub(r"[^\d.]", "", r[3]) or 0) / 100  # 백만원 -> 억원
+gp_out = {"r": gp_rows, "k": [[n, c, round(e)] for n, (c, e) in sorted(kv_gp.items())],
+          "kd": "2025-12-31"}  # 공공데이터 파일 기준일(파일 이름의 날짜)
+(ROOT / "site" / "gp.json").write_text(json.dumps(gp_out, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
 
 out = ROOT / "site" / "index.html"
 out.write_text(html, encoding="utf-8")
