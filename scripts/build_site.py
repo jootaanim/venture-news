@@ -345,7 +345,7 @@ if _kv_csv.exists():
                 a[0] += 1
                 a[1] += float(re.sub(r"[^\d.]", "", r[3]) or 0) / 100  # 백만원 -> 억원
 gp_out = {"r": gp_rows, "k": [[n, c, round(e)] for n, (c, e) in sorted(kv_gp.items())],
-          "kd": "2025-12-31"}  # 공공데이터 파일 기준일(파일 이름의 날짜)
+          "kd": (json.loads(_m.read_text(encoding="utf-8")).get("asof", "") if (_m := ROOT / "data" / "manual" / "kvic_gp_opendata.json").exists() else "")}  # 공공데이터 판의 기준일
 (ROOT / "site" / "gp.json").write_text(json.dumps(gp_out, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
 
 out = ROOT / "site" / "index.html"
