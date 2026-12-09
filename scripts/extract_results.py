@@ -14,7 +14,37 @@ from datetime import date, timedelta
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from extract_dates import DOC_EXT, SKIP_NAME, bare_name, doc_text, fetch_pdf  # noqa: E402
+from extract_dates import (DOC_EXT, PERMITTED_HOSTS, SKIP_HOSTS, SKIP_NAME, UA, CA, bare_name,  # noqa: E402
+                           crawl_delay, doc_text, fetch_pdf, robots_for)
+import time  # noqa: E402
+from urllib.parse import urlparse  # noqa: E402
+
+import requests  # noqa: E402
+from bs4 import BeautifulSoup  # noqa: E402
+
+
+def page_text(it, last_hit):
+    """수집 단계에서 본문을 저장하지 않은 기관(기업은행 등): 공지 상세 페이지 글자를 읽는다(robots.txt·요청 간격 준수)."""
+    url = it["url"]
+    host = urlparse(url).netloc
+    if host in SKIP_HOSTS:
+        return ""
+    rp = None if host in PERMITTED_HOSTS else robots_for(url)
+    if rp is False or (rp and not rp.can_fetch(UA, url)):
+        return ""
+    gap = PERMITTED_HOSTS.get(host) or crawl_delay(rp)
+    wait = gap - (time.time() - last_hit.get(host, 0))
+    if wait > 0:
+        time.sleep(wait)
+    try:
+        r = requests.get(url, headers={"User-Agent": UA}, timeout=60, verify=CA)
+        last_hit[host] = time.time()
+        soup = BeautifulSoup(r.content, "html.parser")
+        for t in soup(["script", "style", "nav", "header", "footer"]):
+            t.decompose()
+        return soup.get_text("\n")
+    except requests.RequestException:
+        return ""
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "data" / "results_gp.json"
@@ -55,7 +85,8 @@ def main():
                 continue
             key = f'{it["source"]}-{it["id"]}'
             old = recs.get(key)
-            if old and (old["status"] == "ok" or old.get("tried", "") > str(date.today() - timedelta(days=args.retry_days))):
+            need_page = not it.get("body") and not (old or {}).get("page")
+            if old and not need_page and (old["status"] == "ok" or old.get("tried", "") > str(date.today() - timedelta(days=args.retry_days))):
                 continue
             todo.append((key, it))
     todo.sort(key=lambda t: t[1]["published"], reverse=True)
@@ -64,6 +95,13 @@ def main():
     CACHE.mkdir(parents=True, exist_ok=True)
     for key, it in todo:
         texts, status, notes = [it.get("body") or ""], "ok", []
+        page_done = False
+        if not it.get("body"):
+            if fetched >= args.limit:
+                continue
+            texts = [page_text(it, last_hit)]
+            fetched += 1
+            page_done = True
         atts = [a for a in it.get("attachments", []) if a.get("url") and bare_name(a["name"]).lower().endswith(DOC_EXT)
                 and not SKIP_NAME.search(a["name"])]
         if atts and fetched >= args.limit:
@@ -90,6 +128,8 @@ def main():
         if status != "ok" and not atts:
             status = "ok"  # 첨부가 없는 공고는 본문이 전부
         recs[key] = {"lines": lines, "status": status, "note": "; ".join(n for n in notes if n), "tried": str(date.today())}
+        if page_done:
+            recs[key]["page"] = True
         print(f"[{status}] {key} {it['title'][:40]} 줄 {len(lines)}")
         OUT.write_text(json.dumps(recs, ensure_ascii=False, indent=0), encoding="utf-8")
     OUT.write_text(json.dumps(recs, ensure_ascii=False, indent=0), encoding="utf-8")
