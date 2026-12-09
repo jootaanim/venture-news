@@ -230,7 +230,7 @@ footer b{display:block;color:var(--ink);font-size:15px;font-weight:800;letter-sp
       <p class="meta" id="gpmeta"></p>
       <ul class="list" id="gplist"></ul>
       <button class="more" id="gpmore" hidden>더 보기</button>
-      <p class="meta note" id="gpnote">최종 선정결과 공고의 본문과 첨부파일, 기사 제목에서 운용사 이름을 찾습니다. 모태(한국벤처투자)는 선정결과 첨부파일을 자동으로 내려받을 수 없어(robots.txt), 공공데이터포털에 공개된 「한국모태펀드 자조합 현황」으로 운용사별 자조합의 조합명·결성일·결성총액을 보여 줍니다.</p>
+      <p class="meta note" id="gpnote">최종 선정결과 공고의 본문과 첨부파일, 기사 제목에서 운용사 이름을 찾습니다. 모태(한국벤처투자)는 선정결과 첨부파일을 자동으로 내려받을 수 없어(robots.txt), 공공데이터포털에 공개된 「한국모태펀드 자조합 현황」으로 운용사별 자조합의 조합명·결성일·결성총액을 보여 줍니다. 이 자료에는 어느 출자사업에서 선정됐는지가 없으므로, 선정 사업은 기사 제목에 운용사 이름과 사업 이름이 함께 나온 경우에만 공고와 이어 두었습니다(선정 사실은 기사 원문 확인).</p>
     </section>
 
     <!-- 3. 공고문 종류 내용 카드 (날짜를 누르거나 출자사업 조건·검색을 쓰면 달력 바로 아래에 나타남) -->
@@ -439,7 +439,7 @@ render();
   GG=Object.fromEntries((j.g||[]).map(r=>[r[0],r[1]]));
   MD=(j.m||[]).map(r=>({u:r[0],d:r[1],t:r[2],h:(r[3]||[]).map(h=>({g:h[0],d:h[1],o:h[2],t:h[3],u:h[4],ng:norm(h[0]),nt:norm(h[3])}))}));
   NW=(j.n||[]).map(r=>({d:r[0],o:r[1],t:r[2],u:r[3],nt:norm(r[2])}));
-  GP=rows.map(r=>({...r,n:r.l.map(norm)}));return GP}).catch(()=>{GP=[];return GP}));
+  GP=rows.map(r=>({...r,n:r.l.map(norm)}));note();return GP}).catch(()=>{GP=[];return GP}));
  // 모태 자조합 한 운용사: 조합명·결성일·결성총액을 최근 결성 순으로. 처음에는 5개만 보이고 나머지는 펼친다.
  function fundLi(g,rows){
   const n=rows.length,sum=rows.reduce((a,r)=>a+r.e,0),open=!!OPEN[g],show=open?rows:rows.slice(0,5);
