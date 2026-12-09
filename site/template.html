@@ -220,6 +220,17 @@ footer b{display:block;color:var(--ink);font-size:15px;font-weight:800;letter-sp
       <p class="meta note">일부 기관은 공고문의 첨부파일을 자동으로 읽을수 없어 달력에 접수마감일이 표시되지 않습니다.</p>
     </section>
 
+    <!-- 운용사 검색: 최종선정 공고(본문·첨부파일)에서 운용사 이름을 찾는다. 색인(gp.json)은 처음 검색할 때 내려받는다. -->
+    <section class="card tone-a" id="cardGP">
+      <span class="eyebrow">GP Search</span>
+      <h2>운용사 선정 이력 검색</h2>
+      <div class="sbox"><input id="qg" type="search" placeholder="운용사 이름 (일부만 입력해도 됩니다)"><button class="chip" id="resetG">초기화</button></div>
+      <p class="meta" id="gpmeta"></p>
+      <ul class="list" id="gplist"></ul>
+      <button class="more" id="gpmore" hidden>더 보기</button>
+      <p class="meta note">최종 선정결과 공고의 본문과 첨부파일에서 찾습니다. 모태(한국벤처투자)처럼 첨부파일을 자동으로 읽을 수 없는 기관의 선정결과는 검색되지 않습니다.</p>
+    </section>
+
     <!-- 3. 공고문 종류 내용 카드 (날짜를 누르거나 출자사업 조건·검색을 쓰면 달력 바로 아래에 나타남) -->
     <section class="card tone-a" id="cardDay" hidden>
       <div class="head"><h2 id="dh"></h2><button id="dclear"></button></div>
@@ -409,6 +420,26 @@ $("upd").textContent=window.BUILT?`· ${window.BUILT} 업데이트`:"";
 })();
 $("info").textContent=D.length?`총 ${D.length}건 · 최신 공지 ${latest}`:"데이터 없음";
 render();
+
+// 운용사 검색: 이름 일부로도 찾는다(공백·(주)·주식회사 무시, 대소문자 무시).
+(function(){
+ let GP=null,loading=null,glimit=30,timer=0;
+ const norm=x=>x.replace(/\(주\)|㈜|주식회사|\s+/g,"").toLowerCase();
+ const load=()=>loading||(loading=fetch("gp.json",{cache:"no-cache"}).then(r=>r.json()).then(j=>{GP=j.map(r=>({...r,n:r.l.map(norm)}));return GP}).catch(()=>{GP=[];return GP}));
+ function run(){
+  const raw=$("qg").value.trim(),q=norm(raw);
+  if(q.length<2){$("gplist").innerHTML="";$("gpmore").hidden=true;$("gpmeta").textContent=raw?"두 글자 이상 입력하세요.":"";return}
+  if(!GP){$("gpmeta").textContent="색인을 불러오는 중…";load().then(run);return}
+  const hit=[];for(const r of GP){const m=r.l.filter((_,i)=>r.n[i].includes(q));if(m.length)hit.push([r,m])}
+  $("gpmeta").textContent=hit.length?`'${raw}' 선정 공고 ${hit.length}건 (최근 순)`:`'${raw}'이(가) 들어간 최종선정 공고를 찾지 못했습니다.`;
+  $("gplist").innerHTML=hit.slice(0,glimit).map(([r,m])=>`<li><div class="tags"><span class="tag">${esc(SHORT[r.s]||r.s)}</span><span class="meta">${r.d}</span></div><div><a href="${r.u}" target="_blank" rel="noopener">${esc(r.t)}</a></div><div class="meta">${m.slice(0,3).map(esc).join(" · ")}${m.length>3?` 외 ${m.length-3}줄`:""}</div></li>`).join("");
+  $("gpmore").hidden=hit.length<=glimit;
+ }
+ $("qg").addEventListener("focus",load,{once:true});
+ $("qg").addEventListener("input",()=>{glimit=30;clearTimeout(timer);timer=setTimeout(run,200)});
+ $("gpmore").onclick=()=>{glimit+=30;run()};
+ $("resetG").onclick=()=>{$("qg").value="";run()};
+})();
 </script>
 </body>
 </html>

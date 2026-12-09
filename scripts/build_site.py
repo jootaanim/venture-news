@@ -40,7 +40,7 @@ def norm_cat(cat, title=""):
 
 items = []
 for f in sorted((ROOT / "data").glob("*.json")):
-    if f.name == "events.json":  # 공고문 PDF에서 뽑은 일정은 따로 읽는다
+    if f.name in ("events.json", "results_gp.json"):  # 공고문에서 뽑은 일정·운용사 색인은 따로 읽는다
         continue
     items += json.loads(f.read_text(encoding="utf-8"))
 
@@ -319,6 +319,20 @@ stats_payload = json.dumps(stats, ensure_ascii=False).replace("</", "<\\/")
 KST = timezone(timedelta(hours=9))
 built = datetime.now(KST).strftime("%Y-%m-%d %H:%M")
 html = tpl.replace(tag, f'<script>window.DATA={payload};window.EVENTS={ev_payload};window.STATS={stats_payload};window.BUILT="{built}";</script>')
+
+# 운용사 검색 색인(검색할 때만 내려받는 별도 파일): 최종 선정결과 공고와 거기서 읽은 이름 줄
+_gp_file = ROOT / "data" / "results_gp.json"
+_gp = json.loads(_gp_file.read_text(encoding="utf-8")) if _gp_file.exists() else {}
+_NOT_FINAL = re.compile(r"서류|접수\s*(현황|결과)|계획|질의|설명회|\d차\s*심사")
+gp_rows = []
+for it in items:
+    key = f'{it["source"]}-{it["id"]}'
+    rec = _gp.get(key)
+    if it.get("kind") != "notice" or not rec or not rec.get("lines") or _NOT_FINAL.search(it["title"]):
+        continue
+    gp_rows.append({"s": it["source"], "d": it["published"], "t": " ".join(it["title"].split()), "u": pick_url(it), "l": rec["lines"]})
+gp_rows.sort(key=lambda r: r["d"], reverse=True)
+(ROOT / "site" / "gp.json").write_text(json.dumps(gp_rows, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
 
 out = ROOT / "site" / "index.html"
 out.write_text(html, encoding="utf-8")

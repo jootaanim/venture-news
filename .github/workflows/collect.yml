@@ -75,6 +75,9 @@ jobs:
       # 새 공고문 PDF에서 접수마감·심사·선정발표 일정을 추출한다(한국성장금융은 요청 간격 60초라 새 공고가 많으면 오래 걸린다).
       - run: python scripts/extract_dates.py --limit 15
         continue-on-error: true
+      # 최종 선정결과 공고(본문·첨부)에서 운용사 이름 줄을 모아 운용사 검색 색인을 만든다.
+      - run: python scripts/extract_results.py --limit 10
+        continue-on-error: true
       - run: python scripts/build_site.py
       - name: 변경된 데이터 커밋
         run: |
@@ -91,6 +94,7 @@ jobs:
         run: |
           mkdir public
           cp site/index.html public/index.html
+          cp site/gp.json public/gp.json
       - uses: actions/upload-pages-artifact@v3
         with:
           path: public
