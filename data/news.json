@@ -1,5 +1,25 @@
 [
  {
+  "id": "efdb58420fed",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "농수축산신문",
+  "title": "세종시, 405억 원 ‘행정수도 완성 펀드’ 결성…자족기능 확충",
+  "published": "2026-12-09",
+  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9wdUFCWU1LekIweHFibjhkbGl2VEFib0NodjByQjVybDM4ZHEzclRQcG1Id0U2c0RFUHdxcVNfVkhxVlE0NE9WNThhQm40TFo4SFdycVF2Vmg4WVNxS0oyWGtqOFZyVVdSWTJMXw?oc=5"
+ },
+ {
+  "id": "e8341b5fcc6c",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "출자·LP",
+  "outlet": "https://www.thedailyeconomy.kr/",
+  "title": "모태펀드 20년 성과 첫 공개…2030년까지 지역·초기 벤처에 5조원 투입",
+  "published": "2026-12-09",
+  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ROEdaUzhsUXU5clRDYmJ6VHpnVlg5QkVlVWZYeDdQQnptSHpJaE5BOV9NVjZGSDZZV2RnOUVlQmJJWXY3bDlHMUtyS0RwcWs3ZTJLQ3NSWGF1M1ZzNUZkQkFVYWFmWTVVOTJ2YVlDYlo?oc=5"
+ },
+ {
   "id": "d8074adae008",
   "source": "뉴스",
   "kind": "article",
@@ -60,6 +80,16 @@
   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE05YXdiQkZtNnh1emtpSW00MkN1djlzdmtrdkQ3RVFrYUVvaldrM0U4cnczTjJwYXVhTVZDZm82UDRUamh5RVQ4SnJOT2V6TnpwVG52MlBhajdSVXpBX2J5MldLbHRhelZBbXRRQ19GdmMxR3RqTkE?oc=5"
  },
  {
+  "id": "a31f344aacb5",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "출자·LP",
+  "outlet": "문화일보",
+  "title": "‘모태펀드’ 먹고 자란 유니콘… 기업가치 평균 18.6배 상승",
+  "published": "2026-12-09",
+  "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBzU1NYWFBhak1YTmhQNGNoV25Eb3VTNjZ1d3V0TjExMDdMOThJN3lqSVVmVlpJTnoyNUR6T3I0THhaT3ZtQXdyNUxkUkk0NWc3?oc=5"
+ },
+ {
   "id": "9e40ecae5410",
   "source": "뉴스",
   "kind": "article",
@@ -68,6 +98,16 @@
   "title": "'12.5조' 벤처투자 외형 성장…AI에 뭉칫돈, 초기기업엔 한파 [2026년 결산-VC]",
   "published": "2026-12-09",
   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9NZXZYVWI2aDdudlNndllRUjVNUWJmY21RT2U0TFZvMnZYZ094WFJFS3dvb3dFdHlpc2p0U1F5bElzclNLZnotazMwSHVRSFVuQVV6U1NPbVZDUlYw?oc=5"
+ },
+ {
+  "id": "8f00f955eeec",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "딜사이트",
+  "title": "[엠디엠 자금지도] 서리풀로 본사 이전 검토…오피스 공실 선제 대응",
+  "published": "2026-12-09",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE04QnEwSGg5ajlFM3lObERkblZlR0ZGU3UyM01HOG1ueExFOFUtRFVRTEw1ZzQ1b0JNVG1lM1dCekhjMkxkMDNsa0JFdTdGMnM?oc=5"
  },
  {
   "id": "8a3efaba1d31",
@@ -88,6 +128,16 @@
   "title": "[모덱서스 M&A] 포드 엔진 식히던 110년 美기업…AX로 삼성 20조 타깃",
   "published": "2026-12-09",
   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9qNTFFSEItR1RLTU9md3FkVWpsdmlYUjUyeThBcnpOQXg5TkNoWERNVDZQVGR0SGFWX0NxbVBNTkJOVktJNWlWQlptUG9HMk0?oc=5"
+ },
+ {
+  "id": "82cc8e9aa283",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "딜사이트",
+  "title": "SGC ‘이우성 시대’ 열렸다…AI 데이터센터 성공 시험대",
+  "published": "2026-12-09",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1HUUMwQlplOGFJUHhtRmY2TWNNX2gydjVUY1k0V3NyWWo4UW5Cd1lCNGNLa1pMaUhDT1d5OFNNXzBBTHRtSDROMUdyUTQtX0E?oc=5"
  },
  {
   "id": "7cc89fb874aa",
@@ -128,6 +178,16 @@
   "title": "이 대통령, 모태펀드 수익률 8.6% 보고에 더 과감한 벤처 투자 주문…연기금 참여 제도 마련 지시",
   "published": "2026-12-09",
   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE10QTVDRjJ2aFFacUlnX3pMUzdyRk81X3ZxdVdDWVJEU3dTU3JraktCUGE0Uk1IbzluZ0Z1bEE4NEhWOVNKMWV6RVpOYUhhZlEyZk9lRmxLZVdXelZkbW83SkhIT0x3bjcxZk5Z?oc=5"
+ },
+ {
+  "id": "5892f4382ac2",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "벤처기업",
+  "outlet": "투어코리아",
+  "title": "UNIST 지원 부울경 스타트업 15곳, 두 달 만에 투자 50억 원 투자유치 성과",
+  "published": "2026-12-09",
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB5REpvQkxxN2dGUlZVX0thU3lTUVpSUXRIXzNENG1sYnRKVFRjSENra1VRNHNRUU4wc1lOdGY1Sl85d1J1bFJMNU02RHlqQjhaRUdBaVJJd0ZmOUVvbG5HaE5nYmhWUTVfWXhHNGRR?oc=5"
  },
  {
   "id": "58357ecbc968",
@@ -200,6 +260,16 @@
   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE05YXdiQkZtNnh1emtpSW00MkN1djlzdmtrdkQ3RVFrYUVvaldrM0U4cnczTjJwYXVhTVZDZm82UDRUamh5RVQ4SnJOT2V6TnpwVG52MlBhajdSVXpBX2J5MldLbHRhelZBbXRRQ19GdmMxR3RqTkHSAWZBVV95cUxOY284c0VoVmdCeERkMXpKdmNhNFVzSkN1dldVMmFzcEpiMnhmMy1hYldTTlRJWDFXbVFHVDI2Z2JMUHRHb1RXWkVGcFc4NzhQT1A5QTUyWjFlVFhqNWdEWmtlVzRscmc?oc=5"
  },
  {
+  "id": "2ddb6c9e941c",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "ER 이코노믹리뷰",
+  "title": "\"투자포럼·IR 적중했다\"…충남도, 올해 신규 벤처투자 유치 100억원 달성",
+  "published": "2026-12-09",
+  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5vd1RVczk5LUlpc3pPQmhoOWo2YkdPMHlzZVUtc0k2U3F6MUUwME4xeG5nQi14ZjVLMFhoXzA0ZWRGbGlxZlcyRlNvT3JIS0U5SmhrbTJ0alBxaEJGMHk4VC13eHo1b3ZjV2JFTA?oc=5"
+ },
+ {
   "id": "253bd159c2d2",
   "source": "뉴스",
   "kind": "article",
@@ -218,6 +288,26 @@
   "title": "ESR켄달스퀘어리츠, 자리츠에 345억 수혈…대출부터 줄인다",
   "published": "2026-12-09",
   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9sN2lqUXhuNFlrMkRVMFNYX00zd1N3TjlhV0lONHhWbUxncEtvTFpCZWJrT3NoUnE4bjVTYllRaUtfSFR6aUlsRnNkaFRBODA?oc=5"
+ },
+ {
+  "id": "16d1d6ed0de5",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "벤처기업",
+  "outlet": "딜사이트",
+  "title": "[뉴스모음] 농슬라’로 떴던 대동, M&A 매물로 나왔다 外",
+  "published": "2026-12-09",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5SYjFlcWhUUlJkUFhNNHg0d0ZBc2lYQWNqV3Q2QkVpSldjUERhVjRRd3RRcDFrN1JHVGZUbmxldC12VDJJVWZjdmtqV1huQjg?oc=5"
+ },
+ {
+  "id": "16830f344f54",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "딜사이트",
+  "title": "게임업계 숙원 푼 '10% 세액공제'…마냥 웃을 수 없는 개발사들",
+  "published": "2026-12-09",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBObW92ZGxSRm5tbFc0MUdiQk9hTkMwRTBJX0pmbWRlU01IQm5NM1pnNWpoamlpbUxxcnZ0cWZ1b1NTcVI5NVN4cllOMDk2Y1k?oc=5"
  },
  {
   "id": "1330297e4c1b",
@@ -378,6 +468,16 @@
   "title": "애경케미칼 범용제품 축소 버팀목…스페셜티, 부사장까지 배출",
   "published": "2026-12-08",
   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9GUXNuVHlpM1M4NlVOSHhKWWFRN3RBbDBmZHM2RC14dG1POWpZem82TmcxQS1JLWpsTDBNaV9iZlYwSDV0cnNVQ0dLVGRVMkU?oc=5"
+ },
+ {
+  "id": "ec39746aacfb",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "딜사이트",
+  "title": "[공시모음] 넷마블, 코웨이 주식 79억어치 추가 매입 外",
+  "published": "2026-12-08",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9DY29NM0ZxdW5RVXJRRHotV0hDUl9Bbkpsek5EQzU1LURxNm14UE9hYkdsVHZXYnhNdVVzMlF0YzIzY0RnaDVoZG4tZ01aa00?oc=5"
  },
  {
   "id": "eb3396a3f8eb",
@@ -860,6 +960,16 @@
   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBkemMzTUgzS1F5aWJFXzY0b0hNSHNfTExrem1palBieEJNbEpla28zbGZmY2E1Z2hWNko2Q0hnbENfa09XRERsT29qVXRtNzg?oc=5"
  },
  {
+  "id": "b4754bcad3ac",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "세계일보",
+  "title": "벤처투자 원금 이상 회수 비율 70% 보고에… 李 “벤처라 하기 어려워” 과감한 투자 주문",
+  "published": "2026-12-08",
+  "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5Xa1dBNlJMT0stQUVKX3VxTWo0RUMyOXc5QmRzOHk3TlE2WEktYWRWY3RVQ3lvcXVIOFJmYmJMTVQyWFV4MlU0TU5CVjQ4VXNBbC1tUHpBRnRpZEtuOUNJc3l0SdIBVEFVX3lxTE53Q2NNYjIwdm5SNEhnY2dsQnBtYnQ4eGw0SXhjQjV1SkZjMTRhd3pQazkwXzJ6Tk5ubDRaSVJDVVAtZFF6WUhPQ2FDT3FpZGUxdVltaQ?oc=5"
+ },
+ {
   "id": "b3ca70841b7c",
   "source": "뉴스",
   "kind": "article",
@@ -1108,6 +1218,16 @@
   "title": "[뉴스줌인]연기금, 벤처투자로 흐른다…출자요청권 첫 행사 예고",
   "published": "2026-12-08",
   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1YLVc4b1kzVjRQSmhIRG9HWXdkMzk4R2JWM3Nqa0hXWHM1OU1Fbl9aY1BYUG1JemwxczlHMEJCUU5SR1QtTDdkRHp2SjRZQQ?oc=5"
+ },
+ {
+  "id": "9624455ed6b1",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "더벨",
+  "title": "SK하이닉스, 1200억 출자 중국 펀드 '투자금 회수 기회'",
+  "published": "2026-12-08",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdmlxTDhKdVlsQ2pPLUZQXzFJVEhkWnR2YXkxYUwxSEpNM3N3TndVLUtlS2w5YUhlbVU1STNKUE1xYmUwbXFpa2E1SldtVEg1ZTd0dktaSEpLWGNSNVBYZGNWT1NXT2VVLU50b1VVU3A0WW4wV3Fra3FKMU8wOFBDTjREMnZtaVFSUTdZ?oc=5"
  },
  {
   "id": "95c3183b2464",
@@ -1550,6 +1670,16 @@
   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5WQjN6YlVNQ1p2Vzc1Vms2d21PUktPbEdTLVBtTGtQYmUtSlpGcnI4eU92YWZUWm5yWUxQQk55bkVwamgzMlpfNlBqLW9UVWlCZDRaTHN1M1VaZw?oc=5"
  },
  {
+  "id": "6647c8a79655",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "딜사이트",
+  "title": "폴라리스AI, 65억 유상증자…'버티컬 AI' 사업 확대",
+  "published": "2026-12-08",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1nVmdIY3lZVzduclV5MjVfbGdoRUpaY3N6R294UGpJZmJCOW1EY2lHa3pMLTZObmxZal9VN3ZuR0xBVk84QVZXX1EycnBJR3c?oc=5"
+ },
+ {
   "id": "6593009d9a94",
   "source": "뉴스",
   "kind": "article",
@@ -1588,6 +1718,16 @@
   "title": "한미약품 떠나는 황상연 대표, 대주주 합의 인선 1년 못 넘겼다",
   "published": "2026-12-08",
   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTnc1SnF3cTVSV013YjM1bGphckNpUlI5UmJsc2J4bmNxbmE2NWhvdnFselpEWnpiNHFnOVdQaU42TXlaNkJlV0ZwSE1KRjEyYmRZc3NfdmlpbERxejNzWHcwRUctVkFnaHNobnl0ZUNBNENjak41X3RDTnk2NDlsMmlWZzVVck9hVXNF?oc=5"
+ },
+ {
+  "id": "61a31572f52b",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "딜사이트",
+  "title": "[부고] 백의철(하림 언론담당관)씨 모친상",
+  "published": "2026-12-08",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9Pc3Eta3ZDTk1Db2dULWg5d1RuRTVJR0FlSlBKczNvLWRraU1Ed2tOdHIwX3JucmhhQnl3VktFWVpPdG9TN21NbTBrNGJYcXM?oc=5"
  },
  {
   "id": "604c5f874f70",
@@ -1998,6 +2138,26 @@
   "title": "충남도, 벤처투자 유치 100억 달성…목표치 2배",
   "published": "2026-12-08",
   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE51WUl2ZEpiTVdKdG9LdW01ZGhJQXJZZDdOdVBmRXRqT0pOWGFuRV9PTW9fbDR5bTItdjMzQ1MxdWdaVGxtdXlubTI1TnFreTJxYjBBYmhXMjRGUQ?oc=5"
+ },
+ {
+  "id": "2ffca9fa14f8",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "출자·LP",
+  "outlet": "머니투데이",
+  "title": "[속보]李대통령 \"연기금 등 투자주체, 모태펀드 참여토록 유인책 설계해야\"",
+  "published": "2026-12-08",
+  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ad1laT1ptcnFlMlFtcFJlS29wSEptWE5TQUZvMXExSjF6U3R4dGhQYzJOMm1ncklic29vZHB4V09TcUVuWUd6amwxa3RYWjhBWWk2Tk9ibEFUcndNN25nSVk3M1VxZ3VHeVdDONIBckFVX3lxTFB4RTBldjQ2aG1RX1VaT2JpUzQtX2lZX3YwbDg2MnIycEtKSW5xUTEyRGpnSnM5Y1hlX1EwQkE3NFZidXRJTExld2hsZ2RlRzFjWkp2ZHFiMHMyRVVrb3J3QlgtNVRIYW9rOGVVeUZpSGJLQQ?oc=5"
+ },
+ {
+  "id": "2faa5a58d96b",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "더벨",
+  "title": "[2026 이사회 평가] 현대제철, 이사회 참여·견제 앞섰지만 총점 평균 미달",
+  "published": "2026-12-08",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORzZjWk5OTkR0NEw1ZURfSmdLQ0JDVGRTdVoxeGdlTHhfbXdERGo5d2dDSmlWWEdWaHFELTJaN3kyekhxSjdlM1JRU01CNVp2M1VvQVMyeGI5M29oOUkxenZ3ZnpnUjQ1OGxOYlZuOUdYNVljdVIzZ0dmc193OWp6ckRoS1BqN2J5V0hr?oc=5"
  },
  {
   "id": "2f83e6f2de8d",
