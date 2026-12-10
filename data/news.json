@@ -1,5 +1,35 @@
 [
  {
+  "id": "fc09b771ba18",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "딜사이트",
+  "title": "SKT '에어' 회원 25만명 추산…5G 가입자 제자리걸음 KT도 참전",
+  "published": "2026-12-11",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1yRHBpcDducE9zeXVUNnQycFMtN0F0WF9LaVBNZXBWTHRiUFNmVm8wSFdPN3pFSE9kMTBEUzNoaTE2dlpkODFyeGpnSjlxTFk?oc=5"
+ },
+ {
+  "id": "f49213e21b44",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "딜사이트",
+  "title": "[테디의 1조원 실험] 더블랙레이블 지분 5.65%에 500억…크래프톤, '음악 IP 확장성' 샀다",
+  "published": "2026-12-11",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE81dVJTeGx0a012NDdVUDhsT29KdUxyZWFENV9ITzdXdkp0eGJxZnI5NFVoZXo0RnRlXzFfRFZBdHdBR2NuR2l6VEFhNlo0RWM?oc=5"
+ },
+ {
+  "id": "efbb8cfec348",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "딜사이트",
+  "title": "[금융지주 계열 CEO 인사] [KB금융] 손보도 70년대생 '세대교체'…재무·영업 거친 오병주 발탁",
+  "published": "2026-12-11",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5HZGcwSVhWTFowVzdaSEdvU0dYRUF2RUswXzZpdjFXeXBFRS13V2hiMGtQUlBmdzdSbUNhMHl6ODR4MTMycjl6SEV4aGhOVVU?oc=5"
+ },
+ {
   "id": "db50b5910780",
   "source": "뉴스",
   "kind": "article",
@@ -8,6 +38,106 @@
   "title": "[우보세] 40년 된 벤처캐피탈의 허망한 퇴장",
   "published": "2026-12-11",
   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1FMUt2eFZxdFJBdDMtczB0cmFNeGlEWVZmT0s3VXFkQTdEcUZKTU1GclZQTjZyRnhaX2o5TnRZeFEtMTNIa1dLZEFJZ2NjbUl0MktfQVR6d3VkSVZuMVc2R18wZml5S203X05HMA?oc=5"
+ },
+ {
+  "id": "d92911a0ac40",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "딜사이트",
+  "title": "성과 체계 확립한 윤법렬…KB인베스트먼트 리더 재신임",
+  "published": "2026-12-11",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9SVmcxdUtoYzRqOEh6N2FuY2g3S0JpNm1UNWFWU09paUJrU2ZTbXVFQXMxODBUVDhMWmwzN2J0NkZNNURpR2tKaGhUUGluY1U?oc=5"
+ },
+ {
+  "id": "d8c942544ffd",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "딜사이트",
+  "title": "[넥스트 가비아] 보안 '적자'·SW '역성장'…실속 없는 사업 다각화",
+  "published": "2026-12-11",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE81X0ZBSFZncVZrSGF6XzQ3aFhGRTBQX195djZ1WmdVTDJvS2NpaUVRQmFPTVVLQmdmWTJ3OEM2N2FFZ0NScUNCbDVaUDY5VG8?oc=5"
+ },
+ {
+  "id": "cbe520fe6116",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "딜사이트",
+  "title": "자사주 400억 매입 추진에도 '현금 부자'…코메론, 추가 주주환원 나설까",
+  "published": "2026-12-11",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA1b2JQRmhwUzlhcUVRZ1RnUlp5N3Z2bXdUVlkyTUoxY3lPVkVoa25IYnh6aHdTTE9pdE1OdTFXNDEyZ2VzV0F5ZkIxNkFqc3c?oc=5"
+ },
+ {
+  "id": "8df9cf7ef7a4",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "딜사이트",
+  "title": "몸값 5000억 거론되는 대동…LS엠트론·PEF 등 물망",
+  "published": "2026-12-11",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1qdnBfM01UWV9ZdWZOblZ0ZnRxNjE3VmV6TkhFTlM1QnNxMUx4M3lUZ2liN1VOVERJc1dvS216T2FTYU5rMVZDNnBfMmZ3Wjg?oc=5"
+ },
+ {
+  "id": "6980925ea1fd",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "딜사이트",
+  "title": "[In&Out] 한투증권 IB 다시 짜는 김성환…썼다 지우는 長考",
+  "published": "2026-12-11",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBhNXV1Y0NUck1rX3BFUlVUMVB6VkZIX25fODJWaTNEUXQzUnJnY043ajBpc3V3M3A0YUtpSXRhVDVwVUpDSHNQM2FzbHpuN0k?oc=5"
+ },
+ {
+  "id": "52840e50f037",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "딜사이트",
+  "title": "[금융지주 계열 CEO 인사] [KB금융] 세대교체 바람 비껴간 정문철...2기 과제는 '수익성'",
+  "published": "2026-12-11",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9JRURPY0NrOGw5dFNaZ2pSaElHamVnRk12d3BkUm1oMWJUUGFCQ3h3UEFNMTFCYWI4eVV1UUZIZlhqQ0k3T0F4V3VHeEFKb2c?oc=5"
+ },
+ {
+  "id": "466c70002b3e",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "딜사이트",
+  "title": "한국투자증권 PE담당 신설…방한철 본부장 영전",
+  "published": "2026-12-11",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1VcFdsc3JWMDVWcnhrOTBQbXBOTTNDX296UzdtSWFVcERxYzdfdUh6ZzF1Wm9kSjFnN2FRTEhucHRDOF8xSHMyQi1hcDlXRnc?oc=5"
+ },
+ {
+  "id": "2aba413cd8ab",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "딜사이트",
+  "title": "[코오롱티슈진 생존점검] 유증으로 자본잠식 막았지만…CB 1385억 '숙제'",
+  "published": "2026-12-11",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE94MTc3eUt6N3UyNE9PRUc2LTlkc0V2Sk9jSHFMSjJGWWY5UWNkRnVodkdTYzk3Q2xqcVkzUFZUX215NWJZNzVtaEhyaTJPTGs?oc=5"
+ },
+ {
+  "id": "096b8df9307f",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "딜사이트",
+  "title": "[테크메이트 금융사태] 중복담보·맞보증…금융당국 감독망도 뚫렸다",
+  "published": "2026-12-11",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBsRW94LU53amhrcmlYQ2U5UTAtOUlvVTEyV0xsRnN6eGg2bWhZREJFN1VKSDZLek1SblRwVjMyTG5TX3RBNTB4Tk1SVFlCV0U?oc=5"
+ },
+ {
+  "id": "05c6f24ed365",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "딜사이트",
+  "title": "[금융지주 CEO 임원 인사] [KB금융] 이재근號 첫 인사 '혁신 속 안정'…'양종희 라인' 구본욱 교체",
+  "published": "2026-12-11",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAwZHlMSkppMk9QM0ZCOENjWmVMQmJlQTJTM21sY0tZNjV0MXZJSjF2RndNc1dSTjVqWGJnM2lhdFBNMDBXUl9uT25CTUFwekk?oc=5"
  },
  {
   "id": "fc02aba95c16",
@@ -28,6 +158,16 @@
   "title": "[인사] NH투자증권",
   "published": "2026-12-10",
   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9mWWNfMS12dlBRSjZfaEhhN1RVN1RoZmtvbGNoS1FhZGdtaVQ5U3NMb0F3MFQ2RUdSZjJvR2xmcUNwUms5dzJaNDV5Rk9pZ1U?oc=5"
+ },
+ {
+  "id": "f6ba2a8f6b5d",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "딜사이트",
+  "title": "[VC 포트폴리오] 로봇 두뇌보다 경험에 베팅…이준표의 SBVA 美메카 투자",
+  "published": "2026-12-10",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1uQWZqa3hPa0p5WWRubnFlS3pvSEJXRnlLMXRSTGtqS1MwSXV4WnpqTVJuWWg5SFJRc3R4b2t1TTNTVEo4M1d1b1pEbmF4anM?oc=5"
  },
  {
   "id": "f6379404fa1b",
@@ -9198,6 +9338,16 @@
   "title": "울산창조경제혁신센터, 스마트해운물류 스타트업 33개사 육성…매출 218억원·투자유치 18억원",
   "published": "2026-12-04",
   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1TaXJhVkhCVkNmUVE1bi1kODc1a2dzSmlJRE5rQjFrLTdCZjRhWjFPN0wweS0tSzJGaEdYT1oyOE9FUVRldkdaQVNGTFkxdU0?oc=5"
+ },
+ {
+  "id": "08034519abe8",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "더벨",
+  "title": "[GP 블라인드펀드 줌인] bnw인베, 7200억 4호 펀드 결성…제조·기술 투자 실탄 확충",
+  "published": "2026-12-04",
+  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbDVzcEo3OHladHRTcGthNTAyRl96c25TMFlNcVhuZnhHYVdUT0ZCVGlIYW45YkFydG40ZUlpcHo3M0dEVjBPakhZcmZUbFNYSWwxUFQ2MVZNLXRYa29YUjAxOTFuS3BYQ2M5MC0xZjJ0SzZpRk5heVhwVnZETGNjZTFxUDlxMkNO?oc=5"
  },
  {
   "id": "077ac2977fb3",
