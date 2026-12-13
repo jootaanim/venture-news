@@ -1,5 +1,25 @@
 [
  {
+  "id": "f0fb9f0d688b",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "벤처기업",
+  "outlet": "머니투데이",
+  "title": "중진공, 국내 VC·해외 전문가 연결…K-스타트업 글로벌 진출 지원",
+  "published": "2026-12-13",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE40dTM3c3hlU2lxV3ZFbGNGOERiTjcyYkUwWTN3bHByZnJoTUUxZVA2NHg0LUhWdThWZmNRT3lSUlRGTDd6MkNnM2wtQTZBSUFiTGFVWWM5b1ZFWlRBeHBSY2M5RzBoekhiSGfSAW9BVV95cUxPSWx1T0w1dFlhcG5PWlVzSHhVOWJCSWZsVy1TZElPbTlNdS1Eem5lLTV4S0RJb3JkYW1PejZUUGpXWUlaYkNnWkpaNnZKa3ljS1ZfM3pkQTdjQ1loSVNhZUtvZGNoTk9zMnNDeG1TTFE?oc=5"
+ },
+ {
+  "id": "d755c739f61a",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "벤처기업",
+  "outlet": "와우테일",
+  "title": "[위클리 인텔리전스 #33] 컴업 2026과 정책 발표가 겹친 주, 스타트업 투자는 7건…블루 오리진 100억 달러",
+  "published": "2026-12-13",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5ob1V1MUQ2dWdKdmlOc0tsX3dQWFc0VEVWNHNBRTFIUHhGc2k3bWNYN20wcTFmVmQwcURFUGRNZmcxeXhRZ0xhVzg2bTI1U1E?oc=5"
+ },
+ {
   "id": "b74b3d5475a9",
   "source": "뉴스",
   "kind": "article",
@@ -20,6 +40,16 @@
   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9peVBiNERFM3NpbWtIUzFKYmF5eHZKOTlTdWNSQnJxendBT2tqdEZycTB5dzhjQ3dvUHBlWDkyV01ISjlLYjFIRW1ieEZJTEpXa0xFbkFoVURiVUZKbkozMEY4TzJ3MzBhNjBYQQ?oc=5"
  },
  {
+  "id": "9cc6eb6ffa7e",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "뉴스토마토",
+  "title": "(기회의 K벤처)①벤처투자 규제 풀자 대형 VC 지갑 활짝",
+  "published": "2026-12-13",
+  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBRZTZCT2l4MWxwT19CR2NiNjBsaEdJX1ItSlhyYzgySEdVamtjYjlQOE9iUkloWVhCZjVDRTJfX2dXLUlFYWhCTFRGNkxQbHlPT2JWNUNaVHhQT1pHV1hULQ?oc=5"
+ },
+ {
   "id": "51cd4025f36e",
   "source": "뉴스",
   "kind": "article",
@@ -38,6 +68,26 @@
   "title": "[대표님은 휴학 중] [리피즈] 주방을 실험실로 만든 27세 창업가…송정수의 로봇 혁신",
   "published": "2026-12-13",
   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5TNzJXaU00MGxOeDZwOGlMbEdEZU00S3ZRQ2NlVHBJQktueXI4VGlDSzY3ZGl4VFQ3bkpTS3l6NWJ1ek4xN1ZQSzVuX0VhQlU?oc=5"
+ },
+ {
+  "id": "267dbafb4d2f",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "벤처기업",
+  "outlet": "신아일보",
+  "title": "경과원, 대만 스타트업과 교류 확대…투자유치·기술협력 모색",
+  "published": "2026-12-13",
+  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB3b3pFZmpNcjRjREdjZXVQejgzS2JlWGdwQVBVUkl4YjBXN2ZvOXpHeEVONXR3Wml3OXI1QU1vck5wZUNpU0lCZGN1cHY4T0J6cVR2dmJYMEdfYVo4S3NSSWxaUzhKTndsRkIyMzNDQzI?oc=5"
+ },
+ {
+  "id": "211db8b37814",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "아시아투데이",
+  "title": "BNK금융, 비은행 계열사 CEO 대거 교체…투자증권·운용·벤처투자 외부 수혈",
+  "published": "2026-12-13",
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1IWmJkR3lVWUYxcHFkNzd1ckVZbzRNSDJHeHNibkNWMUtObFZZSFpncnE4cnFOQ2tLZUZzalZrXzJteWoxX0NNbUFqek5rSElvNkZrTGFYSEg3aEM2cGw5OHd5REVRR01MdVlId25n?oc=5"
  },
  {
   "id": "feefb9ecd30f",
@@ -2758,6 +2808,16 @@
   "title": "KAIST 창업팀 투자한 실리콘밸리 VC, 594억원 AI 펀드 결성…韓 접점 확대",
   "published": "2026-12-10",
   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBENkJ3cHlpeWt2Mno3U1FmLVdaaFhIWUZ6N3otN1RQVk16Wi1oMW1qUHJ1RWFLakpmQnZPZjF2ZkgtdktPYXFrTWZiMUtaUQ?oc=5"
+ },
+ {
+  "id": "25e0f1878b52",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "벤처스퀘어",
+  "title": "스케일아시아벤처스, 4500만달러 AI 펀드 결성…실리콘밸리와 한·일 산업 자본 잇는다",
+  "published": "2026-12-10",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9PeWJlVGl5OThVOWNvZWJoRGJ4TWo0WWFjUEE1UmExNHFMVF83bEhHWUtYblF4dmU2NnZKQVBPWWQzWWl0dDljZ2h3a1ZCQzA?oc=5"
  },
  {
   "id": "20d915127c0f",
@@ -7688,6 +7748,16 @@
   "title": "“투자로 여는 미래, 완성되는 행정수도 세종”…405억 벤처펀드 닻 올렸다",
   "published": "2026-12-07",
   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9kcE51WVRRU3FjX1JicXNCOEtwWjdOM3dfYkVBZThObXFKMG1WYkRuWVcwVkViTG1xOGhjek5tTzVma3VVQktMLVhCSHhlRFhtc3N5M3V4OXNuS3hDeEE1S1Z1WGl2MHp0ekttdVNn0gFuQVVfeXFMT2RwTnVZVFFTcWNfUmJxc0I4S3BaN04zd19iRUFlOE5tcUowbVZiRG5ZVzBWRWJMbXE4aGN6Tm1PNWZrdVVCS0wtWEJIeGVEWG1zc3kzdXg5c25LeEN4QTVLVnVYaXYwenR6S211U2c?oc=5"
+ },
+ {
+  "id": "c05588ec0c1b",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "벤처기업",
+  "outlet": "더벨",
+  "title": "[자본시장 대전환 시동] 자대위 1차 정책 제언, 행동주의 색채에 무게",
+  "published": "2026-12-07",
+  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcDRuTlFYUVNXS1NRcDlJSUdNQUc2SkluX3ZvOUFrZFdiajdjYTBSTjFQVXgxOG5jVV9EMzVtaTlFNlRlUktyNnBTMTlFdE5sNFZyMUxaYWtGSW1USXlGM2pXWEVkRDAyVWVOZW05LVd4aGdLYlBqTEZXVGJSQVV1RlBUZHJ0bExqYXc?oc=5"
  },
  {
   "id": "bf69e4b17229",
