@@ -255,7 +255,12 @@ def _amount(y):
     for it in sorted(plans, key=lambda x: x["date"]):
         if not it["date"].startswith(str(y)) or re.search(r"재\)?\s*공고|변경", it["title"]):
             continue
-        a = (ev_recs.get(it["id"]) or {}).get("amount")
+        rec = ev_recs.get(it["id"]) or {}
+        a = rec.get("amount")
+        if it["src"] == "한국벤처투자" and rec.get("kvca"):
+            # 모태는 아래에서 선정결과 게시글의 모태 출자액으로 따로 합산한다. 협회(KVCA) 붙임 공고문에서
+            # 읽은 출자규모까지 여기서 함께 더하면 같은 사업을 두 번 세게 되므로, 그 금액은 합산에서 뺀다.
+            a = None
         if not a:
             continue
         tk = _toks(it["title"])
