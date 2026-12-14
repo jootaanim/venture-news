@@ -5,6 +5,7 @@
 - 날짜마다 근거 문장(evidence)과 파일명을 같이 남긴다.
 - robots.txt와 Crawl-delay를 지키고, 정직한 User-Agent를 쓰며, 인증서 검증을 끄지 않는다.
 - 한국벤처투자는 robots.txt가 첨부 다운로드 경로를 막고 서버도 직접 다운로드를 거절하므로 받지 않는다.
+  대신 같은 공고가 올라오는 한국벤처캐피탈협회(KVCA) 출자공고 게시판에서 그 공고의 첨부문서를 받아 읽는다.
 - PDF 원문은 저장하지 않고, 추출한 일정과 짧은 근거 문장만 저장한다.
 
 공고문의 일정은 두 가지 모양으로 적힌다.
@@ -13,6 +14,8 @@
 두 모양을 모두 읽고, 같은 종류의 일정은 문서에서 가장 먼저 나온 것 하나만 쓴다.
 """
 import argparse
+import difflib
+import html as html_lib
 import io
 import json
 import re
@@ -444,6 +447,180 @@ def body_events(it):
     return evs
 
 
+RANK = {"ok": 3, "no_date": 2, "no_text": 1}
+# 실패했거나 아직 협회 게시판에 없는 건은 이 상태로 두고, retry-days가 지나면 다시 본다.
+# (매 실행의 제한된 건수가 오래된 미등록 건으로 차지 않게 한다.)
+RETRY_STATUS = {"download_failed", "kvca_not_found", "kvca_no_date"}
+# 다시 보는 간격(일). None이면 --retry-days를 따른다.
+# 협회 게시판은 기관 공고 뒤 늦게(십여 일 뒤) 올라오기도 해서 미등록 건은 조금 느리게 다시 본다.
+RETRY_AFTER = {"download_failed": None, "kvca_not_found": 14, "kvca_no_date": 7}
+
+
+# ── 한국벤처캐피탈협회(KVCA) 출자공고 게시판 ────────────────────────
+# 한국벤처투자(kvic.or.kr)는 robots.txt가 첨부 다운로드 경로(/fileDown/)를 막아 공고문을 받을 수 없다.
+# 같은 공고가 협회 출자공고 게시판에 LP명 '한국벤처투자'로 올라오고, 목록에 신청기한이, 상세에 첨부문서가
+# 있어 그쪽에서 일정을 읽는다(협회 robots.txt는 404 = 제한 없음).
+KVCA_LIST = "https://www.kvca.or.kr/Program/invest/list.html?a_cd=8&a_gb=board&a_item=0&sm=2_2_2"
+KVCA_DETAIL = "https://www.kvca.or.kr/Program/invest/listbody.html?a_gb=board&a_cd=8&a_item=0&sm=2_2_2&keyfield=&key=&page=1"
+KVCA_LP = "한국벤처투자"
+KVCA_MAX_PAGES = 8  # 6개월치를 덮을 만큼(한 페이지 10건, 한 달 10건 안팎)
+# 협회 서버는 브라우저가 아닌 기본 UA를 403으로 거절한다. 봇임을 밝히되 브라우저 형식으로 보낸다.
+KVCA_UA = "Mozilla/5.0 (compatible; venture-news-bot/0.1; +https://github.com/jootaanim/venture-news)"
+_KVCA_ROWS = None  # 실행 한 번에 목록은 한 번만 받는다
+
+
+def kvca_get(url, last_hit):
+    """협회 게시판 한 장을 받는다. robots.txt 확인·요청 간격은 다른 기관과 같게 지킨다."""
+    rp = robots_for(url)
+    if rp is False:
+        return None
+    if rp and not rp.can_fetch(KVCA_UA, url):
+        return None
+    host = urlparse(url).netloc
+    wait = crawl_delay(rp) - (time.time() - last_hit.get(host, 0))
+    if wait > 0:
+        time.sleep(wait)
+    try:
+        r = requests.get(url, headers={"User-Agent": KVCA_UA}, timeout=60, verify=CA)
+    except requests.RequestException:
+        return None
+    last_hit[host] = time.time()
+    if r.status_code != 200 or "<html" not in r.text[:500].lower():
+        return None
+    return r.text
+
+
+def _cells(row_html):
+    return [" ".join(html_lib.unescape(re.sub(r"<[^>]+>", " ", c)).split())
+            for c in re.findall(r"<td[^>]*>(.*?)</td>", row_html, re.S)]
+
+
+def kvca_parse(html_text):
+    """목록 표의 한 줄에서 공고 정보를 뽑는다: LP명·공고명·공고일·신청기한·상세주소."""
+    rows = []
+    html_text = re.sub(r"<!--.*?-->", "", html_text, flags=re.S)  # 주석 처리된 옛 값은 읽지 않는다
+    for row in re.findall(r"<tr[^>]*>(.*?)</tr>", html_text, re.S):
+        cells = _cells(row)
+        if len(cells) < 6:
+            continue
+        po = re.search(r"po_no=(\d+)", row)
+        notice = re.search(r"20\d\d-\d\d-\d\d", cells[3])
+        due = re.search(r"20\d\d-\d\d-\d\d", cells[4])
+        if not po or not notice:
+            continue
+        rows.append({"no": int(po.group(1)), "lp": cells[1], "title": cells[2],
+                     "notice": notice.group(0), "due": due.group(0) if due else "",
+                     "url": f"{KVCA_DETAIL}&po_no={po.group(1)}"})
+    return rows
+
+
+def kvca_rows(last_hit, since):
+    """LP명이 '한국벤처투자'인 협회 출자공고를 최근 순으로, since보다 앞선 공고일이 나오면 그만 읽는다."""
+    global _KVCA_ROWS
+    if _KVCA_ROWS is not None:
+        return _KVCA_ROWS
+    rows = []
+    for page in range(1, KVCA_MAX_PAGES + 1):
+        got = kvca_get(f"{KVCA_LIST}&page={page}", last_hit)
+        page_rows = kvca_parse(got) if got else []
+        if not page_rows:
+            break
+        rows += [r for r in page_rows if r["lp"] == KVCA_LP]
+        if max(r["notice"] for r in page_rows) < since:  # 한 장이 통째로 6개월 전보다 앞서면 충분히 왔다
+            break
+    _KVCA_ROWS = rows
+    return rows
+
+
+def _norm_title(s):
+    """제목 비교용: [기관] 머리말·공백·문장부호를 걷어 낸다."""
+    s = re.sub(r"\[[^\]]{1,30}\]", " ", s)
+    return re.sub(r"[^0-9A-Za-z가-힣]+", "", s).lower()
+
+
+def kvca_match(it, rows):
+    """기관 공고와 같은 협회 공고를 제목·공고일로 찾는다. 없으면 None."""
+    pub = datetime.strptime(it["published"], "%Y-%m-%d").date()
+    want = _norm_title(it["title"])
+    best, best_score = None, (0, 0)
+    for r in rows:
+        diff = abs((datetime.strptime(r["notice"], "%Y-%m-%d").date() - pub).days)
+        if diff > 10:  # 공고일이 열흘 넘게 벌어지면 다른 공고다
+            continue
+        have = _norm_title(r["title"])
+        if have == want:
+            level = 3
+        elif min(len(want), len(have)) >= 10 and (want in have or have in want):
+            level = 2
+        elif difflib.SequenceMatcher(None, want, have).ratio() >= 0.85:
+            level = 1
+        else:
+            continue
+        if (level, -diff) > best_score:
+            best, best_score = r, (level, -diff)
+    return best
+
+
+def _cell_after(html_text, label):
+    m = re.search(r"<th[^>]*>\s*" + label + r"\s*</th>\s*<td[^>]*>(.*?)</td>", html_text, re.S)
+    return " ".join(html_lib.unescape(re.sub(r"<[^>]+>", " ", m.group(1))).split()) if m else ""
+
+
+def kvca_detail(row, last_hit):
+    """협회 상세 화면에서 신청기한과 첨부문서(공고문) 주소를 읽는다."""
+    out = {"url": row["url"], "due": row.get("due", ""), "attachments": []}
+    html_text = kvca_get(row["url"], last_hit)
+    if not html_text:
+        return out
+    due = re.search(r"20\d\d-\d\d-\d\d", _cell_after(html_text, "신청기한"))
+    if due:
+        out["due"] = due.group(0)
+    for href, name in re.findall(r"<a href='(/files/download\.html\?[^']*)'[^>]*>(.*?)</a>", html_text, re.S):
+        name = " ".join(html_lib.unescape(re.sub(r"<[^>]+>", " ", name)).split()).replace("+", " ")
+        if name.lower().endswith(DOC_EXT) and not SKIP_NAME.search(name):
+            out["attachments"].append({"name": name,
+                                       "url": "https://www.kvca.or.kr" + html_lib.unescape(href)})
+    return out
+
+
+def kvca_read(it, key, last_hit, since):
+    """한국벤처투자 출자계획 공고를 협회 게시판에서 찾아, 첨부 공고문의 일정(또는 목록의 신청기한)을 기록한다."""
+    rec = {"source": it["source"], "title": it["title"], "url": it["url"], "published": it["published"],
+           "status": "kvca_not_found", "events": [], "tried": str(date.today())}
+    row = kvca_match(it, kvca_rows(last_hit, since))
+    if not row:
+        rec["note"] = "한국벤처캐피탈협회(KVCA) 출자공고에서 같은 공고를 찾지 못함"
+        return rec
+    det = kvca_detail(row, last_hit)
+    rec["kvca"] = {"no": row["no"], "url": det["url"], "title": row["title"], "due": det["due"]}
+    src = dict(it, url=det["url"])  # 첨부를 내려받을 때의 Referer는 협회 상세 화면
+    best = None
+    for n, att in enumerate(det["attachments"][:3]):
+        r = read_one(f"{key}__kvca{n}", src, att, last_hit)
+        if best is None or RANK.get(r["status"], 0) > RANK.get(best["status"], 0):
+            best = r
+        if r["status"] == "ok":
+            break
+    if best:
+        rec.update({k: best[k] for k in ("status", "events", "file", "pages", "amount", "amount_ev", "amount_each") if best.get(k) is not None})
+        if best.get("note"):
+            rec["note"] = "KVCA 붙임: " + best["note"]
+    due = det["due"] or row.get("due")
+    # 첨부에서 접수마감을 못 읽었더라도 협회 목록·상세의 신청기한이 있으면 그것을 쓴다.
+    if rec["events"] and not any(e["type"] == "접수마감" for e in rec["events"]) and due:
+        rec["events"] = [e for e in rec["events"] if e["date"] > due]
+        rec["events"].insert(0, {"type": "접수마감", "date": due, "evidence": "한국벤처캐피탈협회(KVCA) 출자공고 신청기한"})
+    elif not rec["events"] and due:
+        rec["events"] = [{"type": "접수마감", "date": due,
+                          "evidence": "한국벤처캐피탈협회(KVCA) 출자공고 신청기한"}]
+    if rec["events"]:
+        rec["status"] = "ok"
+    else:
+        rec["status"] = "kvca_no_date"
+        rec["note"] = " / ".join(n for n in (rec.get("note", ""), "첨부·신청기한에서 접수마감을 찾지 못함") if n)
+    return rec
+
+
 def notices_in(f):
     """data/<기관>.json의 공고 목록. results_gp.json처럼 사전({기관-번호: …})인 파일은 건너뛴다."""
     data = json.loads(f.read_text(encoding="utf-8"))
@@ -480,9 +657,6 @@ def load():
 def save(records):
     OUT.parent.mkdir(exist_ok=True)
     OUT.write_text(json.dumps(records, ensure_ascii=False, indent=1), encoding="utf-8")
-
-
-RANK = {"ok": 3, "no_date": 2, "no_text": 1}
 
 
 def read_one(cache_key, it, att, last_hit):
@@ -561,12 +735,18 @@ def main():
             if it["source"] in set(filter(None, args.skip_source.split(","))):
                 continue
             redo_this = args.redo or (old and old["status"] in set(filter(None, args.redo_status.split(","))))
-            if old and not redo_this and old["status"] != "download_failed":
-                continue
-            if old and old["status"] == "download_failed" and old.get("tried", "") > str(date.today() - timedelta(days=args.retry_days)):
-                continue
+            # 협회(KVCA) 연동 전에 남은 한국벤처투자 skipped 기록은 이번에 한 번 다시 처리한다.
+            recheck = bool(old) and old["status"] == "skipped" and it["source"] == KVCA_LP
+            if old and not redo_this and not recheck:
+                if old["status"] not in RETRY_STATUS:
+                    continue
+                # 실패했거나 협회에 아직 없는 건은 정해진 간격이 지난 뒤 다시 본다(매 실행마다 슬롯을 쓰지 않게).
+                days = RETRY_AFTER.get(old["status"]) or args.retry_days
+                if old.get("tried", "") > str(date.today() - timedelta(days=days)):
+                    continue
+            kvca_plan = it["source"] == KVCA_LP and it["category"] == "출자계획"
             pdfs = [a for a in it.get("attachments", []) if a.get("url") and bare_name(a["name"]).lower().endswith(DOC_EXT) and not SKIP_NAME.search(a["name"])]
-            if not pdfs:
+            if not pdfs and not kvca_plan:
                 rec = {"source": it["source"], "title": it["title"], "url": it["url"], "published": it["published"],
                        "status": "no_pdf", "events": [], "tried": str(date.today())}
                 if evs := body_events(it):  # 첨부가 없어도 본문에 일정이 적혀 있으면 쓴다
@@ -583,7 +763,9 @@ def main():
     last_hit = {}
     for key, it, atts in todo:
         rec = None
-        for n, att in enumerate(atts):
+        if it["source"] == KVCA_LP and it["category"] == "출자계획":
+            rec = kvca_read(it, key, last_hit, args.since)
+        for n, att in enumerate(atts if rec is None else []):
             r = read_one(key if n == 0 else f"{key}__{n}", it, att, last_hit)
             # 날짜를 찾은 파일, 아니면 가장 진척된 결과를 남긴다(ok > no_date > 그 외)
             if rec is None or RANK.get(r["status"], 0) > RANK.get(rec["status"], 0):
@@ -596,7 +778,7 @@ def main():
                 rec.update({"status": "ok", "events": evs,
                             "note": " / ".join(n for n in (rec.get("note", ""), "본문에서 읽음") if n)})
         records[key] = rec
-        print(f"[{rec['status']}] {it['source']} {it['published']} {it['title'][:36]} -> {[(e['type'], e['date']) for e in rec['events']]} {rec['note']}")
+        print(f"[{rec['status']}] {it['source']} {it['published']} {it['title'][:36]} -> {[(e['type'], e['date']) for e in rec['events']]} {rec.get('note', '')}")
         save(records)
     body_amounts(records)
     save(records)

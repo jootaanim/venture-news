@@ -358,11 +358,24 @@
   "title": "상생협력 모펀드 출자사업 계획 공고",
   "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=5242",
   "published": "2026-11-20",
+  "status": "ok",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2026-12-21",
+    "evidence": "접수마감 시한 · 2026년 12월 21일"
+   }
+  ],
+  "tried": "2026-12-14",
+  "kvca": {
+   "no": 952,
+   "url": "https://www.kvca.or.kr/Program/invest/listbody.html?a_gb=board&a_cd=8&a_item=0&sm=2_2_2&keyfield=&key=&page=1&po_no=952",
+   "title": "상생협력 모펀드 출자사업 계획 공고",
+   "due": "2026-12-21"
+  },
   "file": "붙임1. 상생협력 모펀드 출자사업 계획 공고_최종.pdf",
-  "status": "skipped",
-  "note": "robots.txt가 첨부 다운로드 경로를 막고 서버도 직접 다운로드를 거절함",
-  "events": [],
-  "tried": "2026-12-09"
+  "amount": 30.0,
+  "amount_ev": "출자 규모 · 총 30억원"
  },
  "한국성장금융-1136": {
   "source": "한국성장금융",
@@ -389,11 +402,19 @@
   "title": "모태펀드(특허계정) 2026년 11월 수시 출자사업 계획 공고",
   "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=5235",
   "published": "2026-11-11",
-  "file": "붙임1. 모태펀드(특허계정) 2026년 11월 수시 출자사업 계획 공고(안).pdf",
-  "status": "skipped",
-  "note": "robots.txt가 첨부 다운로드 경로를 막고 서버도 직접 다운로드를 거절함",
+  "status": "kvca_no_date",
   "events": [],
-  "tried": "2026-12-09"
+  "tried": "2026-12-14",
+  "kvca": {
+   "no": 946,
+   "url": "https://www.kvca.or.kr/Program/invest/listbody.html?a_gb=board&a_cd=8&a_item=0&sm=2_2_2&keyfield=&key=&page=1&po_no=946",
+   "title": "모태펀드(특허계정) 2026년 11월 수시 출자사업 계획 공고",
+   "due": ""
+  },
+  "file": "붙임1. 모태펀드(특허계정) 2026년 11월 수시 출자사업 계획 공고(안).pdf",
+  "amount": 62.5,
+  "amount_ev": "출자규모 ·총 62.5억원",
+  "note": "첨부·신청기한에서 접수마감을 찾지 못함"
  },
  "한국성장금융-1134": {
   "source": "한국성장금융",
@@ -420,22 +441,20 @@
   "title": "2026년 LP 성장펀드(Track 2) 2차 출자사업 접수현황",
   "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=5201",
   "published": "2026-10-27",
-  "file": "붙임. 2026년 LP 성장펀드(Track 2) 2차 출자사업 접수 현황.pdf",
-  "status": "skipped",
-  "note": "robots.txt가 첨부 다운로드 경로를 막고 서버도 직접 다운로드를 거절함",
+  "status": "kvca_not_found",
   "events": [],
-  "tried": "2026-12-09"
+  "tried": "2026-12-14",
+  "note": "한국벤처캐피탈협회(KVCA) 출자공고에서 같은 공고를 찾지 못함"
  },
  "한국벤처투자-5179": {
   "source": "한국벤처투자",
   "title": "2026년 LP 성장펀드(Track 2) 3차 출자사업 계획 공고",
   "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=5179",
   "published": "2026-10-21",
-  "file": "붙임1. 2026년 LP 성장펀드(Track 2) 3차 출자사업 계획 공고_최종.pdf",
-  "status": "skipped",
-  "note": "robots.txt가 첨부 다운로드 경로를 막고 서버도 직접 다운로드를 거절함",
+  "status": "kvca_not_found",
   "events": [],
-  "tried": "2026-12-09"
+  "tried": "2026-12-14",
+  "note": "한국벤처캐피탈협회(KVCA) 출자공고에서 같은 공고를 찾지 못함"
  },
  "교직원공제회-62102": {
   "source": "교직원공제회",
@@ -465,11 +484,10 @@
   "title": "모태펀드(관광 , 스포츠) 2026년 9월 수시 출자사업 서류심사 결과",
   "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=5168",
   "published": "2026-10-14",
-  "file": "붙임. 모태펀드(관광  스포츠) 2026년 9월 수시 출자사업 서류심사 결과.pdf",
-  "status": "skipped",
-  "note": "robots.txt가 첨부 다운로드 경로를 막고 서버도 직접 다운로드를 거절함",
+  "status": "kvca_not_found",
   "events": [],
-  "tried": "2026-12-09"
+  "tried": "2026-12-14",
+  "note": "한국벤처캐피탈협회(KVCA) 출자공고에서 같은 공고를 찾지 못함"
  },
  "한국성장금융-1125": {
   "source": "한국성장금융",
@@ -488,22 +506,20 @@
   "title": "2026년 LP 성장펀드(Track 2) 2차 출자사업 계획 공고",
   "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=5147",
   "published": "2026-09-29",
-  "file": "붙임1. 2026년 LP 성장펀드(Track 2) 2차 출자사업 계획 공고_최종.pdf",
-  "status": "skipped",
-  "note": "robots.txt가 첨부 다운로드 경로를 막고 서버도 직접 다운로드를 거절함",
+  "status": "kvca_not_found",
   "events": [],
-  "tried": "2026-12-09"
+  "tried": "2026-12-14",
+  "note": "한국벤처캐피탈협회(KVCA) 출자공고에서 같은 공고를 찾지 못함"
  },
  "한국벤처투자-5133": {
   "source": "한국벤처투자",
   "title": "충남 기업성장 벤처펀드 2026년 2차 출자사업 계획 변경 공고",
   "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=5133",
   "published": "2026-09-15",
-  "file": "붙임1. 260915_충남 기업성장 벤처펀드 2026년 2차 출자사업 계획 변경 공고문(안)_한국벤처투자.pdf",
-  "status": "skipped",
-  "note": "robots.txt가 첨부 다운로드 경로를 막고 서버도 직접 다운로드를 거절함",
+  "status": "kvca_not_found",
   "events": [],
-  "tried": "2026-12-09"
+  "tried": "2026-12-14",
+  "note": "한국벤처캐피탈협회(KVCA) 출자공고에서 같은 공고를 찾지 못함"
  },
  "한국성장금융-1119": {
   "source": "한국성장금융",
@@ -530,11 +546,24 @@
   "title": "모태펀드(관광, 스포츠) 2026년 9월 수시 출자사업 계획 공고",
   "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=5130",
   "published": "2026-09-11",
+  "status": "ok",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2026-09-30",
+    "evidence": "접수마감시한 · 2026년 9월 30일"
+   }
+  ],
+  "tried": "2026-12-14",
+  "kvca": {
+   "no": 898,
+   "url": "https://www.kvca.or.kr/Program/invest/listbody.html?a_gb=board&a_cd=8&a_item=0&sm=2_2_2&keyfield=&key=&page=1&po_no=898",
+   "title": "모태펀드(관광, 스포츠) 2026년 9월 수시 출자사업 계획 공고",
+   "due": "2026-09-30"
+  },
   "file": "붙임1. 모태펀드(관광, 스포츠) 2026년 9월 수시 출자사업 계획 공고(안).pdf",
-  "status": "skipped",
-  "note": "robots.txt가 첨부 다운로드 경로를 막고 서버도 직접 다운로드를 거절함",
-  "events": [],
-  "tried": "2026-12-09"
+  "amount": 173.0,
+  "amount_ev": "출자규모 · 총 173억원"
  },
  "우정사업본부-koreapost-0041-400": {
   "source": "우정사업본부",
@@ -600,55 +629,50 @@
   "title": "경북·전남 지역혁신 벤처펀드 2026년 출자사업 계획 공고",
   "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=5121",
   "published": "2026-09-04",
-  "file": "붙임1. 260904_경북·전남 지역혁신 벤처펀드 2026년 출자사업 계획 공고문(안)_한국벤처투자.pdf",
-  "status": "skipped",
-  "note": "robots.txt가 첨부 다운로드 경로를 막고 서버도 직접 다운로드를 거절함",
+  "status": "kvca_not_found",
   "events": [],
-  "tried": "2026-12-09"
+  "tried": "2026-12-14",
+  "note": "한국벤처캐피탈협회(KVCA) 출자공고에서 같은 공고를 찾지 못함"
  },
  "한국벤처투자-5120": {
   "source": "한국벤처투자",
   "title": "경북-포스코 혁신성장 벤처펀드 2026년 출자사업 계획 공고",
   "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=5120",
   "published": "2026-09-04",
-  "file": "붙임1. 260904_경북-포스코 혁신성장 벤처펀드 2026년 출자사업 계획 공고문(안)_한국벤처투자.pdf",
-  "status": "skipped",
-  "note": "robots.txt가 첨부 다운로드 경로를 막고 서버도 직접 다운로드를 거절함",
+  "status": "kvca_not_found",
   "events": [],
-  "tried": "2026-12-09"
+  "tried": "2026-12-14",
+  "note": "한국벤처캐피탈협회(KVCA) 출자공고에서 같은 공고를 찾지 못함"
  },
  "한국벤처투자-5118": {
   "source": "한국벤처투자",
   "title": "충남 기업성장 벤처펀드 2026년 2차 출자사업 계획 공고",
   "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=5118",
   "published": "2026-09-04",
-  "file": "붙임1. 260904_충남 기업성장 벤처펀드 2026년 2차 출자사업 계획 공고문(안)_한국벤처투자.pdf",
-  "status": "skipped",
-  "note": "robots.txt가 첨부 다운로드 경로를 막고 서버도 직접 다운로드를 거절함",
+  "status": "kvca_not_found",
   "events": [],
-  "tried": "2026-12-09"
+  "tried": "2026-12-14",
+  "note": "한국벤처캐피탈협회(KVCA) 출자공고에서 같은 공고를 찾지 못함"
  },
  "한국벤처투자-5091": {
   "source": "한국벤처투자",
   "title": "2026년 LP 성장펀드(Track 2) 1차 출자사업 계획 공고",
   "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=5091",
   "published": "2026-08-14",
-  "file": "붙임1. 2026년 LP 성장펀드(Track 2) 1차 출자사업 계획 공고_최종.pdf",
-  "status": "skipped",
-  "note": "robots.txt가 첨부 다운로드 경로를 막고 서버도 직접 다운로드를 거절함",
+  "status": "kvca_not_found",
   "events": [],
-  "tried": "2026-12-09"
+  "tried": "2026-12-14",
+  "note": "한국벤처캐피탈협회(KVCA) 출자공고에서 같은 공고를 찾지 못함"
  },
  "한국벤처투자-5090": {
   "source": "한국벤처투자",
   "title": "모태펀드(중기부 소관) 2026년 LP 성장펀드(Track 1) 출자사업 계획 공고",
   "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=5090",
   "published": "2026-08-14",
-  "file": "붙임1. 2026년 LP 성장펀드(Track 1) 출자사업 계획 공고_최종.pdf",
-  "status": "skipped",
-  "note": "robots.txt가 첨부 다운로드 경로를 막고 서버도 직접 다운로드를 거절함",
+  "status": "kvca_not_found",
   "events": [],
-  "tried": "2026-12-09"
+  "tried": "2026-12-14",
+  "note": "한국벤처캐피탈협회(KVCA) 출자공고에서 같은 공고를 찾지 못함"
  },
  "수출입은행-115546": {
   "source": "수출입은행",
@@ -667,11 +691,10 @@
   "title": "모태펀드(문화, 관광) 2026년 8월 수시 출자사업 계획 공고",
   "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=5089",
   "published": "2026-08-13",
-  "file": "붙임1. 모태펀드(문화, 관광) 2026년 8월 수시 출자사업 계획 공고(안).pdf",
-  "status": "skipped",
-  "note": "robots.txt가 첨부 다운로드 경로를 막고 서버도 직접 다운로드를 거절함",
+  "status": "kvca_not_found",
   "events": [],
-  "tried": "2026-12-09"
+  "tried": "2026-12-14",
+  "note": "한국벤처캐피탈협회(KVCA) 출자공고에서 같은 공고를 찾지 못함"
  },
  "한국성장금융-1093": {
   "source": "한국성장금융",
@@ -919,11 +942,10 @@
   "title": "모태펀드(특허계정) 2026년 6월 수시 출자사업 계획 공고",
   "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=4884",
   "published": "2026-06-18",
-  "file": "붙임1. 모태펀드(특허계정) 2026년 6월 수시 출자사업 계획 공고(안).pdf",
-  "status": "skipped",
-  "note": "robots.txt가 첨부 다운로드 경로를 막고 서버도 직접 다운로드를 거절함",
+  "status": "kvca_not_found",
   "events": [],
-  "tried": "2026-12-09"
+  "tried": "2026-12-14",
+  "note": "한국벤처캐피탈협회(KVCA) 출자공고에서 같은 공고를 찾지 못함"
  },
  "한국성장금융-1058": {
   "source": "한국성장금융",
