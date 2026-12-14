@@ -10,6 +10,16 @@
   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBTUkhrWTZ5THk4Y25qS0w1MFZlcDRBZS1MWGl2TUlnZ0VWNmxxZFJDc05IQnF5SmR6bEZ2TGwxRGM3Q3lmRnU0NmZpY1NlV0k?oc=5"
  },
  {
+  "id": "fe417fa46aff",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "출자·LP",
+  "outlet": "동행일보",
+  "title": "모태펀드 초기기업 투자 반토막…청산 자펀드 30% 마이너스",
+  "published": "2026-12-15",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5CREo4My1veExJNmJNYWoxNHE1MVlPZ2dkcEk1MXhtZ1lZcF9BVEpaV2pCcUY2dm9SVlRWb1V5Wi1OeUtsWk5SejNjLWJvakZ1aHJzeVNIdk5YNXdXR0t4bldVQzZhOXdq?oc=5"
+ },
+ {
   "id": "fd85edb8d9d3",
   "source": "뉴스",
   "kind": "article",
@@ -40,6 +50,16 @@
   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9YT1U1RTgtZkhpc2lEWXJkdE41Mi11dVVLMmlnOVFESllDdTY0dndGY1NNRnJzMkZ0dkhjUHo1N3plZ3B2QUpmd3NRUTJaZFU?oc=5"
  },
  {
+  "id": "a0f183d644fa",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "출자·LP",
+  "outlet": "M이코노미뉴스",
+  "title": "모태펀드 초기기업 투자 4년 새 45% 급감...미회수 자산 2조원 돌파",
+  "published": "2026-12-15",
+  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9VcTQ5cG14YTdsMnlUckpRaE1IV0g5QUEzQWl1blljVGROVTZWYnR4ckxGdThiMnRGTU5lazh0eHFDTFR6UHJqdlFUanptWjZhTHpfREFJcGpLaVFDdGJURklYNklCRW8?oc=5"
+ },
+ {
   "id": "92a6ba45e927",
   "source": "뉴스",
   "kind": "article",
@@ -48,6 +68,26 @@
   "title": "농협 고위관계자 놀부 골프 후원 압박…계열사 부실 대출",
   "published": "2026-12-15",
   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5ZZS1kRUktZ2liZjlqbFFpLXVvSmZzSWZ2d0U3cWJQbnI0TWJVQTNIbXJlNVdzUzhkMkZGTzd0MElMUEZnVkNOcnlCXzNmWDg?oc=5"
+ },
+ {
+  "id": "8eba34261b4b",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "벤처기업",
+  "outlet": "아시아경제",
+  "title": "카카오벤처스·베이스벤처스, 국제물류 AI 스타트업 '올리브랩스'에 시드 투자",
+  "published": "2026-12-15",
+  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5zcDFTTTYyWXBhZ2dDVFl0ejRLcGdWUTFDUFBXcTFOUEFiR0xfSVlHZllEQlBIWXBobDB1MXF5a2MtOVk3T0xNM2JneTZmTzJKbjRheHRXRE9lc1p0bFFsXw?oc=5"
+ },
+ {
+  "id": "8923d37e0273",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "딜사이트",
+  "title": "유수홀딩스 4년 매집한 미리…자회사 스틱 통해 공개매수",
+  "published": "2026-12-15",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE84TDJzcEoxbm9NYm9va0QyWTRGSXM2QmtUSG5XVHhiMmluUm5Wa2lxVUh6ekRKZmprdmJtcXZvRGJLM3I4Z2kwRkdKR2w0eEk?oc=5"
  },
  {
   "id": "799c3bbdf155",
@@ -60,6 +100,16 @@
   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1VRXZSemg4bVlqVDNUeUZQei1fbDBJd0V2eGRvZ081UFV0SG1OVHpQbEtoZFN0YVhxcjRENHRKa2JlRFdLLXBmR1JBbTlpVW8?oc=5"
  },
  {
+  "id": "72025a85b8bb",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "딜사이트",
+  "title": "[테크메이트 금융사태] 폰지는 돈을 돌려막았고…테크메이트는 담보를 돌려썼다",
+  "published": "2026-12-15",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5oNnA1X2Z4ZkZWTGpUWW1RVHV3MmJKZDBjMTk0d2pHWFNyUHZ5ZVdFV3VCXzA0b3BnRmxCU2twby04Zmhfbi01TzkxTlFVQ3c?oc=5"
+ },
+ {
   "id": "6bd2436d88bd",
   "source": "뉴스",
   "kind": "article",
@@ -68,6 +118,16 @@
   "title": "모태펀드도 초기기업 투자 위축…청산 지연에 2조원 넘게 묶여",
   "published": "2026-12-15",
   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9RRHBaN0wyTzR5b1dTOVRkcWZkRk10YmY1b3p4YkhCQzZBZTRzTUlVMzVMdmtUUG1qRVJuVWUySGhReUVVNU4xTkhLTjc2OHltSWlJZmxqVHM5Y03SAWBBVV95cUxPdUNTV1gzZnBQRGlGSjlieVJIOG5QLXpwN1V1TTROeldWckJrdmtHbDF6VW9KcXZmRDhxQ3NndFhCMmNTS0dRQWtPMGxoSm9ESFRUeHZvazZsd1F4WER1WDg?oc=5"
+ },
+ {
+  "id": "67f653a4348c",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "딜사이트",
+  "title": "[기자수첩] 삼성의 메모리 조직개편과 최초 수식어",
+  "published": "2026-12-15",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE53dGRTZ2FkN0dPa0FZMmxvdVU1ZjRtUlkzTXNNYS1yQ29fYks3MC1BVGNiOElrQ25hZG1xSnNBd0QtajNzY1B5dGhjTlg2NVk?oc=5"
  },
  {
   "id": "574e4d628a0b",
@@ -90,6 +150,16 @@
   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9SNTlmRER0bl80ZTJhbHNqdS12ZUJjR2RLSW9maFpWWWFxVjBmRVR3RF9BNFpEbWczaE80N3h1d2czUFl3ZVhxVGtaLWdvLTlraVV4R01ONVdQX3ZxNnowejV1RG5oZw?oc=5"
  },
  {
+  "id": "40d1c6aab785",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "딜사이트",
+  "title": "포스코인터, 1.3조 베팅 팜 사업 '제2의 캐시카우'…2030년까지 매출 5배",
+  "published": "2026-12-15",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBwWktTVzBEMk56QlpnU25MZ25xa2FQdVE0Y1EtbkNGaU1xUGZSTl9Na0FfRDNtTkdtTk5SMWlKbm5SZEt0OU5nWkxFbUdpYTQ?oc=5"
+ },
+ {
   "id": "203e8340e3ea",
   "source": "뉴스",
   "kind": "article",
@@ -100,6 +170,26 @@
   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1aUEN4N1NJS0owdllRR0RtXzVqUnFWTjBwV2M1Vk8yRUJsQ0pTQmdnOHFaaFZsZXBBdjR3ekRlMW5EajZWSFM3ek1DaVlSLUk?oc=5"
  },
  {
+  "id": "1f76080f8038",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "딜사이트",
+  "title": "쿠팡·SKT도 보험한도 고작 10억…사이버보험, 기업 자율에 맡겨도 될까",
+  "published": "2026-12-15",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5uckpSN0xWRjNRbE1lU3FpYm9mYm9rQXhUbkU5ZmdVTkpqVDFtcEJJTXAxRUQ5aE1Yai1zYmFqY3JNQlJIbTM3LUN1ZTkzREE?oc=5"
+ },
+ {
+  "id": "1f3057ee675c",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "딜사이트",
+  "title": "열 배 오른 에이피알 덕에…SV 3호 연장 버티는 까닭",
+  "published": "2026-12-15",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5hSklLdXBQOTBQU1YySjFIcENkRk9mcjVoTEtYSnotX3B5UDBLc3Q0Qi1nbk9rOWcwaTNJMjVSTUFXaG5wTll4VlZUblpUSlU?oc=5"
+ },
+ {
   "id": "185879bc53e6",
   "source": "뉴스",
   "kind": "article",
@@ -108,6 +198,16 @@
   "title": "모태펀드 자펀드 95% 청산 연장…미회수 자산 2조1천억원",
   "published": "2026-12-15",
   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBxd29OeUJvSjdfVlRlelFLamZrU2hRanZvTTBGcHpoOUJKMFkwTHFKY0RWRVVqMDVwYkNjUDNUNkdPS3lFYTR1eE90OA?oc=5"
+ },
+ {
+  "id": "1385469b5090",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "출자·LP",
+  "outlet": "파이낸셜포스트",
+  "title": "모태펀드도 투자 위축…정부, 초기투자 전용예산 7.5배 확대 추진",
+  "published": "2026-12-15",
+  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5CZ1VfNnVZMFBJTDAxVmNGMmhzNGtOanQ1V05OU0ptZ3ZZT3RHUG5leTRwMW9IeFlTYUpiRGd4SEpWWUVfZDRKVDJIcHdkbnRxeTV0anJwLUdYOG9GSmEtRFJTYzhwRTJELWozSUt4bjVQV2kz?oc=5"
  },
  {
   "id": "ff327fd6a50b",
@@ -3318,6 +3418,16 @@
   "title": "[인사] NH투자증권",
   "published": "2026-12-10",
   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9mWWNfMS12dlBRSjZfaEhhN1RVN1RoZmtvbGNoS1FhZGdtaVQ5U3NMb0F3MFQ2RUdSZjJvR2xmcUNwUms5dzJaNDV5Rk9pZ1U?oc=5"
+ },
+ {
+  "id": "f7249dd8b2e5",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "벤처기업",
+  "outlet": "더벨",
+  "title": "대동, 경영권 변동까지 열어둔 정상화 작업",
+  "published": "2026-12-10",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUG5DVmVzekVSQk4yS21VakpzLVBvUkNTWXJGNkNRdEx1ZjkzaWpMOXZOcE94TDBXYWVGSGp1a1VnUEgyaEpNb2QzSklyYmNKZmJjX0h1Mzh5enRlVnhyR1N3YUVaclAzbWhwWVZxcGdaQi1CWXFzSzVTNjNVbC1zTEo0eHlBNlpObTVF?oc=5"
  },
  {
   "id": "f6ba2a8f6b5d",
