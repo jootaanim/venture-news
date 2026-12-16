@@ -98,6 +98,9 @@ jobs:
           mkdir public
           cp site/index.html public/index.html
           cp site/gp.json public/gp.json
+          cp site/manifest.webmanifest public/
+          cp -r site/icons public/icons
+          mkdir -p public/app && cp site/app.html public/app/index.html
       - uses: actions/upload-pages-artifact@v3
         with:
           path: public
