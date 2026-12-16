@@ -1,8 +1,9 @@
-<!-- scripts/make_icons.py 와 같은 도형(108단위 캔버스) -->
+<!-- scripts/make_icons.py 와 같은 도형(108단위 캔버스, (54,54) 기준 0.9배): 흰 'VC' + 주황 밑줄 -->
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
     android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
-    <path android:fillColor="#FFFFFF" android:fillAlpha="0.5" android:pathData="M29,65a5,5 0 0 1 10,0V69a5,5 0 0 1 -10,0Z" />
-    <path android:fillColor="#FFFFFF" android:fillAlpha="0.78" android:pathData="M44,55a5,5 0 0 1 10,0V69a5,5 0 0 1 -10,0Z" />
-    <path android:fillColor="#FFFFFF" android:pathData="M59,45a5,5 0 0 1 10,0V69a5,5 0 0 1 -10,0Z" />
-    <path android:fillColor="#FF4800" android:pathData="M66.5,35a5.5,5.5 0 1 0 11,0a5.5,5.5 0 1 0 -11,0Z" />
+    <group android:pivotX="54" android:pivotY="54" android:scaleX="0.9" android:scaleY="0.9">
+        <path android:fillColor="#FFFFFF" android:pathData="M25,34.5L33,34.5L38.5,51.6L44,34.5L52,34.5L43,62.5L34,62.5Z" />
+        <path android:fillColor="#FFFFFF" android:pathData="M79.404,39.132A14,14 0 1 0 79.404,57.868L73.459,52.515A6,6 0 1 1 73.459,44.485Z" />
+        <path android:fillColor="#FF4800" android:pathData="M33,68.5H75V73.5H33Z" />
+    </group>
 </vector>
