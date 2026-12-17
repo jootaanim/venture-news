@@ -1,5 +1,15 @@
 [
  {
+  "id": "e8b185717696",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "벤처기업",
+  "outlet": "디지털투데이",
+  "title": "AI 모델 보안 스타트업 이레귤러, 2억달러 투자 유치...기업 가치 15억달러",
+  "published": "2026-12-18",
+  "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE96Q2JiTTI5VlN5TjdkNnhtczB3ZnJYTDExTFJnQldSaVJwY0Y3bGxGN3BoN1l0QUVMaHJhaHY1dUFEQ3Q1SWt0ZlBhcmVnVkc5Q3J5eWtPaFU5Q2NrRFNDcDFpRUd5b0RDWm82aWxjamRUSzQ?oc=5"
+ },
+ {
   "id": "d7cfad1c25a4",
   "source": "뉴스",
   "kind": "article",
@@ -10,6 +20,26 @@
   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPV2tITmpNLTliemVWWjZFd3lDVEdtc2F1cXRMNDJWZnhHaUVVMl9yWXhTcmVTSHA5Q3RKNTJxandRNzBmN1Z2NmY4dWtLWnQ4QXRIUU1JeXlEUU9UTkN4MEpkWjBmWjkwNG9La2xySTN2ZkNKM0hsMEREY3BXQXY5bUlxZXhtR2ZnRmdV?oc=5"
  },
  {
+  "id": "b33d6a4045f3",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "딜사이트",
+  "title": "데이터센터 나눠도 관리 권한 뚫리면 줄줄이…NHN클라우드가 드러낸 보안 맹점",
+  "published": "2026-12-18",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE13Y1ZvekZRUng2LWFtdGVBTzByelJxV3k3STVtSEVRUlNiSnItTlRDR3JBSXVKb0JPaHZpbFAxZjA5bk0zSFJLLS05MEcwbUE?oc=5"
+ },
+ {
+  "id": "6d703ab3ec87",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "쿠키뉴스",
+  "title": "벤처펀드 72조 시대, 좁아진 IPO 회수 통로…SV인베의 ‘잭팟’",
+  "published": "2026-12-18",
+  "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1HRXgyN1JEQktYVGdkQWhCd3J3Wk1GelBiR3ZVQmYtOWJhNXRWeExZdUszM1hCM2s5ZFhGeHNzbzRWMXZ6bGhUaGs5UVRBTnAwQUJDSjlwLUxOU2VDbU9tUkZ5cw?oc=5"
+ },
+ {
   "id": "6b422d472bc5",
   "source": "뉴스",
   "kind": "article",
@@ -18,6 +48,46 @@
   "title": "AI 엔지니어링 스타트업 Vertical, 시드 투자로 1,500만 달러 유치",
   "published": "2026-12-18",
   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZ2taWF9wNkZvOXVOV3QtMzQ4d1o4SEJrcWxPWXpCOHEyczJyb2Itbkp3ZXZSeldXSVExdW1BZFZKOTN0Y0JDYU5QSTdsZjdnZFpCdlFKanhpaG5KOTl5eW80di15VDVYSXFVVG5ILVc2a1dNc3A3d3RSN0NfWm5XUzdla1IxcW5oSFkzMw?oc=5"
+ },
+ {
+  "id": "5a6b46eeb960",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "벤처기업",
+  "outlet": "뉴스경남",
+  "title": "경남 청년스타트업 에코프라임, 독자적 바이오 기술로 세계시장 정조준",
+  "published": "2026-12-18",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5YYWs3TTZsUDdsR1lLRXNBTzNkcE9MbERCa1pBbFRPTjUxa0p5RVlhNlBtVDhHc2RFYTRuSmtjY2ZKWDlxVlVEMzZmeTJEUnZJbm9pSzdjZ2RQWWRIU3pfRk41Sm8waFFE?oc=5"
+ },
+ {
+  "id": "422489f6cd0d",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "딜사이트",
+  "title": "\"AI 아직 시작도 안해…구조적 성장 놓치지 말라\"",
+  "published": "2026-12-18",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0zS3J2OHRXaVQwTVhwMUhQLUM0RE1HMUN3Zm5FWWZsY1VLYm9sQU42ckM2cWpzRDAzUlJpNnI0emkxRXNDQ2hQajVpTy1QbEE?oc=5"
+ },
+ {
+  "id": "325712c738d9",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "딜사이트",
+  "title": "[카카오게임즈의 미투온 베팅] 카카오 딱지 떼고 소셜카지노 베팅…달라진 카카오게임즈",
+  "published": "2026-12-18",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5hWkhzQkJCS0I0TW11d0FaZy1oUzF3MzJnVXJyU3U4bkQzQmU4b19fNThCLTMxV3plaHpNX2ZscXdGdU1fWW1CalJVWHB1MVU?oc=5"
+ },
+ {
+  "id": "08ba60314cc3",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "딜사이트",
+  "title": "산은, 해킹 직후 맞는 정기인사…보안 수장 위상 달라질까",
+  "published": "2026-12-18",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE42bDF1WGZ6MHdKRUY0R01qYlBlWlNxeFFzTGNqTFpVNmFMbnpDdXp1Y3NXS3NEbmJJVlY4OG1JUnpDMHdQU0xZZXRjWTJ3OHM?oc=5"
  },
  {
   "id": "fbda1c3216b5",
