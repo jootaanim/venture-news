@@ -3,6 +3,7 @@
 출자기관·LP 담당자를 위해 국내 출자사업(모펀드) 공고와 VC 뉴스를 모아 보여주는 공개 정적 사이트.
 - 사이트: https://jootaanim.github.io/venture-news/
 - 갱신: GitHub Actions `.github/workflows/collect.yml`가 15분마다(7·22·37·52분) 수집 → 일정 추출 → 사이트 빌드 → 커밋 → Pages 배포
+- 실패 알림: 수집·추출 스텝은 `continue-on-error` 로 돌고, 잡 끝의 `수집·빌드 결과 요약` 스텝(`if: always()`)이 실패한 스텝(`outcome == 'failure'`)을 `$GITHUB_STEP_SUMMARY`·`::warning::`·job output(`failed`, `expected_failed`)으로 남긴다. `deploy` 뒤의 `notify-failure` 잡(`needs: [build, deploy]`, `if: always()`)이 예상 밖 실패(`failed` 비어 있지 않음)가 있을 때만 `exit 1` → 워크플로 failure → GitHub 실패 메일. 신한자산운용·신한벤처투자(해외 IP 차단, 매 실행)와 군인공제회 mmaa(해외 IP 간헐 시간 초과)는 `EXPECTED_FAILURES` 로 빼서 요약에만 남기고 알림에서는 제외한다.
 - 이 문서는 새 세션(다른 계정 포함)이 바로 이어서 작업할 수 있도록 현재 상태와 지켜야 할 규칙을 적어 둔 것이다.
 
 ## 폴더
@@ -17,6 +18,8 @@
 | `scripts/backfill.py` | 과거 자료 한꺼번에 채우기(손으로 한 번 돌리는 용도) |
 | `scripts/cabundle.py` | certifi + `certs/*.pem` 중간 인증서를 합친 CA 묶음 |
 | `scripts/kdb_url.py` | 산업은행 공고 상세 주소(서명값 계산) |
+| `scripts/run_kr_collectors.ps1` | (Windows PC·한국 IP) 신한자산운용·신한벤처투자·군인공제회 수집기 실행 → `data/` 변경 시 커밋·푸시. 로그 `logs/kr_collectors.log` |
+| `scripts/register_kr_task.ps1` | 위 스크립트를 Windows 작업 스케줄러 `VentureNews-KR-Collectors`에 매시간 숨김 창으로 등록(현재 로그인 사용자, 원클릭) |
 | `certs/` | 서버가 중간 인증서를 안 보내는 기관용 중간 인증서(수출입은행, 신한벤처투자, 한국벤처투자) |
 | `site/template.html` | 화면 전체(HTML·CSS·JS 한 파일). 화면 수정은 여기서 |
 | `docs/수집허용.md` | robots.txt가 막지만 운영자가 허용 답변을 받은 기관 기록 |
