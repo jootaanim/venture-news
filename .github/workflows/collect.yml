@@ -74,6 +74,7 @@ jobs:
         run: python scripts/collect_apfs.py
         continue-on-error: true
       # 신한자산운용·신한벤처투자는 해외 IP 차단으로 GitHub 서버에서 매 실행 실패한다(예상 실패: 요약에만 남기고 알림 제외).
+      # 군인공제회(mmaa)도 해외 서버에서 간헐적으로 접속 시간 초과로 실패한다(예상 실패: 한국 IP PC 예약 실행이 보완).
       - id: collect_shinhanam
         run: python scripts/collect_shinhanam.py
         continue-on-error: true
@@ -139,8 +140,10 @@ jobs:
         id: result_summary
         if: always()
         env:
-          # 해외 IP 차단으로 매 실행 실패하는 수집기(예상 실패) — 요약에는 남기되 알림에서는 뺀다.
-          EXPECTED_FAILURES: "collect_shinhanam collect_shinhanvc"
+          # 예상 실패(알림 제외) — 요약에는 남기되 notify-failure 의 exit 1 트리거에서는 뺀다.
+          # 신한자산운용·신한벤처투자는 해외 IP 차단으로 매 실행, 군인공제회(mmaa)는 해외 서버에서 간헐 시간 초과로 실패한다.
+          EXPECTED_FAILURES: "collect_shinhanam collect_shinhanvc collect_mmaa"
+          TIMEOUT_EXPECTED: "collect_mmaa"
           STEP_OUTCOMES: |
             collect_kvic=${{ steps.collect_kvic.outcome }}
             collect_kgrowth=${{ steps.collect_kgrowth.outcome }}
@@ -170,6 +173,7 @@ jobs:
           import os
 
           expected = set(os.environ.get("EXPECTED_FAILURES", "").split())
+          timeout_expected = set(os.environ.get("TIMEOUT_EXPECTED", "").split())
           outcomes = []
           for line in os.environ.get("STEP_OUTCOMES", "").splitlines():
               line = line.strip()
@@ -179,6 +183,8 @@ jobs:
               outcomes.append((step_id.strip(), outcome.strip()))
 
           failed_expected = [s for s, o in outcomes if o == "failure" and s in expected]
+          failed_expected_ip = [s for s in failed_expected if s not in timeout_expected]
+          failed_expected_timeout = [s for s in failed_expected if s in timeout_expected]
           failed_unexpected = [s for s, o in outcomes if o == "failure" and s not in expected]
           skipped = [s for s, o in outcomes if o == "skipped"]
 
@@ -187,10 +193,12 @@ jobs:
               lines.append("- **실패(알림 대상)**: " + ", ".join(f"`{s}`" for s in failed_unexpected))
           else:
               lines.append("- 실패(알림 대상): 없음")
-          if failed_expected:
-              lines.append("- 해외 IP 차단(예상 실패): " + ", ".join(f"`{s}`" for s in failed_expected))
+          if failed_expected_ip:
+              lines.append("- 해외 IP 차단(예상 실패): " + ", ".join(f"`{s}`" for s in failed_expected_ip))
           else:
               lines.append("- 해외 IP 차단(예상 실패): 없음")
+          if failed_expected_timeout:
+              lines.append("- 해외 IP 간헐 시간 초과(예상 실패): " + ", ".join(f"`{s}`" for s in failed_expected_timeout))
           if skipped:
               lines.append("- 건너뜀: " + ", ".join(f"`{s}`" for s in skipped))
           if not failed_unexpected and not failed_expected:
@@ -202,8 +210,10 @@ jobs:
               f.write(summary)
           for s in failed_unexpected:
               print(f"::warning::수집/빌드 스텝 실패: {s}")
-          for s in failed_expected:
+          for s in failed_expected_ip:
               print(f"::warning::{s}: 해외 IP 차단(예상 실패)")
+          for s in failed_expected_timeout:
+              print(f"::warning::{s}: 해외 IP 간헐 시간 초과(예상 실패)")
 
           with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as f:
               f.write(f"failed={' '.join(failed_unexpected)}\n")
@@ -221,7 +231,7 @@ jobs:
         uses: actions/deploy-pages@v4
 
   # 빌드·배포는 계속 진행하되, 예상 밖의 수집기 실패가 있으면 워크플로를 failure 로 끝내 GitHub 실패 알림을 받는다.
-  # 신한자산운용·신한벤처투자는 해외 IP 차단으로 매 실행 실패하므로 build 잡의 failed 목록에서 뺐다.
+  # 신한자산운용·신한벤처투자(해외 IP 차단)와 군인공제회 mmaa(해외 IP 간헐 시간 초과)는 build 잡의 failed 목록에서 뺐다.
   notify-failure:
     needs: [build, deploy]
     if: always()
@@ -236,7 +246,7 @@ jobs:
         run: |
           echo "build=$BUILD_RESULT deploy=$DEPLOY_RESULT"
           echo "실패(알림 대상): ${FAILED:-없음}"
-          echo "해외 IP 차단(예상 실패): ${EXPECTED_FAILED:-없음}"
+          echo "해외 IP 차단·간헐 시간 초과(예상 실패): ${EXPECTED_FAILED:-없음}"
           if [ -n "$FAILED" ]; then
             echo "::error::수집/빌드 스텝 실패: $FAILED"
             exit 1
