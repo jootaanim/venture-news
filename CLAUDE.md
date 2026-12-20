@@ -17,7 +17,7 @@
 | `scripts/backfill.py` | 과거 자료 한꺼번에 채우기(손으로 한 번 돌리는 용도) |
 | `scripts/cabundle.py` | certifi + `certs/*.pem` 중간 인증서를 합친 CA 묶음 |
 | `scripts/kdb_url.py` | 산업은행 공고 상세 주소(서명값 계산) |
-| `certs/` | 서버가 중간 인증서를 안 보내는 기관용 중간 인증서(수출입은행, 신한벤처투자) |
+| `certs/` | 서버가 중간 인증서를 안 보내는 기관용 중간 인증서(수출입은행, 신한벤처투자, 한국벤처투자) |
 | `site/template.html` | 화면 전체(HTML·CSS·JS 한 파일). 화면 수정은 여기서 |
 | `docs/수집허용.md` | robots.txt가 막지만 운영자가 허용 답변을 받은 기관 기록 |
 | `docs/설계.md` | 초기 설계 메모(2026-11-25). 일부 내용은 지금과 다름 |
@@ -26,7 +26,7 @@
 ## 출자기관과 수집기 (화면 버튼 이름)
 | 기관 | 수집기 | 버튼 | 비고 |
 |---|---|---|---|
-| 한국벤처투자 | kvic | 모태 | 첨부파일은 robots.txt가 막아 일정 추출 안 함 |
+| 한국벤처투자 | kvic | 모태 | 첨부파일은 robots.txt가 막아 일정 추출 안 함. 중간 인증서 certs/thawte_tls_rsa_ca_g1.pem |
 | 한국성장금융 | kgrowth | 성장금융 | robots Crawl-Delay 60초 지킴. 오래 걸림 |
 | 산업은행 | kdb | 산은 | 상세 주소는 kdb_url.py로 계산 |
 | KIF | kif | KIF | |

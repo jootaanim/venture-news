@@ -16,6 +16,9 @@ from pathlib import Path
 import requests
 from bs4 import BeautifulSoup
 
+from cabundle import ca_bundle
+
+CA = ca_bundle()  # 서버가 빠뜨린 중간 인증서(certs/thawte_tls_rsa_ca_g1.pem)를 더해 검증을 켠 채 접속
 BASE = "https://www.kvic.or.kr"
 LIST_URL = BASE + "/notice/kvic-notice/investment-business-notice"
 OUT = Path(__file__).resolve().parent.parent / "data" / "kvic.json"
@@ -26,7 +29,7 @@ DELAY = 1.0  # 서버 부담을 줄이기 위한 요청 간격(초)
 def get(url, **params):
     for attempt in range(3):
         try:
-            r = requests.get(url, params=params, headers=HEADERS, timeout=30)
+            r = requests.get(url, params=params, headers=HEADERS, timeout=30, verify=CA)
             r.raise_for_status()
             r.encoding = r.encoding or "utf-8"
             return r.text
