@@ -20,6 +20,11 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    outputs:
+      # 예상 밖의 실패 스텝(알림 대상, notify-failure 가 실패로 끝난다)
+      failed: ${{ steps.result_summary.outputs.failed }}
+      # 해외 IP 차단으로 매 실행 실패하는 수집기(예상 실패, 알림 대상에서 뺀다)
+      expected_failed: ${{ steps.result_summary.outputs.expected_failed }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -28,60 +33,85 @@ jobs:
           cache: pip
       - run: pip install -r requirements.txt
       # 수집기 하나가 실패해도 나머지 수집과 배포는 계속한다(이전 데이터는 data/에 남아 있다).
-      - run: python scripts/collect_kvic.py
+      # 각 스텝의 outcome 은 마지막 '수집·빌드 결과 요약' 스텝이 모아 job output 으로 넘긴다.
+      - id: collect_kvic
+        run: python scripts/collect_kvic.py
         continue-on-error: true
-      - run: python scripts/collect_kgrowth.py
+      - id: collect_kgrowth
+        run: python scripts/collect_kgrowth.py
         continue-on-error: true
-      - run: python scripts/collect_kif.py
+      - id: collect_kif
+        run: python scripts/collect_kif.py
         continue-on-error: true
       # 수출입은행은 서버 인증서 체인 문제로 GitHub 서버에서는 연결이 안 될 수 있다.
-      - run: python scripts/collect_koreaexim.py
+      - id: collect_koreaexim
+        run: python scripts/collect_koreaexim.py
         continue-on-error: true
-      - run: python scripts/collect_kdb.py
+      - id: collect_kdb
+        run: python scripts/collect_kdb.py
         continue-on-error: true
       # 연기금·공제회: 미국 서버에서 접속되는지는 첫 실행 후 확인한다(실패해도 배포는 계속).
-      - run: python scripts/collect_ktcu.py
+      - id: collect_ktcu
+        run: python scripts/collect_ktcu.py
         continue-on-error: true
-      - run: python scripts/collect_mmaa.py
+      - id: collect_mmaa
+        run: python scripts/collect_mmaa.py
         continue-on-error: true
-      - run: python scripts/collect_nps.py
+      - id: collect_nps
+        run: python scripts/collect_nps.py
         continue-on-error: true
       # 과학기술인공제회: 서버가 느려(요청당 20~30초) 검색 4번만 한다.
-      - run: python scripts/collect_sema.py
+      - id: collect_sema
+        run: python scripts/collect_sema.py
         continue-on-error: true
       # 금융그룹 계열 운용사·VC의 출자사업 공고(신한벤처투자는 certs/ 의 공식 중간 인증서로 검증).
       # 기업은행: robots.txt는 막혀 있으나 2026-11-27 기업은행 허용 답변에 따라 수집(docs/수집허용.md).
-      - run: python scripts/collect_ibk.py
+      - id: collect_ibk
+        run: python scripts/collect_ibk.py
         continue-on-error: true
       # 농업정책보험금융원: robots.txt는 막혀 있으나 2026-11-27 허용 답변에 따라 수집(docs/수집허용.md).
-      - run: python scripts/collect_apfs.py
+      - id: collect_apfs
+        run: python scripts/collect_apfs.py
         continue-on-error: true
-      - run: python scripts/collect_shinhanam.py
+      # 신한자산운용·신한벤처투자는 해외 IP 차단으로 GitHub 서버에서 매 실행 실패한다(예상 실패: 요약에만 남기고 알림 제외).
+      - id: collect_shinhanam
+        run: python scripts/collect_shinhanam.py
         continue-on-error: true
-      - run: python scripts/collect_shinhanvc.py
+      - id: collect_shinhanvc
+        run: python scripts/collect_shinhanvc.py
         continue-on-error: true
-      - run: python scripts/collect_wooriam.py
+      - id: collect_wooriam
+        run: python scripts/collect_wooriam.py
         continue-on-error: true
-      - run: python scripts/collect_kiwoom.py
+      - id: collect_kiwoom
+        run: python scripts/collect_kiwoom.py
         continue-on-error: true
-      - run: python scripts/collect_kbiz.py
+      - id: collect_kbiz
+        run: python scripts/collect_kbiz.py
         continue-on-error: true
-      - run: python scripts/collect_poba.py
+      - id: collect_poba
+        run: python scripts/collect_poba.py
         continue-on-error: true
-      - run: python scripts/collect_koreapost.py
+      - id: collect_koreapost
+        run: python scripts/collect_koreapost.py
         continue-on-error: true
-      - run: python scripts/collect_news.py
+      - id: collect_news
+        run: python scripts/collect_news.py
         continue-on-error: true
       # 새 공고문 PDF에서 접수마감·심사·선정발표 일정을 추출한다(한국성장금융은 요청 간격 60초라 새 공고가 많으면 오래 걸린다).
-      - run: python scripts/extract_dates.py --limit 15
+      - id: extract_dates
+        run: python scripts/extract_dates.py --limit 15
         continue-on-error: true
       # 공공데이터포털 '모태펀드 자조합 운용사정보' 새 판 확인(7일에 한 번, 포털은 월간 갱신)
-      - run: python scripts/update_kvic_opendata.py
+      - id: update_kvic_opendata
+        run: python scripts/update_kvic_opendata.py
         continue-on-error: true
       # 최종 선정결과 공고(본문·첨부)에서 운용사 이름 줄을 모아 운용사 검색 색인을 만든다.
-      - run: python scripts/extract_results.py --limit 10
+      - id: extract_results
+        run: python scripts/extract_results.py --limit 10
         continue-on-error: true
-      - run: python scripts/build_site.py
+      - id: build_site
+        run: python scripts/build_site.py
       - name: 변경된 데이터 커밋
         run: |
           git config user.name "collector-bot"
@@ -104,6 +134,81 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: public
+      # 실패한 스텝(outcome == failure)을 요약·경고로 남기고 job output 으로 넘긴다. 잡이 실패해도 반드시 돈다.
+      - name: 수집·빌드 결과 요약
+        id: result_summary
+        if: always()
+        env:
+          # 해외 IP 차단으로 매 실행 실패하는 수집기(예상 실패) — 요약에는 남기되 알림에서는 뺀다.
+          EXPECTED_FAILURES: "collect_shinhanam collect_shinhanvc"
+          STEP_OUTCOMES: |
+            collect_kvic=${{ steps.collect_kvic.outcome }}
+            collect_kgrowth=${{ steps.collect_kgrowth.outcome }}
+            collect_kif=${{ steps.collect_kif.outcome }}
+            collect_koreaexim=${{ steps.collect_koreaexim.outcome }}
+            collect_kdb=${{ steps.collect_kdb.outcome }}
+            collect_ktcu=${{ steps.collect_ktcu.outcome }}
+            collect_mmaa=${{ steps.collect_mmaa.outcome }}
+            collect_nps=${{ steps.collect_nps.outcome }}
+            collect_sema=${{ steps.collect_sema.outcome }}
+            collect_ibk=${{ steps.collect_ibk.outcome }}
+            collect_apfs=${{ steps.collect_apfs.outcome }}
+            collect_shinhanam=${{ steps.collect_shinhanam.outcome }}
+            collect_shinhanvc=${{ steps.collect_shinhanvc.outcome }}
+            collect_wooriam=${{ steps.collect_wooriam.outcome }}
+            collect_kiwoom=${{ steps.collect_kiwoom.outcome }}
+            collect_kbiz=${{ steps.collect_kbiz.outcome }}
+            collect_poba=${{ steps.collect_poba.outcome }}
+            collect_koreapost=${{ steps.collect_koreapost.outcome }}
+            collect_news=${{ steps.collect_news.outcome }}
+            extract_dates=${{ steps.extract_dates.outcome }}
+            update_kvic_opendata=${{ steps.update_kvic_opendata.outcome }}
+            extract_results=${{ steps.extract_results.outcome }}
+            build_site=${{ steps.build_site.outcome }}
+        run: |
+          python3 - <<'PY'
+          import os
+
+          expected = set(os.environ.get("EXPECTED_FAILURES", "").split())
+          outcomes = []
+          for line in os.environ.get("STEP_OUTCOMES", "").splitlines():
+              line = line.strip()
+              if "=" not in line:
+                  continue
+              step_id, outcome = line.split("=", 1)
+              outcomes.append((step_id.strip(), outcome.strip()))
+
+          failed_expected = [s for s, o in outcomes if o == "failure" and s in expected]
+          failed_unexpected = [s for s, o in outcomes if o == "failure" and s not in expected]
+          skipped = [s for s, o in outcomes if o == "skipped"]
+
+          lines = ["## 수집·빌드 결과 요약", ""]
+          if failed_unexpected:
+              lines.append("- **실패(알림 대상)**: " + ", ".join(f"`{s}`" for s in failed_unexpected))
+          else:
+              lines.append("- 실패(알림 대상): 없음")
+          if failed_expected:
+              lines.append("- 해외 IP 차단(예상 실패): " + ", ".join(f"`{s}`" for s in failed_expected))
+          else:
+              lines.append("- 해외 IP 차단(예상 실패): 없음")
+          if skipped:
+              lines.append("- 건너뜀: " + ", ".join(f"`{s}`" for s in skipped))
+          if not failed_unexpected and not failed_expected:
+              lines.append("- 실패한 스텝 없음")
+
+          summary = "\n".join(lines) + "\n"
+          print(summary)
+          with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as f:
+              f.write(summary)
+          for s in failed_unexpected:
+              print(f"::warning::수집/빌드 스텝 실패: {s}")
+          for s in failed_expected:
+              print(f"::warning::{s}: 해외 IP 차단(예상 실패)")
+
+          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as f:
+              f.write(f"failed={' '.join(failed_unexpected)}\n")
+              f.write(f"expected_failed={' '.join(failed_expected)}\n")
+          PY
 
   deploy:
     needs: build
@@ -114,3 +219,30 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
+
+  # 빌드·배포는 계속 진행하되, 예상 밖의 수집기 실패가 있으면 워크플로를 failure 로 끝내 GitHub 실패 알림을 받는다.
+  # 신한자산운용·신한벤처투자는 해외 IP 차단으로 매 실행 실패하므로 build 잡의 failed 목록에서 뺐다.
+  notify-failure:
+    needs: [build, deploy]
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - name: 실패한 수집기 확인
+        env:
+          FAILED: ${{ needs.build.outputs.failed }}
+          EXPECTED_FAILED: ${{ needs.build.outputs.expected_failed }}
+          BUILD_RESULT: ${{ needs.build.result }}
+          DEPLOY_RESULT: ${{ needs.deploy.result }}
+        run: |
+          echo "build=$BUILD_RESULT deploy=$DEPLOY_RESULT"
+          echo "실패(알림 대상): ${FAILED:-없음}"
+          echo "해외 IP 차단(예상 실패): ${EXPECTED_FAILED:-없음}"
+          if [ -n "$FAILED" ]; then
+            echo "::error::수집/빌드 스텝 실패: $FAILED"
+            exit 1
+          fi
+          if [ "$BUILD_RESULT" = "failure" ] || [ "$DEPLOY_RESULT" = "failure" ]; then
+            echo "::error::build=$BUILD_RESULT deploy=$DEPLOY_RESULT"
+            exit 1
+          fi
+          echo "알림 대상 실패 없음"
