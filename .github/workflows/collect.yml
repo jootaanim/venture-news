@@ -84,6 +84,10 @@ jobs:
       - id: collect_wooriam
         run: python scripts/collect_wooriam.py
         continue-on-error: true
+      # IBK자산운용: 해외 IP에서 접속됨(2026-12-21 확인). 인증서 루트는 certifi 2026.11.20 이상에 포함.
+      - id: collect_ibkasset
+        run: python scripts/collect_ibkasset.py
+        continue-on-error: true
       - id: collect_kiwoom
         run: python scripts/collect_kiwoom.py
         continue-on-error: true
@@ -159,6 +163,7 @@ jobs:
             collect_shinhanam=${{ steps.collect_shinhanam.outcome }}
             collect_shinhanvc=${{ steps.collect_shinhanvc.outcome }}
             collect_wooriam=${{ steps.collect_wooriam.outcome }}
+            collect_ibkasset=${{ steps.collect_ibkasset.outcome }}
             collect_kiwoom=${{ steps.collect_kiwoom.outcome }}
             collect_kbiz=${{ steps.collect_kbiz.outcome }}
             collect_poba=${{ steps.collect_poba.outcome }}
