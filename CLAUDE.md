@@ -9,7 +9,7 @@
 ## 폴더
 | 위치 | 내용 |
 |---|---|
-| `scripts/collect_*.py` | 기관별 수집기(18개). 결과는 `data/<이름>.json` |
+| `scripts/collect_*.py` | 기관별 수집기(19개). 결과는 `data/<이름>.json` |
 | `scripts/collect_news.py` | 언론사 RSS 뉴스 → `data/news.json` |
 | `scripts/extract_dates.py` | 공고 첨부파일(PDF·HWP·HWPX·DOCX·DOC)에서 접수마감 등 일정 추출 → `data/events.json` |
 | `scripts/extract_results.py` | 선정결과 공고의 본문·첨부에서 운용사 이름 줄을 모아 `data/results_gp.json` |
@@ -43,12 +43,13 @@
 | 신한자산운용 | shinhanam | 신한자산 | 글 번호를 거꾸로 따라 읽음 |
 | 신한벤처투자 | shinhanvc | 신벤 | 중간 인증서 certs/sectigo_*.pem (2027-06 만료 예정) |
 | 우리자산운용 | wooriam | 우리자산 | |
+| IBK자산운용 | ibkasset | IBK자산 | 공지사항 목록 API(`/api/customer-center/notice?categoryId=3&page=N`, 0부터)·상세 `/customer-center/notice/{id}`·첨부 `/api/file/download/{파일번호}`. robots.txt는 400(없는 경로와 같은 응답), 해외 IP 접속됨. 2026-11-20 첫 출자사업 공고(IBK 지역혁신 모펀드) |
 | 키움인베스트먼트 | kiwoom | 키움인베 | |
 | 중소기업중앙회 | kbiz | 중기중앙회 | 노란우산 VC·PE∙VC 블라인드 펀드 공고. 입찰·사업공고 게시판(mnSeq=211)을 제목 검색 후 VC 펀드만 남김. 2024·2025년 VC 공고는 이 게시판에 없음 |
 | 행정공제회(대한지방행정공제회) | poba | 행정공제회 | 공지사항 게시판 제목 검색(VC·벤처). 목록은 페이지 속 bbsMap JSON. 2020년 이후 VC 공고는 2024·2025년 2건 |
 | 우정사업본부 | koreapost | 우정 | 자산운용시스템(kpasset.go.kr) 거래기관 선정공고. 서버가 구형 암호군(AES128-SHA)만 지원해 이 사이트에만 암호군을 낮춤(인증서 검증은 유지, 2026-12-03 운영자 승인). 게시판은 2026-06부터 |
 
-추가하지 않은 기관: IBK자산운용, NH벤처투자, NH농협은행, 농협중앙회(공개 출자사업 공고를 찾지 못함).
+추가하지 않은 기관: NH벤처투자, NH농협은행, 농협중앙회(공개 출자사업 공고를 찾지 못함).
 
 ## 반드시 지킬 규칙
 1. **robots.txt와 Crawl-delay를 지킨다.** 예외는 운영자가 허용 답변을 받아 `docs/수집허용.md`에 적은 기관(기업은행, 농금원)뿐이다.

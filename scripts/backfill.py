@@ -28,6 +28,7 @@ JOBS = {
     "shinhanam": ("shinhanam.json", ["--max-steps", "600"]),
     "shinhanvc": ("shinhanvc.json", ["--max-pages", "50"]),
     "wooriam": ("wooriam.json", ["--max-pages", "50"]),
+    "ibkasset": ("ibkasset.json", ["--max-pages", "30"]),
     "kiwoom": ("kiwoom.json", ["--max-pages", "20"]),
     "apfs": ("apfs.json", ["--max-pages", "150"]),
     "sema": ("sema.json", []),

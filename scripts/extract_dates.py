@@ -179,7 +179,10 @@ def doc_kind(b):
 
 def pdf_text(data):
     reader = PdfReader(io.BytesIO(data))
-    return "\n".join((p.extract_text() or "") for p in reader.pages), len(reader.pages)
+    # 한글(HWP)에서 만든 PDF는 글자 사이 공백을 NUL(\x00)로 넣기도 한다(IBK자산운용 공고문).
+    # 날짜 정규식이 '2026년 12월 7일'을 읽을 수 있게 공백으로 바꾼다.
+    text = "\n".join((p.extract_text() or "") for p in reader.pages)
+    return text.replace("\x00", " "), len(reader.pages)
 
 
 def hwp_text(data):

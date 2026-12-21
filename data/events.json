@@ -8424,5 +8424,25 @@
   "pages": 8,
   "amount": 1400.0,
   "amount_ev": "금 액○ 위탁운용금액 : 총 1,400억원"
+ },
+ "IBK자산운용-5763": {
+  "source": "IBK자산운용",
+  "title": "「IBK 지역혁신 모펀드」 2026년 위탁운용사 선정계획 공고",
+  "url": "https://www.ibkasset.com/customer-center/notice/5763",
+  "published": "2026-11-20",
+  "file": "붙임1. 『IBK 지역혁신 일반사모투자신탁』 위탁운용사 선정계획 공고.pdf",
+  "status": "ok",
+  "note": "",
+  "events": [
+   {
+    "type": "접수마감",
+    "date": "2026-12-07",
+    "evidence": "접수일시 ○ (지역투자) 2026년 12월 7일"
+   }
+  ],
+  "tried": "2026-12-21",
+  "pages": 8,
+  "amount": 100.0,
+  "amount_ev": "출자 규모 ○ 총 100억원"
  }
 }
