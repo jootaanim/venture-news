@@ -20,6 +20,16 @@
   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE45RV9FdWJFZ0dHY0loRmRMaWRHaHk2XzlWLWJyRkIzUGFscFlTa2JsR21WVl8ydWVSMmdpSGoteEtnM0tQVk5TSjlpX2tvTDRyalpVZFVFMThlcThySGc?oc=5"
  },
  {
+  "id": "f126f7c1dd2d",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "딜사이트",
+  "title": "[KDB생명 매각] 산은, 1조 추가 출자…위험가중자산은 2.5조 증가",
+  "published": "2026-12-21",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5RUmo0ZHQzRkt4QnVZRllDREQ2NkpPTGo2VWtIYXF4N1NmcmprczAtcGQ2WGo1dVFsaXhaUUtTZmtLVTRjY1JTNzJDbldvT1E?oc=5"
+ },
+ {
   "id": "e59a880bf3c2",
   "source": "뉴스",
   "kind": "article",
@@ -30,6 +40,16 @@
   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBnb3JOSnZXT0lyQWUwbmlobVAwRG9OV0pOR3FHRHRRd2FnVFFIRHpUR2hxZTFhTDBlRUUtaVE1YmdsQkFMcjl2bHl4RkVHeUE?oc=5"
  },
  {
+  "id": "dc13c349e855",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "벤처기업",
+  "outlet": "인포스탁데일리",
+  "title": "네이버페이, 경과원·코드박스와 맞손…경기도 혁신기업 투자 유치 지원",
+  "published": "2026-12-21",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9kYVlsZU8yYU0wRnNCTTlXNVRVUG9aWlA2eVVKSW9QZ2s4UXhSZjBCV0tMVnVCVEVQVnYyZjJnclV3dk0tX1FDUGs5dmlmeTY4cVpGazJmR2lTaWdtdGRmQzh4TGtIa21IeXQ5SmdhX2U4UE5WZ3c?oc=5"
+ },
+ {
   "id": "dbffa13b6dbe",
   "source": "뉴스",
   "kind": "article",
@@ -38,6 +58,36 @@
   "title": "[단독]AI끼리 대화 뒤 \"숙소는 여기\" 계획 척척...부이 '2000억' 몸값 도전",
   "published": "2026-12-21",
   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBCc1FhZkE1TzZ3UDZMVUtDaUxYcW9wN0E3VFQyOXkzakp5akhvMlo2WWFHU3B4SmZSRFdTUjZqT2N0WTA1WTdfVS1aSnctQTBqMzlablhCWGhRZ1hEcEZ5aVZFd3lYbFNMT2h6NQ?oc=5"
+ },
+ {
+  "id": "d6f6a2ca7c19",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "벤처기업",
+  "outlet": "인더뉴스",
+  "title": "네이버페이, ‘Npay 스타트업’으로 경기도 혁신기업 투자 유치 지원",
+  "published": "2026-12-21",
+  "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8zTVcydnBvNHV2OFFDR01odGlvSFZOUnUtWXFUX1VuaW45RS04cF82S0d6ZXZZRmtDSXRnNS1SY1NvZkpabDFlREdGV053WGh6STJtRUctVUpzSDNJdVRGbl9Eb0U?oc=5"
+ },
+ {
+  "id": "d0c3447632e9",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "벤처기업",
+  "outlet": "테크42",
+  "title": "[스타트업 안테나] 달파 470억원 투자 유치…‘빼기’ 매출 100억원 돌파, 엑스엘에이트 일본서 2300개 세션 통역",
+  "published": "2026-12-21",
+  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTi1SMlZ3d3puZ1g2Q2Q4ei12SFZqdEtIdGExendCTy1ienVNdXhkZG0zT242eTY2WXBaRjdvYTMyMUJXY3NWRFVfQ1RPZWQ1bGVETEx6NzZnd29laUctQ2NheWhBMUdpNDU2VUlkT1htNjItVVpqTnZWSkRtb0dob0FEbVR5V1IzVlFUc0ZtLVJVc0NCazBlVA?oc=5"
+ },
+ {
+  "id": "cf1e2ee9d6e5",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "벤처기업",
+  "outlet": "신아일보",
+  "title": "경과원, 네이버페이·코드박스와 도내 혁신기업 투자유치 지원",
+  "published": "2026-12-21",
+  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ORW9uMHZvUFBtUDdCMTB6Z3hsSVE2OThRY0NrdmNqRW1CcUZ3emw4MS12dk5vRWFYcjhEaEVuem8tVF9wNlJYWU4xa19ma2l5MHp2ckxHYjZyNGlzMzhyendKYldqQ0tLNGt4dmpKd3E?oc=5"
  },
  {
   "id": "ce1c84c291d3",
@@ -60,6 +110,16 @@
   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5GeUhocGctekpNYmxTVGVSWWZDN2JwdGZ0dXZrSVkyZlJMeEgyRkN1cVBfUWNQbzhwMkRUUFdEY1hDVHA4MEZnZmlPaVJWSlJuWG1BOEFCcVY3RU9KbEJCRXJ4Yw?oc=5"
  },
  {
+  "id": "c8829f1f8bdd",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "벤처기업",
+  "outlet": "신아일보",
+  "title": "Npay, 경과원·코드박스와 경기 혁신기업 투자 유치 지원",
+  "published": "2026-12-21",
+  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1KaWJZdGVKbWdMY3FiQjIxSmtLcV9BOUJNVHpwaGFRUmoyUE9kd2RVaFYzcU1hYVhQbFdIWDY5ZEJ4YTItelNpUUpsTXJEWXlneTVwWDZHTzVmVnE0N1o5ODFUR051OE9VLWJWU01RZVc?oc=5"
+ },
+ {
   "id": "ac849dce8b79",
   "source": "뉴스",
   "kind": "article",
@@ -68,6 +128,26 @@
   "title": "인간 행동 시뮬레이션 AI 달파, 470억 원 시리즈 A 유치…누적 603억 원",
   "published": "2026-12-21",
   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0xcFUwZGVWTEVNUHFoZ1NmZGhrWVU5NzVXeXBOOEo3blBFYmVrbnVPN3ZUWjQxeG81dTFCVTBYRXpPa3JKSWk0LQ?oc=5"
+ },
+ {
+  "id": "ac1fd6a41e74",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "벤처기업",
+  "outlet": "전자신문",
+  "title": "다래전략사업화센터, 'Star★Star' 운영…스타트업 글로벌 투자유치·해외 진출 지원",
+  "published": "2026-12-21",
+  "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1ScmZ3Y2traDh4Z3d2RS0yRUZBY1pNWFpsVmFxMk9RTXdDNlRzT3FLVFRQdnladXpFMjl0Q2JEUWJpU3hLQ3BjNXVwOXl2QQ?oc=5"
+ },
+ {
+  "id": "ab02a6d501db",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "더벨",
+  "title": "[VC 인사 풍향계] SBVA, 정지우 부사장 승진…복귀 3년 만에 두 차례 승진",
+  "published": "2026-12-21",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWVhZQXFLdEdnb2RyZkFMQTJ4Rm5Zc2hLM3lwOVVBYVFsa3FfOXFwbFd2cDd0RjFwSEV0WnlxNGtZZjlkdlJaLXdZdGlNTkJiR2lSejhvcWlUbGhnNlRMN25aazRHRHNUODlfTFEzY1N3SnNWc2FuT1dETnFoWlBOM3F1Y09adkxGUTZ3?oc=5"
  },
  {
   "id": "a9a5c3dabd61",
@@ -80,6 +160,16 @@
   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE01T1JmeGFJaUhhOXBWWTR5d3FWU3k4Rk9zRTdGZ2lQMU5PWkg4SFZrZVFPNTZSM3lEVW9kX2tiWlNKR25nSXZDSW1tY25JVlE?oc=5"
  },
  {
+  "id": "a9588303f96c",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "벤처기업",
+  "outlet": "디지털데일리",
+  "title": "네이버페이, 경기도 AI 스타트업 투자 유치 지원…기관투자자 연결",
+  "published": "2026-12-21",
+  "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1pek1RZXEwcDJTclVaRm5uQ1BUbXlqeWRtMjlqSmlVcmswc215V1BYY19veW1zX3gwR2tjVy1ib2ZJMXVHWUVJcmVWZFR5ZkZVb2tlemZYTmdhRktSUmlwY29RbWs?oc=5"
+ },
+ {
   "id": "a7deeb165a3b",
   "source": "뉴스",
   "kind": "article",
@@ -88,6 +178,16 @@
   "title": "\"직접 만들어선 단가 못 맞춰\"…'남의 공장' 찾는 TV·가전 강자들",
   "published": "2026-12-21",
   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBidm52aFQtNXRDbzdlRGZDczQzbjZNYWxlNl9jVFItU3g3R001NV9kc0k2MWJIakdmMV9NWVhSYVlNTGItT05PZnoxRWdEN1U?oc=5"
+ },
+ {
+  "id": "a761b3455477",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "벤처기업",
+  "outlet": "더팩트",
+  "title": "경과원·네이버페이·코드박스, 혁신기업 투자유치 '맞손'",
+  "published": "2026-12-21",
+  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAwaEhyQnBDaE9ydmp6SWJNLWhqVlE1QVZjeWRhajBNWF9GSnBnSFpXcG9nT2VNcmZGSkRzdjJSclVNN1NNckNaNTYwY3VnMzg3ZDBlczlqcTA3c03SAVZBVV95cUxPY3RGYlBEQ3RTbWFpbjBnZC1UV3FfWUMtMkZiV0lkMkdpdi1EYXJkaERZYzNDdXNLcklqUUpWUHhscnZzLW84eldVbUY5c3NFamp2eS1MUQ?oc=5"
  },
  {
   "id": "a639dbb6c467",
@@ -190,6 +290,16 @@
   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5IblgtWlNGeElNUl9VenNmanJXNm1TQVF4T09ZRWdXZmVYV2RnRXlzNWF0M2Fsb183bWx0V3BYSzdBU1FodmUzTnZUTElZeGM?oc=5"
  },
  {
+  "id": "7fe598d7a4ab",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "벤처기업",
+  "outlet": "더리포트",
+  "title": "네이버페이, 경기도 혁신기업 투자 유치 지원",
+  "published": "2026-12-21",
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE82OVFkTWJ4VVIydjBqT0FLX2JhQjdQdFdXUjllbVhaemJ3YjdGenlFd2phT054Y2VNb0JBbUFQaVJmZ0hGMnBQbVRYdVU2ZmhVYVo0YVMwRllPQk41bUJKdEtHTWRfZFhVcER1SjZB?oc=5"
+ },
+ {
   "id": "79bc19dc1000",
   "source": "뉴스",
   "kind": "article",
@@ -210,6 +320,26 @@
   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdzF1dVExYWlKdlQ1enI0YzByS2NCaUxxT2RjRlU1QzZIS0lNWTd3bERUalhSZW8yQVFxWFVYSW1od0FiUHlrSFhYbF9tU200cTcxeHJ1UmpZRTkyUDBMWnUtN2ZpcjVWUm1WMGpQTXUzYVZYekIzSUJ4Mk9sbzBVV0lELUVyME1Lelpr?oc=5"
  },
  {
+  "id": "6bc4fc854361",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "벤처기업",
+  "outlet": "아이뉴스24",
+  "title": "경과원, 네이버페이와 혁신기업 투자유치 지원…전용 플랫폼 개설",
+  "published": "2026-12-21",
+  "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBva0JZRXhvUXc1MHdCLTdzcUItbC1GaWdMOUxMclZFdHd2WEpiNS1kXzA3TndlVHRRdTZLVEoySy1rYWIzdHdLbE8tMA?oc=5"
+ },
+ {
+  "id": "68e5d0ebf84d",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "딜사이트",
+  "title": "[삼성·LG 달라진 제조 공식] 로보락 잡은 삼성, 최고급 로봇청소기까지 中 외주 검토",
+  "published": "2026-12-21",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5jODAzTm9vQTRwVmFGWGVLcXRNczJoU2dlZzk5Qm9wZHhSWmQ5Q1k3dzJPMWdIc1E0R1R6T3pJUkpsTS1saGh4NDI0aGFUeVU?oc=5"
+ },
+ {
   "id": "6858e275da26",
   "source": "뉴스",
   "kind": "article",
@@ -228,6 +358,16 @@
   "title": "인간 행동 예측하는 AI…달파, 470억원 규모 시리즈A 투자 유치",
   "published": "2026-12-21",
   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE80Z2I2Sm4weGEzTEQ2UDV1bFdWUzVZaGJVOXJfOW5qMkduVEw3S0JhWXpadk1ydnRkN0d4N3RabGtJNVdhS29tLXYxNldBbDRwTDF2ZkpmV0RGXzM1NWNpcXI2dEk?oc=5"
+ },
+ {
+  "id": "554aae590e82",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "벤처기업",
+  "outlet": "IT비즈뉴스",
+  "title": "네이버페이, 경과원·코드박스와 ‘맞손’…혁신기업 투자유치 지원 협력",
+  "published": "2026-12-21",
+  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBtclltZXEwLUpSSnBQVG1HeFdySWFOTDhtQmNCdEU3WlN6ekhUT1NPQlZheFlQT3lNYUtKUWw2RmxBU2d0RGt4SzJQOUI1NERvY3IteVNXMVFSVGNISUxSYzE3N0JRdm9uYXdhSw?oc=5"
  },
  {
   "id": "51fe4eb6643d",
@@ -300,6 +440,16 @@
   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5jZDIwTV9NM0d2QkNFWEV4Rlh6aXo1c3FvT0NTaFlGV3JjcnozTk1YMDlTQmJRQW12NUgxX00yV2EwZTlXQ1BVV2htNHBKaDA?oc=5"
  },
  {
+  "id": "308f7b017279",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "벤처기업",
+  "outlet": "한스경제",
+  "title": "네이버페이, 경과원·코드박스와 경기도 AI 스타트업 투자 유치 지원",
+  "published": "2026-12-21",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBkZmpBejBIRmRJd1JHWkNkSXEydlVXV1Mzc1VpZEtFZjdncWNNWUw3QWY0X3VNc0RSRng1YUdVR1NrVlpldWRuRFkzaWdkbTJCbFpldENKTjhvZFcta3l0OG1vLV95bGNJVDZN0gFvQVVfeXFMT2N6TmVoNnVoSDhGMU5uNHMzaEM3ek9QV1EtS2xlN0h5MG9yRmxyckZjWHBxZ0FxT0hSNGgwWWVNeHpoTlJTT3R3YWtvb1RibGMzM0FEdjQzQkdpU0dMRDh3ZVRBaGRmTFFyUXZTdnhr?oc=5"
+ },
+ {
   "id": "2f955fa03358",
   "source": "뉴스",
   "kind": "article",
@@ -340,6 +490,16 @@
   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5idlBldEVDTjEyY3NLRWVvNWNxc1NnRi1DREdwYk5wdFVVYlJNcUdxdHd6TWVtUkJnWG1vUlNtVEhqVGNDX1NoMUZ5M0t5Ylk?oc=5"
  },
  {
+  "id": "2bf3d22fdd00",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "벤처기업",
+  "outlet": "동행일보",
+  "title": "달파 470억원 투자 유치…AI SI 넘어 '인간 행동 예측' 모델로",
+  "published": "2026-12-21",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9KdW1XZFlKYUNIUkdpcEFMcDQwX0tEajlUSW41MGYtR1ZMeVZHbWNwTUVPX1YxR1lDZkJfOWlxcHhkdEUtVGtXZUNhMERIaF9rRy1rYzNESHhCYkxJNkFKaVFaV3lTTGU4?oc=5"
+ },
+ {
   "id": "28a480e2afca",
   "source": "뉴스",
   "kind": "article",
@@ -348,6 +508,16 @@
   "title": "[PE·VC 인사이드] 연말 벤처투자 1600억 몰렸다… 딥테크·첨단제조 쏠림",
   "published": "2026-12-21",
   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE96MWhya1duZDlmYkJiclJrTE9zZk53V3FiTlJTNnp5dXU0YTdZVzJwX0lzbkgwZHdRYmFzcXZub09venhKUkdwWGFiRnRhY3l0MEpoS0wzZk40UFNObjNySUprMi1Bbms?oc=5"
+ },
+ {
+  "id": "1f0bec7c331d",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "벤처기업",
+  "outlet": "위런치",
+  "title": "달파, 470억 원 시리즈A 투자 유치…‘소셜 월드모델’ 상용화 가속",
+  "published": "2026-12-21",
+  "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5jSk0zVjdxdWZxUEJ6N2U5MlNGXzktOW1lamxKR3JlNVQwTnJYVnFheWhGZHJJZnViMWQ3TVQ3c1lYTE1IM1B3eUF0d2phTWl4ZUEyVWd3S1JoVXZyVFZiRDg4VTg?oc=5"
  },
  {
   "id": "1dc80bd39894",
