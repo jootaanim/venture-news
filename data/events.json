@@ -404,7 +404,7 @@
   "published": "2026-11-11",
   "status": "kvca_no_date",
   "events": [],
-  "tried": "2026-12-14",
+  "tried": "2026-12-21",
   "kvca": {
    "no": 946,
    "url": "https://www.kvca.or.kr/Program/invest/listbody.html?a_gb=board&a_cd=8&a_item=0&sm=2_2_2&keyfield=&key=&page=1&po_no=946",
@@ -412,8 +412,9 @@
    "due": ""
   },
   "file": "붙임1. 모태펀드(특허계정) 2026년 11월 수시 출자사업 계획 공고(안).pdf",
+  "pages": 18,
   "amount": 62.5,
-  "amount_ev": "출자규모 ·총 62.5억원",
+  "amount_ev": "출자 규모 · 총 62.5억원",
   "note": "첨부·신청기한에서 접수마감을 찾지 못함"
  },
  "한국성장금융-1134": {
