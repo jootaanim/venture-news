@@ -1,5 +1,25 @@
 [
  {
+  "id": "e81c4e258227",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "딜사이트",
+  "title": "[In&Out] 파두 악몽 지운 최강원 승진…NH증권 IPO 왕좌탈환 목표",
+  "published": "2026-12-22",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE44eVhOSURscHh6RXM1WU9TcGMwMGtpTmFFMGxRRUl0VzBHekYxbVZ1WEp2YmRPSkFhejV0R0I2LW5qNkNDSk1TNFljYWZUSzg?oc=5"
+ },
+ {
+  "id": "e59bf520afbd",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "딜사이트",
+  "title": "금융당국 규제 충족해도 계약 끊길라…중소 PG사 생존 압박",
+  "published": "2026-12-22",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0xbDhud1RaOWt0TkdlVmlMZ3p3ajdfa2VUZ1cwVVBSOUpOdEg0X0RnTjFwMGtiTUpKU2l0ajd3ZENWVWpWQVh5ZlJ5MmVzTXc?oc=5"
+ },
+ {
   "id": "bb79d1637743",
   "source": "뉴스",
   "kind": "article",
@@ -10,6 +30,56 @@
   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9yVnVxQUpUN0NnYVpCMkV4NENiMl9lWmZVV1QxVHhNMWJRSmZVSWtFeUJWM1VOTm9GS3lsVWJES3ZiSDl5enZlSjBGdzlINEVSSmtFcEJoYjVUUnZqWTdNZWhWZ3VJcWhqcWc?oc=5"
  },
  {
+  "id": "bb515906dbb8",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "딜사이트",
+  "title": "[AI 시프트] 4조 루나 신화와 악몽 김서준…카카오와 AI에이전트 혈맹",
+  "published": "2026-12-22",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE95bWtzUG5fMFBFcmJIVTRqSEZQcmFkeVlSaWVyVHRCTVJiZUNvSWVHZ3lMVjNhWExnR19PeGdMNEsxaW9sSEtzWE9QWDZNMXM?oc=5"
+ },
+ {
+  "id": "7596b247b0b9",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "딜사이트",
+  "title": "[인뱅 출범 10년] 은행권 판 바꾼 인뱅…포용금융 '성과', 기업금융 '한계'",
+  "published": "2026-12-22",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4tLURiMVo3bS1OaUNxNzRvNVJsZ0RVR2pDVkg2ZEdNVjRiRDRfQV83cjE1ZEZ1SnE1b1NJWWp2cm9JV056OERQdi1HUGJuUlk?oc=5"
+ },
+ {
+  "id": "6ddbdc181e35",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "출자·LP",
+  "outlet": "마켓인",
+  "title": "\"투자 속도와 과제 준비 속도가 맞아야 팁스에 붙는다\"",
+  "published": "2026-12-22",
+  "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9rNV9Lb1ZlZ05IVGNfYnhadm1VSVpfYUt0cURPdkhTVmQyOG0zbnJXU2dyd3Y5cWpxOHh2NHZxQV9Sd19ydThPSDVqU0ZLRXVqSUo2cWxMd2JlQm9mV012OXJqRkVhdFVqMlF0d0lVcHhwMzg?oc=5"
+ },
+ {
+  "id": "67efa5335885",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "딜사이트",
+  "title": "홍민균의 선택과 집중 통했다…티쓰리, 이익 창출력 극대화",
+  "published": "2026-12-22",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBnVXZPaGppS1RJTi1tUXZpbjVIOUozZWtIYnF6djV5VGVOOXlLanB5dXFPcVJtSVBWaWhFWGRlOHNEUGRxaDFZSmZUY3BUaVk?oc=5"
+ },
+ {
+  "id": "4d25fee65b7a",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "딜사이트",
+  "title": "\"저장 안 한다지만\"…피클에 입력한 주민번호, 최대 24시간 잔존",
+  "published": "2026-12-22",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9TWENpTFp3Wl92VFpmLUlYNkl0b0ZGRndDWmlXVVJ0anljMGMzREhqbkpiS2lmTzNHNnE3cmxwYnVDenVlbWtlb2k5aFVZY0k?oc=5"
+ },
+ {
   "id": "3deae142aa5e",
   "source": "뉴스",
   "kind": "article",
@@ -18,6 +88,36 @@
   "title": "'사람의 행동 예측하는 AI 개발' 스타트업 달파,470억 원 투자 유치",
   "published": "2026-12-22",
   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE83TDhUNUJTX245LXJXRXRJNDRUQ3RmQlpORlVYWWVkbUxiUUUtUkRQMHYzMFBsX3NYalpWTnRCWHRVM1JOVUMxT2xlR2dtczdSWFhFa1VZc3RadlVBZ0VJc19qMHFQZ3hmZVlPZFlB0gFzQVVfeXFMT1FYNTZ6Y0N6aDIzcDFYX0owNHhiTmtnc1hXcVNMeDFaSWdud0JyazNKd0pJaWc1RUdZZm4tQUNZMTJ3ZVlFaHdBaDZxa002LWN1dGRQdHpWd3ZDOUpJOHBOLTN3LXNpX0FXamtwa2dwcXJEcw?oc=5"
+ },
+ {
+  "id": "38e2cf0e7096",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "딜사이트",
+  "title": "스튜디오쏠쏠, 차입 없이 168억 드라마 제작…본업 수익성 개선",
+  "published": "2026-12-22",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBkSUM1VkRFb3o3emhMb21YbmJ3WU5FeEZTczNWc0tCcjdmbXdrV204bzNRM1I2MXd3VTRzUkpFVTBzZFlTYXhEdGtVSk41WWc?oc=5"
+ },
+ {
+  "id": "0d4cbcf8e491",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "딜사이트",
+  "title": "[우리투자증권 성장 딜레마] IB 수수료 164% 급증…순익 증가율은 27% 그쳐",
+  "published": "2026-12-22",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBYSm5PelRrSUhDc1l3MDBObjdPTmdidXdYWW5QR09CNFp6ZHE2OXNyUHJIMzR3MVc3WlJ0ZG1PQjRCUnJiUDhXV09ZV1dsOG8?oc=5"
+ },
+ {
+  "id": "02a01ed52059",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "딜사이트",
+  "title": "[애니플러스 성장 셈법] 12만명 끌어모은 AGF…애니플러스 실속 '안갯속'",
+  "published": "2026-12-22",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE84VzdiWDEtTTdzY3JjWkw3cENnSWV4aDFRTWl3YzdRM0V1cmVqQ1ZUX1k4cVhITUdJRDZVV3IzYzR5Wm05SGJUbk9tRnl1aTQ?oc=5"
  },
  {
   "id": "fed53cd09b87",
@@ -178,6 +278,16 @@
   "title": "대구시, 청년창업펀드 결성 이어 청년기업 투자유치 지원 본격화",
   "published": "2026-12-21",
   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1HNko0bVlhRVprNUhETGU4M0s3eTdmODBkS2xoTUlWM0dJNTRreWZyeEtFMnU4NllJMDUxekRncFE1cU1GRHQ2cDNfNGRKSmtjTXZmS0tLeVM?oc=5"
+ },
+ {
+  "id": "dc1f88471837",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "출자·LP",
+  "outlet": "매일일보",
+  "title": "IB 확대 나선 교보증권, 기관전용 사모펀드 GP 등록…\"내년 1000억원 블라인드펀드 추진\"",
+  "published": "2026-12-21",
+  "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9aWUZnQnVvVGFGY1FKWXdRUGpnOGxmVkpWb2sxNnRJd0xUM0lTUmR5MDZDUjJ6YlhfbXhEcmdZMkRFNUpyRTItWGZvVUFlcXNpbzJGRXdyemxtR3BTWGtqbW9IWjU?oc=5"
  },
  {
   "id": "dc13c349e855",
@@ -948,6 +1058,16 @@
   "title": "[현대차그룹 임원 인사] 커진 조급합, 수익성 방어 '역풍'…국내사업본부장 교체",
   "published": "2026-12-21",
   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE01T1JmeGFJaUhhOXBWWTR5d3FWU3k4Rk9zRTdGZ2lQMU5PWkg4SFZrZVFPNTZSM3lEVW9kX2tiWlNKR25nSXZDSW1tY25JVlE?oc=5"
+ },
+ {
+  "id": "5d49fdedb7a8",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "벤처기업",
+  "outlet": "인공지능신문",
+  "title": "인간 행동 예측하는 소셜 월드모델 개발…달파, 470억원 규모 시리즈 A 투자 유치",
+  "published": "2026-12-21",
+  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1NeXV2TWJ4SlBnMURkcjVaUThQa0t2ZlBubURQSXpCVEMyTnlBczVyZ3VNUWtEa1E1QllaRVZabFBSaVo4Qy03OGVaVzBVbGNqaEFjd2xhNFhIenFQVEF1VnpWY3d2Sk0?oc=5"
  },
  {
   "id": "5d198008594b",
@@ -6338,6 +6458,16 @@
   "title": "올리브랩스, 카카오벤처스·베이스벤처스 시드 투자 유치",
   "published": "2026-12-15",
   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE93OTRnbkdyWkZxOWE2X01tcHViYnk3TEtaNXNtRGtMTWdTSWJfcnZKZDVHRFN3UVM4cVlIak1MMHlBLXBOY2NfRkNNbjd1QTR4Zk5hdFNKc1drenZWcjJmdG1qLUtOWmxwc2dz0gFvQVVfeXFMTWotR0hXMVF3WHdEOXE5M2NIb2ZRQ3FSX3JwZzFEMFhwbkYxMWx2UWhaT2ppT0FLWXU2bzltaHFYSDFvSUd3YzFhWHR2MklCaE9CYzlxRmozNHdpN2hmRm5oSWNEMnBwVUhxemJfSl84?oc=5"
+ },
+ {
+  "id": "ef97d8fa4d2c",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "출자·LP",
+  "outlet": "전남일보|진일보",
+  "title": "모태펀드 초기기업 투자 4년 새 반토막…미회수 자산 2조 돌파",
+  "published": "2026-12-15",
+  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBDVjJMcHFhSjZvMlRGWEZRc0dXV2ZPc2lxZm5XZW1Vb3B3a3pmSlZISy0zMEdIUWY3bTI4ZDNBRVZnS2hPSTY4aUpXZTdaNEFZaWg3T1E3Z0l1dWhKN3JQM09PakZ3RWxTQzBoV0ZHTQ?oc=5"
  },
  {
   "id": "ee832915b620",
