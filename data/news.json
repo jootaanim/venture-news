@@ -240,6 +240,16 @@
   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONEFOVTNkN2JiVlpGUGlobmFRQ1RpVFFrUmlJY3hscEJKU2RaS0hFUUxwZ19rRUZ1OGxtakFtOUM1ZlJhTXRzWnoyWXczbUlvOVJ6V3p6RUhiRUtydzhMams4NExjSzFyQVBjOXFuQ19BM2dHWVEycmFBR3kzTTZkaXIwaXdxZmxGQUdv?oc=5"
  },
  {
+  "id": "ccc1c081efce",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "출자·LP",
+  "outlet": "서울경제",
+  "title": "KT, 800억 펀드 조성…AI 반도체·피지컬 AI 투자 확대",
+  "published": "2026-12-23",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1fbHdWOENYZEVLdFpGT1JhRUpnbkpnTmZiOG9KZXEtZmdXd2F4M05LNTVUa3ZIbXpDSllPbUlhUHhyT1BocGlWeDBUdUhqYmNkMVE40gFTQVVfeXFMTV9sd1Y4Q1hkRUt0WkZPUmFFSmduSmdOZmI4b0plcS1mZ1d3YXgzTks1NVRrdkhtekNKWU9tSWFQeHJPUGhwaVZ4MFR1SGpiY2QxUTg?oc=5"
+ },
+ {
   "id": "cc543b8385d6",
   "source": "뉴스",
   "kind": "article",
@@ -1060,6 +1070,16 @@
   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5HVE1TV3NPU3doV21Wd1M3M2lRbGJoQWNOZG9waDFxaHJjbmc0ZDNYLUdQbnRnNzBWM04wLUNNSzh3amZTMU5KYnljX3l1YmhLMGVrS3NORjYyVW0taVFxczhrRQ?oc=5"
  },
  {
+  "id": "3398a706dbee",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "출자·LP",
+  "outlet": "이데일리",
+  "title": "[단독]IMM크레딧·KB인베, 5000억 스케일업 펀드 조성 추진",
+  "published": "2026-12-23",
+  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNT2ZaQnl6Q3F3eFRPM2w2Wmo2dEc1bE9LdGRlblQ1OVhZbGRpMkZkV0NJbzdELTA2UTh5dHdycFM3enBvNEhCeU1xX3E1ajF6SFVoc2RNQXI3QTZfQXFPcTFNZ1pQSVJtWUVRYThyWXR5UHNnQjBveUg2anpTTDdNUA?oc=5"
+ },
+ {
   "id": "2e8f184045c7",
   "source": "뉴스",
   "kind": "article",
@@ -1088,6 +1108,16 @@
   "title": "SK하이닉스, HBM 공급망 손질…美 의존도 80% 프로브카드, 국산화 나서",
   "published": "2026-12-23",
   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9BRWtGT1FPS1FmWlpTN0tseFdCclhvYnFLck5lcE15a3otdTNYM3JyNEtNbU1majQ3QkhuVUJhM1dKUEljd1pXTFo1TkxSU0k?oc=5"
+ },
+ {
+  "id": "20c3b87598a1",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "딜사이트",
+  "title": "'수익성 출렁' 현대차, 환차손에 영업익 21% 감소",
+  "published": "2026-12-23",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBLU0VITTd0ZXNScnF3bTF6UDliSTQtY0pYc3o5STV4VFlGTUhwN2NYeE03aE5xVnRNQ2RrYVpBYjhKbEpNbUFPZWEyU1lQU2s?oc=5"
  },
  {
   "id": "1f2c9f42b97a",
@@ -1198,6 +1228,26 @@
   "title": "전북대 교원창업기업 ㈜바이오드, ‘중기부 장관상’ 수상",
   "published": "2026-12-23",
   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1QRzBSZUw1QldaWGdQeGZvcm5FcmQ4bmEzbVRFWW9jYWpmUzlGNDdUcXRJa0xxX2tkeEc2bDB1ZFpCM2NwNDdjMUNKU2dyLWJPb0x3ek1zdUU4dEFMTzFHby1qdm5vRDQ?oc=5"
+ },
+ {
+  "id": "110b2f96ac19",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "더바이오",
+  "title": "올릭스, 로레알 벤처펀드 43억원 유증 주금 납입 완료…6개월 만에 추가 투자",
+  "published": "2026-12-23",
+  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE12WjNNWldFOGtzZk5jNVdwTVJTWkJhYVhBSFFkanNuaEM0T3dQR3NULXRVUm1pamRBVUFmZTR0cWhsTjFsMU9mTjcybUlmVFdLSXJfam5Sck15dDlZYkJDb0NqMFJpYXFMdnEzZNIBcEFVX3lxTFB1QWVGVndudW5MQU11clhfdWpFUHY1SGM4Z2ZnTF94amM5RVNtRVpORFc1LS04dXZEd0RYZkJjd3lLb0I2NFFVdWV2ZGdSWnJFbW9zanVzVXNpR05NOE9NRzUybWVRVHVtOFUxaHdiVGE?oc=5"
+ },
+ {
+  "id": "1044d1e4c8d3",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "더벨",
+  "title": "[퇴직연금 ELB 공백] 한국증권 발행 중단 일주일…수습 속 신뢰 후폭풍",
+  "published": "2026-12-23",
+  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObUIxSjdRa21EVEVsZWJ3Y0FnemF5QkI4ZmQzZ3E2V1Z3Y3Z6YUJUXzZCZ21lZU9nU1N4VW8tWHpwZW82anRueWQxeFlkek9TVlNsWXdTRHgwdVg5VnpNYkZTd2hKVkhONTUzN2cxS0NpNjVfQWp6dTh1VEl4QzNLalo1ZjZkdVhW?oc=5"
  },
  {
   "id": "0fe155f24a07",
@@ -3620,6 +3670,16 @@
   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTkNSeE56cXNhSHBWZDRiSlZyRVVJZXJNMkFvWm8tNFJpQjkxVzdhUmNzVF9kcjdTSENPbkRRQkpuZnZpZXBkNXI2NWVrSzIxUXFXSFFCRV9MbEU1SUlsUmVGSm8zNXRMY2tIeG0zSjA3TkJ0NGhDU0VybEZDY1E3dl9WOVkzalh5Unc?oc=5"
  },
  {
+  "id": "c759820f9ceb",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "헬로디디",
+  "title": "KIST·한국벤처투자 대전行···과학계·기업 등 '환영'\"R&D 성과·딥테크 창업·투자 생태계 선순환 기대\"",
+  "published": "2026-12-21",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1YWk9DQVl6Uy1LVElGT2JySTlVbm43TWtpMUpyR0lBVkFSWUJZU3Zya1RJdGRUU19ONmtWclJTNW5ZOHloZi1xd3dEV1J6cC1KRHVabFZFUUJmdDBnU2w2bUd0ZTIxMXI0elE?oc=5"
+ },
+ {
   "id": "c68e98e47b6b",
   "source": "뉴스",
   "kind": "article",
@@ -5948,6 +6008,16 @@
   "title": "군부대부터 휴일 어린이집까지..금융권 돌봄 사각지대 지원",
   "published": "2026-12-18",
   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5SZDdaelFlOXdNeDItYUxTWHBoZWdXbjN6Q3F6M3czWGJUVG1rWFFGNEhxdnRpR2RnRzVqcGx6X2VnaTlaVThaTzhPU01nMTBKMEtWREU0ek1uMW9MRFdEbWpJNWk?oc=5"
+ },
+ {
+  "id": "654e4302908d",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "더벨",
+  "title": "[2027 SK 프리뷰] 호황의 정점서 다음 사이클 본다…반도체·정유 '골짜기' 대비",
+  "published": "2026-12-18",
+  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1wb1FqY0JrYzZXb1liMlItYTh0TlB6cnNpaHczS0VGLVJaQWwyZkxNeHdLRDZfQWVxOWY1MHN5ZnJxZGdneUxjMnA0d1ZNMGxkNFJKRjlveHNqdVRMaEQ2QjZwRnJ4dS1iOEVEbW1MNDVESnU3Zjl5WVhpNTFqZw?oc=5"
  },
  {
   "id": "653711d68681",
