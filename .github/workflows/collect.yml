@@ -21,7 +21,7 @@ jobs:
   build:
     runs-on: ubuntu-latest
     outputs:
-      # 예상 밖의 실패 스텝(알림 대상, notify-failure 가 실패로 끝난다)
+      # 예상 밖의 실패 스텝(기록용 — notify-failure 는 경고만 남기고 실패로 끝나지 않는다)
       failed: ${{ steps.result_summary.outputs.failed }}
       # 해외 IP 차단으로 매 실행 실패하는 수집기(예상 실패, 알림 대상에서 뺀다)
       expected_failed: ${{ steps.result_summary.outputs.expected_failed }}
@@ -235,7 +235,8 @@ jobs:
       - id: deployment
         uses: actions/deploy-pages@v4
 
-  # 빌드·배포는 계속 진행하되, 예상 밖의 수집기 실패가 있으면 워크플로를 failure 로 끝내 GitHub 실패 알림을 받는다.
+  # 개별 수집기 실패는 로그·요약에 경고로만 남기고 워크플로를 실패시키지 않는다(실패 메일 알림 없음).
+  # 실제 사이트 배포 장애(build 또는 deploy 잡 실패)만 워크플로를 failure 로 끝내 GitHub 실패 알림을 받는다.
   # 신한자산운용·신한벤처투자(해외 IP 차단)와 군인공제회 mmaa(해외 IP 간헐 시간 초과)는 build 잡의 failed 목록에서 뺐다.
   notify-failure:
     needs: [build, deploy]
@@ -250,14 +251,16 @@ jobs:
           DEPLOY_RESULT: ${{ needs.deploy.result }}
         run: |
           echo "build=$BUILD_RESULT deploy=$DEPLOY_RESULT"
-          echo "실패(알림 대상): ${FAILED:-없음}"
+          echo "수집기 실패(기록만, 알림 아님): ${FAILED:-없음}"
           echo "해외 IP 차단·간헐 시간 초과(예상 실패): ${EXPECTED_FAILED:-없음}"
           if [ -n "$FAILED" ]; then
-            echo "::error::수집/빌드 스텝 실패: $FAILED"
-            exit 1
+            echo "::warning::수집기 실패(기록만, 알림 아님): $FAILED"
+          fi
+          if [ -n "$EXPECTED_FAILED" ]; then
+            echo "::warning::예상 실패(기록만, 알림 아님): $EXPECTED_FAILED"
           fi
           if [ "$BUILD_RESULT" = "failure" ] || [ "$DEPLOY_RESULT" = "failure" ]; then
             echo "::error::build=$BUILD_RESULT deploy=$DEPLOY_RESULT"
             exit 1
           fi
-          echo "알림 대상 실패 없음"
+          echo "알림 대상 실패 없음(수집기 실패는 기록만)"
