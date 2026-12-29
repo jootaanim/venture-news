@@ -1,5 +1,365 @@
 [
  {
+  "id": "f43b7c44bb63",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "벤처기업",
+  "outlet": "와우테일",
+  "title": "피지컬 AI 데이터 오픈그래프랩스, 45억 프리시드 투자유치",
+  "published": "2026-12-29",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE16MTY2d2dCZjNZZG1TUy03ZVZLX2hic2hpWGFiX1oxMkxMQ1ZCN1lSMU1IMGZKZnY0dUJNakYtY2VpdXBxODZnb3p0RzdmcUk?oc=5"
+ },
+ {
+  "id": "f356e23409bb",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "딜사이트",
+  "title": "[두나무의 람다256 실험] 연 8% 복리 내걸고 170억 투자받은 람다256…704억 결손금에 상환권 '무색'",
+  "published": "2026-12-29",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA5Y0xvT1AyVzF1d0JWNHpNa2hydndVQU5nOWhyZHFSYk5wUHU3b0hvZXNvcVVpMHRONFlFVW85dFI5NS1PR1E5RUpFUEVGaDA?oc=5"
+ },
+ {
+  "id": "f0e439ced104",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "딜사이트",
+  "title": "[AI 비서 전쟁] AI가 고른 것만 본다…새로운 추천 권력의 등장",
+  "published": "2026-12-29",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1KYjV3SENmajNkenN2cGI0cXlUX2RwWEdveTA0R2x0QmZyRlVWQkJYaWZRUV9QT0dHaDNtaGd1dmZzNnQ0dGw2dHhNMWdLYVk?oc=5"
+ },
+ {
+  "id": "eea5ff3dac23",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "딜사이트",
+  "title": "[VC 투자 포트폴리오] DSC 11억 넣은 몰로코서 176억 회수…나스닥행 추진",
+  "published": "2026-12-29",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE91NTRhaTRhVjJiUHE0MkZheW1BLTVhOUcxd1NYZTFGQmkweHBvS1JRQ1dsQXRQNGhYVzVhMUNFOWZPRDNncjZQdDBuRF9KQ0U?oc=5"
+ },
+ {
+  "id": "eda0062c3810",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "딜사이트",
+  "title": "FSN 마더브레인, 매출 증가분 80% 이익으로…수익성 극대화",
+  "published": "2026-12-29",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9xbjNQdlNrWWVQSHVhMzBDYzVMbWF6aGNUVlJLSUY2ZHFKWGVGb2t1Vjl6UTIwaldaS2xieF9OLUU0d1R4aUNHLXlJaUVKMjg?oc=5"
+ },
+ {
+  "id": "ed85b2c89dfd",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "더벨",
+  "title": "‘숙박 솔루션’ 지냄, 105억 투자유치",
+  "published": "2026-12-29",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUVYwazg2b1hYU2hFU3JNc0VxaFJ5akFMOHhGaFEyWExOZkY3UTVoeDZDT1hqMFM5NERvUHc1Q3RkY0lXbzQyazZ6LTF1MEFmM0VYZFdiVzVhYk5RRmh3V3d3N2ViTzhrMHQ3Z2xuTFVNYTJ6V1BNbDQ0OWw1bG5Wa3oxdzNWVU9abFFV?oc=5"
+ },
+ {
+  "id": "dcbe5130a54d",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "딜사이트",
+  "title": "최태원, 9440억 줬더니 2000억 세금…실트론 매각 '촉각'",
+  "published": "2026-12-29",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5oTGFwM2VrSW5OMkVQZG13b2o4RHlpd3ljZXBTYXZQOWN0bW41TG9oelRuT2tVNktJQWVITGNPLWpMTGhOMHhWNG5iUy1NT0U?oc=5"
+ },
+ {
+  "id": "d8e4a2d8aa0c",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "딜사이트",
+  "title": "[중앙그룹 회생신청] 6개 계열사 총지휘한 이중원…부채 3조 끝에 회생 관리인",
+  "published": "2026-12-29",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAtZV9XZ0xrNDN3U1ByX1FZYnowUzRWZ21NV2M4LXA3V21mT0FTNkMtc0pHb0FMTVR4eDZid1dLX09pR2dndGJ6VjFTRy1ZVEk?oc=5"
+ },
+ {
+  "id": "cf7efa693de5",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "딜사이트",
+  "title": "신한금융, 경쟁사 전략통 영입…KB 출신에 자본시장 맡긴 이유는",
+  "published": "2026-12-29",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBBYTdscXdiN0V2bjZhQV92VERQbHlFdURJSnRjVmdxOG5IZFVPRnNfT2paWlNIbklyLU01U01RZ2VUb2hPNVljUmVSWVR2azg?oc=5"
+ },
+ {
+  "id": "c04153568bb3",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "연합뉴스",
+  "title": "NH벤처투자, 이수석 신임 대표 선임",
+  "published": "2026-12-29",
+  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE12emJQTXdLRzZtV2E1SnM0cVhYbFVMTWo0bGEtaFRwdFFTODlEdGQzU2hlTy1ZVjdsZ1JaY09JQ2ZYWF9JRHFEeWtGaFVuVlA1M3VkeEoydDU1WTDSAWBBVV95cUxNSHpDOWNYbUdWcG5MR25qN1lXTk1KLXBvamQ3X3hqTnJCMEZKX2hHTi00ZzMycEFUdl9JaVNUakItZ3hMR2VQWXBTUXhLbHRIblVad0tFRWlRTk1JN05EazY?oc=5"
+ },
+ {
+  "id": "b5dd74a7b838",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "벤처기업",
+  "outlet": "더벨",
+  "title": "[Board Keyword 2026] 대기업 이사회서 가장 많이 늘어난 안건은 '계열사 계약'",
+  "published": "2026-12-29",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWWdWQXpIcUxvZ29ORVAxWGhhaVhuc2Y5WjdLdGYzQkttSHVqSlFkVElxU29WOWlGUGtDeW9VdVBiM2Z6eEI1cV9KWmlKR0F6b094LVRyUHN3VDlaVUtLX2R1T3BxU3NxcTg5Wm5uX3VxLVVxeHRZZUNNeTNEbUo1MnAzNTlkM3JzNGs4?oc=5"
+ },
+ {
+  "id": "b597bb86985d",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "이코노미스트",
+  "title": "확 달라진 수출입은행…벤처투자 생태계 바꾼다",
+  "published": "2026-12-29",
+  "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4yMmk3eGl3R0t1SWhZVFAwNDJEbWhsRVpQdnFUNFFBVzI2c1REb3VkZDVZYzdfeHFBTlU5T2FFWTRTbjBLMGNUWi1UWnFNYVJtbUFQejNDYWJpTGtTUUd4amtn?oc=5"
+ },
+ {
+  "id": "b4b3b8ab05cd",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "딜사이트",
+  "title": "[메자닌 레이더] 540억 넣었는데 열 달 만에 회생신청…증권·운용가 비상",
+  "published": "2026-12-29",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9NeGp1a3VvTE85SVF3NWdwZS1GeFhXTVNlWnBEQ25DYVdjLUYyZUh4czY5YU1MV3gwWmtDcENZU2ZVODYtTzlCTmMzNFdFSjA?oc=5"
+ },
+ {
+  "id": "a55042b77041",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "딜사이트",
+  "title": "17년 만에 모태 기업 거느리는 네오오토…전동화·로봇 시대 대비",
+  "published": "2026-12-29",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1RaHNrXzdsSF9IVkRHSUktYWVxSkhiX0RFbHBTMlhpUm5OZUN3R0w3eG9EbDltX1ZZNlhMRXZZUVFwWWg2MWF2TVhsM2drNDg?oc=5"
+ },
+ {
+  "id": "9b1fe507e5a0",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "딜사이트",
+  "title": "[VC 리포트] 사표 내밀고 사장 된 김제욱…에이티넘의 두 권력",
+  "published": "2026-12-29",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBXV0dGTnZvdTlGT3VRbk4wR1FhVnVRUzlPTjUyRXpMc0FHV1JLdHJ2ZXNIS1JGUFM0dktmalJxNXQxXzN2S0prbTRwZ0hCWDg?oc=5"
+ },
+ {
+  "id": "92944bf3d1c1",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "벤처기업",
+  "outlet": "더벨",
+  "title": "[thebell interview | CES 2027] CTA 회장이 본 60주년 CES \"로봇 상용화, 한국에 경쟁 우위\"",
+  "published": "2026-12-29",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVURjSElhcXlrM0tNVzE5MjlwdVprby1SWmdySWRwc0tzSWw2Vzg3NndFcncxd1hDN3J5S0JWeThhbVFWcmtFV3FvLU5kRXRNNE01VjJVcEF4dVJOYmJNZXBYWXdBckdtaHgyWUhRangtVzJXaXhqbE5mQ2xHZmE4OENaS01rNzFfTnRj?oc=5"
+ },
+ {
+  "id": "86d58566259f",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "딜사이트",
+  "title": "[2026 행동주의 분석] 옛 LG패션 LF, 오너 지분 60% 육박…자사주 소각은 제로",
+  "published": "2026-12-29",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBzeWI4eTBxQ3dXa21MenZYdHlBdFBLVWRWVUZySUJydVNjUU5WY25fSEFSNmNOclNzUkhOTHh1ZkVHbUlVZ1cweFlnVWZDWm8?oc=5"
+ },
+ {
+  "id": "6f2a57de4f3e",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "벤처기업",
+  "outlet": "와우테일",
+  "title": "농기계 자율주행 아그모, 40억원 시리즈A 투자유치…SeamOS 해외 확장",
+  "published": "2026-12-29",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1FaVlfQkphdFc3VVRBVVdZNjY5UG13c0RBanBVVjZUdUpNN3NCaDVudUZqWWNpdl90c2xUb0Q3TGNacXRRS2NuTUxjQ3BlZWM?oc=5"
+ },
+ {
+  "id": "699852c14260",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "딜사이트",
+  "title": "장남 지분 사라지고 차남 뜨는 대창그룹…계열사 돈으로 얽히고설킨 지배구조",
+  "published": "2026-12-29",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1ENy1GZjE0c0lvMFRBNnhsRzZSLWFvWVpuTnk1T0IycXpEcmhmSDZqUDhRN2xUdjdldV9xTHRuaVdfVVljd21kcExtUUhldGs?oc=5"
+ },
+ {
+  "id": "67742372da2e",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "딜사이트",
+  "title": "[2027년 정미년 전망] 가전 맞수 삼성·LG, CES서 '가전 만드는 로봇'으로 맞붙는다",
+  "published": "2026-12-29",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBnOE1QRl9hMnRyeV9PZi04R016QVhlVE1VTFhnVDZfTWppeDhFcnhZOWVYTG9JbWRvTGhnY0RSZ0wzaXY3UHpoMVBvM2NrVG8?oc=5"
+ },
+ {
+  "id": "6342e3981b20",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "벤처기업",
+  "outlet": "더벨",
+  "title": "SK스퀘어, 모빌리티 떼고 '반도체 투자사' 본색",
+  "published": "2026-12-29",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUzRrRjNuczdKZWwyNzJ5LUNmR3VOR1Q2NFlnaHBUa3hSMUFGcTlxdUp0aGU4bjZpT2ZuOWJCYkRwV0EwbnlOamJaaEJSam45WnRpUUc2VGdQUlVtemZqV25wTFYzd0U1VFhsZnpEN3c0eDdlT0VBa1Ftb2trWW9KdTN3R05Pa3BnaWNN?oc=5"
+ },
+ {
+  "id": "5b10aa650dd9",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "딜사이트",
+  "title": "[ETF 매치업] 신생 마이다스운용…바이오 액티브 명가 삼성 제쳤다",
+  "published": "2026-12-29",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5BUEZ5eEtvNzdwQW1WRDN0VHEwRDZ5cGVsMWQtZENzNElIUDNweDRDR1lqR0JwVVE5UW9JT3VPY1o1bnZfdFotTEs5RURIMkE?oc=5"
+ },
+ {
+  "id": "5927b54187f3",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "더벨",
+  "title": "[SK AI 플라이휠 전략] 메모리 공급사 넘어 시스템 설계로, 100억달러의 베팅",
+  "published": "2026-12-29",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcGdMNTk0MUpHdDdCTmhfcXl5Wk5IdzlUWEtRRk4zOUM0S09BczEzVWdzYjRRN051OVJURnBwSkJoTWNlTWU5Tnpocm9yUmdpV3ZDZEl3RUlJTHFGeHVPaDhCT3o3U2QtTzZuUms3enJobnVJX3RRU1VuN3dwMVktaV9qdWZwM0p5eUpF?oc=5"
+ },
+ {
+  "id": "5911638dfc6b",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "벤처기업",
+  "outlet": "벤처타임즈",
+  "title": "아그모, 40억원 시리즈A 투자 유치",
+  "published": "2026-12-29",
+  "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5sdnliOXFydGliUzBSSEh3LWhjUGw5LVRDbHFCbFRodmpfZ3NtY0doNERHdDBiYndTdUVDdDNoY0pkYl9uNS1ReEN6blZMNmVrY3BrTTVLbkg4THFuM2RCWmI1UWZ5QQ?oc=5"
+ },
+ {
+  "id": "588f47bb098a",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "딜사이트",
+  "title": "[기자수첩] 삼성 파운드리가 놓친 작은 고객",
+  "published": "2026-12-29",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1fMFZWMFlmcU9hbkVyOVNwdE9hWEhhRDJkcXhhVndKYnR5U1ZlV3dwRWRkeEl6QWhwcHZ3NG10QjQyTVptWUdvVkpDVEVhM2s?oc=5"
+ },
+ {
+  "id": "4cfabb2ec051",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "딜사이트",
+  "title": "[2026 행동주의 분석] 운용자산 10조 넘는 하우스를…600억에 넘긴 도용환",
+  "published": "2026-12-29",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9LVTB0VDJGZHdGbkViczQzUXlpT0o5aUxtTFVDOVNzNHVZdUIwNml0TmlKNGJPaXduREtOU1FLSlVfSVlQTHpYN0xoa3I4OTg?oc=5"
+ },
+ {
+  "id": "4b191eb9b5f5",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "벤처기업",
+  "outlet": "더벨",
+  "title": "삼성·SK, HBM4E 승부처는 '고객 맞춤형'",
+  "published": "2026-12-29",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUDU5dDlsX2k1My1PRzVtbGhHaUtLRTJ1Nlk3REF5b193SHJha1RCZW5iMUxkVnJ2VlJmTGhTclNoeHF3NFBOS0lkV2xaRzFua3JnVm00TFlycW5PNUtqUTdnQktDb0gxV3pyT1Q5Vk5SUTlaRU5jUnFJRWt6ZjNhWEI2ZlNVZHBUaG5N?oc=5"
+ },
+ {
+  "id": "418240c1e63d",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "벤처기업",
+  "outlet": "플래텀(Platum)",
+  "title": "시각장애인 안내 로봇 만드는 에이드올, 10억원 투자 유치",
+  "published": "2026-12-29",
+  "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBaelBXeTBVRENyRXFnNU14NWhnNGljRFFQZU0tY1hGaVdVNlBuWlNCeFVIZUFPbUlPdEFoZHZLSTgtVjFYVFJMWQ?oc=5"
+ },
+ {
+  "id": "3dc67b33710d",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "벤처기업",
+  "outlet": "와우테일",
+  "title": "AI 숏폼 크리에이터 마케팅 플랫폼 스타트뷰, 프리A 투자유치",
+  "published": "2026-12-29",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0xQ2dsaEpwaElZbmVTRVFMWHdtbnpndk9MYTIzOF9rUEhEbE8xLTdSUHJ6ZDJxd2s3NjI2cTRuSUxFVVhjbUJrNkFDVjlqRU0?oc=5"
+ },
+ {
+  "id": "3667f52fe986",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "딜사이트",
+  "title": "[교보운용 홀로서기] 두 아들 상무 올린 신창재…물려줄 지분은 99.99% 담보",
+  "published": "2026-12-29",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5ubVZmWGdtVzd4Q1k5NEpOX1Vyb0hIdElNT3F5TnR3Y2Yzd1N6X2plWml4YVV1RWJkVWVvVzA3dTRsQm15cml1dTh3eXQ5ZzA?oc=5"
+ },
+ {
+  "id": "1dec3af7a25f",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "벤처기업",
+  "outlet": "더벨",
+  "title": "[중앙일보 M&A] CJ, 자회사 편입…다우키움과 공동 경영 본격화",
+  "published": "2026-12-29",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNY0NDWG5YSkF0VG96SXk3RUJZWElQVHplTDRSbW56M2ZHWjRIZjlFV2VEN0NaTmt6dS1nbFJtaFR6b2VRZHNRLWRjUVljTHVzeVVTTVZ3ak5QeWNIVjUwc2M1T1VzeUtQdEFIVUUtZndUNGJacFZqMmpfTUQ2UllvTlNjQURRMFpyYnJj?oc=5"
+ },
+ {
+  "id": "158e4039943f",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "딜사이트",
+  "title": "현대모비스·트랜시스 새 수장, CES서 첫 행보…로봇·전동화 고객 넓힌다",
+  "published": "2026-12-29",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE81VzFfY2Y1TW91ajNjaFM2cDlqa2drZmhHcDA1U19CZEpxdDNvRU5RZlQwZUgwMXduLWVnRk84NFBUb1NfaXlMN1J2d1JFc2c?oc=5"
+ },
+ {
+  "id": "12fb244410a4",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "머니투데이",
+  "title": "[적중! 대박 예감] '바이오니아 제논 미래에셋벤처투자' 내일장 예감 좋은 대박 종목?",
+  "published": "2026-12-29",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE54OTVsZFdqZVZDTWcwc2FONVBoelMweWRWOUhua1F0SWJHY1l0MkVNXzJLYXJsWkZqN1BIdmJnNEVubW5aTEhpRDFCNGtvNHJSclp1QkVXdzRuZkJibmpNNENLRlFuM2gw0gFuQVVfeXFMTnBoOGFUaEQtS09fMzd5dEJUclFUbWJzcUVjdWJHZjF6NDJfN2Q3NHZSVTdrcVFqM2RXdUxkY3UzT1B1TGJ0dlgzVTVocEZfNHdRTndSZGhPTXAwUzA3QklQa3ZnS3dlbGVYbXhEM3c?oc=5"
+ },
+ {
+  "id": "118a20f151a3",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "벤처기업",
+  "outlet": "더벨",
+  "title": "[thebell note] 공모주 한 주에 담긴 선심",
+  "published": "2026-12-29",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUVdTdWotZWtfbG9HU3V0Y3hUSHJSQm0xWHNEQkU2a3lvLTdEWlFSOTl0Vmdhck50NGFfQ3prb1ppU3JBVnB1N1Zfa2R3bERxbVdaOUUtcWpjNk1lMWI3Rm0zOTNUcXc2WlR0b2lER2JKT2pncF9vRkRzT3RZLUhFVW9YdVhxR1ZDVnQ4?oc=5"
+ },
+ {
+  "id": "0f19d9d20986",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "딜사이트",
+  "title": "성일하이텍, 폴란드 법인 대여금 절반 이상 충당금 쌓고도…매입액 13배 늘려",
+  "published": "2026-12-29",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBweEtVa2tUZW9ZTlJ6eU9wUXQ3d1YwQjM1VEYzeF8xeHpZWVc5b1VQZFlrcDJQTjVMUTYzallmRlBPd2FxQTBwVmtFWXVTZ1E?oc=5"
+ },
+ {
+  "id": "0c6b41d50a20",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "딜사이트",
+  "title": "[금융지주 계열 CEO 인사] [하나금융] 이호성 살린 함영주…'부회장 3인 체제' 그대로",
+  "published": "2026-12-29",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5GX0NQUWpsbmVMYm51OURXM2dVMWVZaURGYjNfeVYzRHJOd3lfaE5KbXZhOGVoQmRTTXJhVXFqT0ZjWDFvX2c2SzdSZWJiWkU?oc=5"
+ },
+ {
   "id": "fef2ba5594ea",
   "source": "뉴스",
   "kind": "article",
@@ -398,6 +758,16 @@
   "title": "IMM PE, 에이블씨엔씨 매각 속도 조절…LP와 공감대",
   "published": "2026-12-28",
   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPXzlvZ0tnVXBQTFhFSjZ2d3ZQLVRKaENNNGV4ZmtaNkFnVWJTYTdYVnVCZEFqd2k2NFpxRl8teFo1b3dEejYwZFJFYWl5Tkw2ZktaZFJLWDhXQlhoLThObFpTSU1OdUpHdnFPSlluM2VQOC1weGZUcHpsWE42U1dWQ3F3NkpBbDRVOUJr?oc=5"
+ },
+ {
+  "id": "7fe39ad33567",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "더벨",
+  "title": "성장·재무개선 선순환 HK이노엔, 등급 상향 청신호",
+  "published": "2026-12-28",
+  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBOdmxtVUxEQ1p2Zm9UeVhBVDZPVXppXzVXa3VXSUNXSTdhUFJDVXRWdDRKRXQ4QVo0WXNSUGNjVlNBcllndTNvUF83VmVxUUhzUVQ2U2syd0tLWW5ReUgzSVFyUDVJcU5MNm5GWllfZHJtYU4wZ1hoaFpnVlVldw?oc=5"
  },
  {
   "id": "7c879a1be890",
@@ -1660,6 +2030,16 @@
   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1MX0p5MDMtU0xJaWdOdHBHSDZXREVnZ1FTWHpmY20zdkZGTnlqMHJlWG9nYjY5MFVyODRYd2FjV2kwcExtTU9HdUpRNVEzZ1Q5LVl5bEVGV2RsN1M3ZWhZM3FITUoyVU1HN1l3?oc=5"
  },
  {
+  "id": "dcf16a5dea60",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "벤처기업",
+  "outlet": "전자신문",
+  "title": "씨엔티테크, 초기창업패키지 최우수 기관 선정…중기부 장관상 수상",
+  "published": "2026-12-24",
+  "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAwQ0FGeVF2OHVaWGlnSTVDRXkyUGlpQVpnSGRUN0RMVU04Sm9RQWNUYUo0Wjh4QW5VbjNWSGFpQnVCT0FHOXpsVjU4ano0Zw?oc=5"
+ },
+ {
   "id": "dcd2d24f0d3d",
   "source": "뉴스",
   "kind": "article",
@@ -1948,6 +2328,16 @@
   "title": "홀트에너지, 프리밸류 70억에 투자유치 추진",
   "published": "2026-12-24",
   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdF95XzJEUXhuOUV6MGd1VXJVeVk4a2NEOHFOT1hxdGRGR0kwYktaVloyNFlfdVRLQUNMclVvTGh4dExyc2F6a2ZjMU1aQkNfcDhkemJjY3J6dWhuV19YZkptdE5XSFZKbjFxbnFST3FLclFRRDc0dTVYY1Y0ZVU3dWJQSnd3OGNM?oc=5"
+ },
+ {
+  "id": "aa22a9ff5f58",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "딜사이트",
+  "title": "LP Scope 이슈 기사목록",
+  "published": "2026-12-24",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1DVGg3SGliZThLUEI4OE5obXZFa0lXV180Q29ZUkRRZTN3UnNXZnAxX0U3OEktY0J6ek56bnI4RGdydUVaUG1iZFFYNnYxR2xNSW5V?oc=5"
  },
  {
   "id": "a809d2e9136f",
