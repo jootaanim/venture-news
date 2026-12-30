@@ -1,5 +1,35 @@
 [
  {
+  "id": "ebd1b5bed531",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "딜사이트",
+  "title": "[2026 VC 리그테이블] [투자] 펀드 하나로 3482억 베팅…에이티넘 올해의 투자왕",
+  "published": "2026-12-31",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBxWTBveUExNU1EcjhvRVVVeV9rR0lGbEpvQ0NRWUJfTmEwc1VIaG5Yb1pMYjFsR1RlNlhKXzlGUFpkdlhtOHRXU1lGVTdJNk0?oc=5"
+ },
+ {
+  "id": "cc97de26877a",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "딜사이트",
+  "title": "[2026 VC 리그테이블] [회수] 상반기 2932억 챙긴 인터베스트…KB 추격 뿌리치고 1위",
+  "published": "2026-12-31",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBaeEhGcTZaakhfUmh3azB3cDAydGd5TkNiVmNuTVRYdnU5TjhZVW1obXJnQ3lTR0NjNFlCR0J2bHZZWnRfR2N3YTVlazE0QU0?oc=5"
+ },
+ {
+  "id": "b6fd62a2bb7f",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "벤처기업",
+  "outlet": "딜사이트",
+  "title": "[新회계제도 시대 개막] 정용진 복귀 첫해…회계 변수에 요동칠 이마트 성적표",
+  "published": "2026-12-31",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAxaGJYUDBjaVBTOHBpNEJSa2U2cWF3WEFVWVd1ckFLbk9iUHZYNUF5bWJQT0RtdU1LdHBxUFVYUDZhQ2s1Z2F4bFhDQk9ORXc?oc=5"
+ },
+ {
   "id": "b0e82e900d0a",
   "source": "뉴스",
   "kind": "article",
@@ -30,6 +60,16 @@
   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFByYUxFRVF6ajBBTnBlSEJCWXdEYjlDRVlVLXp6VmsyRXk0aTNycUYxWFdrT2VFYjZ2LUNTSTAwUW94MDZ2MHB2dkxEanh5aVBraXFFMjVYY1ROWWduN2hF?oc=5"
  },
  {
+  "id": "985de430b753",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "딜사이트",
+  "title": "[2026 VC 리그테이블] [펀드레이징] 5379억 끌어모은 우리벤처…국민성장펀드가 바꾼 순위",
+  "published": "2026-12-31",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBOS25Jb2NKd3pYRmltRlFSQkhrckxfNlN4Y0lVSFIxOUJUdXBzSXByNHM1NDRCbWVHM0txVUtnWFVlY3I2dXdCbXBYckRnd1U?oc=5"
+ },
+ {
   "id": "86c8cb8ea6de",
   "source": "뉴스",
   "kind": "article",
@@ -38,6 +78,26 @@
   "title": "[In&Out] 6년 만에 바뀐 대신증권 IPO 진용…이지훈 본부장 발탁",
   "published": "2026-12-31",
   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9NRHp5YnVTdDZJdmFhQkFMT1ZFNkdrRUh1WnZJR0FCdm8yaHpLWmRuQ1NSOGlKOV9tZUhUd3ZXWTJuZXBhcHp4R1huN2VPdTg?oc=5"
+ },
+ {
+  "id": "7c7ead6ee625",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "벤처기업",
+  "outlet": "매일경제",
+  "title": "스타트업 투자금 1조4300억인데…딱 10곳이 절반을 가져갔다",
+  "published": "2026-12-31",
+  "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9MT25QaXZwaUFna24tc053dHBCR2NQRDhNSlNNc0tSVlg3NVRVX2I5ZVFvRkFHRjZyMmE2NTJJd29tZlNnSlE?oc=5"
+ },
+ {
+  "id": "77520619f155",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "딜사이트",
+  "title": "[BS그룹 골프사업 점검] 이기승 회장의 파인힐스…상호출자 고리 속 존재감 확대",
+  "published": "2026-12-31",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9EZU5NXzBhbTVTS3VSd29tVVZ2RHNTaXczcXNxUnBLQ2puUFY0X2duaEhzbGpVQ1ZJY3MwTUNwaUNsVzJHU3cxeU1hUmJ4ZnM?oc=5"
  },
  {
   "id": "7013063b689d",
@@ -60,6 +120,16 @@
   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1hM1V0MkV6M2NWNnBMbF9xWTVOYXlwN1B2cXNYRWN1WmZyS253WU5FeVY0R1F5emZsSHlfamZPY093TFNvdUNRb0IyYUtWM00?oc=5"
  },
  {
+  "id": "41ff8f1685db",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "딜사이트",
+  "title": "[아이텍 유상증자] 대주주 35억, BNK 864억…실권수수료 17%의 비밀",
+  "published": "2026-12-31",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBIeDg0UDFuTG1ONHpNZkhRakgyNGIxS1NGUDNjclFkRHhNSzdmd1BhcG12anVOeFRlTDZ0b0ctYThmak9yMDZkQ2hka0c3MFU?oc=5"
+ },
+ {
   "id": "37a66a3a883b",
   "source": "뉴스",
   "kind": "article",
@@ -68,6 +138,36 @@
   "title": "본업 쪼그라든 웰킵스하이텍, 사업 목적만 82개…'백화점식' 확장 추진",
   "published": "2026-12-31",
   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9LUER2NmRwWkhGckJWSW5TSFdXVC1lTDhXdjdjMElCRGZsMm9YVUNpOXFVb0FwU0FiWHVFbGw1U3VQUjBsbkV1ZkV0OVdFYXc?oc=5"
+ },
+ {
+  "id": "17134d9ba62e",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "딜사이트",
+  "title": "11년째 '한시조직'…금융위 기업구조개선과, 존속기한 1년 더 연장",
+  "published": "2026-12-31",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE96LUw4cFp1LW55VHZfRVhRRUdLM2h3S2k1OW5zcjJMUlFQUzFoN0pGQkZ4T1pfT1RMcGNCbU4ydkdNNEdRSjVlX0FQajk2LWs?oc=5"
+ },
+ {
+  "id": "168ef2dfa2e2",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "딜사이트",
+  "title": "[2026 VC 리그테이블] [종합] 1조 VC 클럽만 21개사…네 하우스 군웅할거의 시대",
+  "published": "2026-12-31",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9ObzRzM3FHNFBleFl1bzFWcUJzQTU1a0Jtajk1M1hLT1dFV3lPV3ZRaVdycG93X3ZSTk05Yk04RWdjM3ZBazB0c051RXNza2M?oc=5"
+ },
+ {
+  "id": "13c2eda3144b",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "딜사이트",
+  "title": "[2026 VC 리그테이블] [드라이파우더] VC 30곳에 7.2조 실탄…인터베스트·우리벤처에만 1조",
+  "published": "2026-12-31",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5mNmZLejI2cFgxbU9JZVVIRWJmamxJS1VXRXd1YWhxQTdaZHVuVTJ6UWdhMkFCclExNjVIV3pXS3JNbENndDhpejRVQVlvWGM?oc=5"
  },
  {
   "id": "febb798fe60b",
@@ -6068,6 +6168,16 @@
   "title": "[고영테크놀러지 줌인] 최대주주 고영홀딩스, 자회사 배당보다 큰 임대료 수익 '눈길'",
   "published": "2026-12-24",
   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5tVlVIekNEd2lUYUEtVjhoVVFPUXVsN0VOZ2xLOWpYb3RaUEs2aUg1UFBuRFRLTFcyV2lYUWpsaFByN213bGJxcnBnTlNXYWl3bW16aGoyZkVGVDhQeVppdWlzbmxvaDJiNW01RnpLWGZBUDk5Vk9LZlNRdmFuQQ?oc=5"
+ },
+ {
+  "id": "1760deb5a722",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "벤처기업",
+  "outlet": "더벨",
+  "title": "TS인베, 쿼타랩에 CB 조기상환 청구…로고스 지분 향방은",
+  "published": "2026-12-24",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQVdEM3ctMFNOYjJ4ZUNrbnJvOGR3dDVUV3dybHlJVW5nVkt4UXdRYUZZUGh0a2RaLW9wTElJTWh4QjRyZ3BQM2xKWThmYnJnYzRVN3JxQ04wODFZbXNqOXc0Q2xUQ3RTRnhOdVE4ZEFxb2NUVjRCQ3BheDRjSE56N21kWGdqVFI4WERj?oc=5"
  },
  {
   "id": "173e40ef0dbb",
