@@ -1,5 +1,45 @@
 [
  {
+  "id": "b0e82e900d0a",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "딜사이트",
+  "title": "[테일러메이드 M&A] 4조 LOC 확보하고 발 뺀 김창수…복병은 네덜란드 SPC",
+  "published": "2026-12-31",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4ybmEzVGJZb3ptNVRhLVJqWDhWeGhBNmtMWm1aQ3VzandteElLazVMUFp0NTlQTEVUYnZ6REtSNDZUVTVmSG0zREZCSWFvVmc?oc=5"
+ },
+ {
+  "id": "a57bb4f23ae4",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "딜사이트",
+  "title": "[2026 VC 리그테이블] [AUM] 한투파 4조 시대 눈앞…‘1조 클럽’ 21곳으로 늘었다",
+  "published": "2026-12-31",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE02bC1WTzJBNkpzdk5hUjR0UzctRGRmeXJjTXFTZjhjbEN0dzBzRGJZZWdDS0VmZ2dLa2s4YlJqWXd0amtqbW5qMjhuU3Zta0U?oc=5"
+ },
+ {
+  "id": "9b25f45e8443",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "MTN 머니투데이방송",
+  "title": "벤처투자 역대 최대 찍었는데…스타트업 폐업 4년 새 2배 ↑",
+  "published": "2026-12-31",
+  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFByYUxFRVF6ajBBTnBlSEJCWXdEYjlDRVlVLXp6VmsyRXk0aTNycUYxWFdrT2VFYjZ2LUNTSTAwUW94MDZ2MHB2dkxEanh5aVBraXFFMjVYY1ROWWduN2hF?oc=5"
+ },
+ {
+  "id": "86c8cb8ea6de",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "딜사이트",
+  "title": "[In&Out] 6년 만에 바뀐 대신증권 IPO 진용…이지훈 본부장 발탁",
+  "published": "2026-12-31",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9NRHp5YnVTdDZJdmFhQkFMT1ZFNkdrRUh1WnZJR0FCdm8yaHpLWmRuQ1NSOGlKOV9tZUhUd3ZXWTJuZXBhcHp4R1huN2VPdTg?oc=5"
+ },
+ {
   "id": "7013063b689d",
   "source": "뉴스",
   "kind": "article",
@@ -8,6 +48,26 @@
   "title": "호텔 스타트업 더휴식, 메리어트 전략적 투자 유치 [투자 ABC]",
   "published": "2026-12-31",
   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5HbU5XSzZ2QjJ3ZkNJRDQ2bWNSdVhmZnYyTHF2MHF6TUxoemNBZ0t3WHJlc3dYek9meGNxTUluNXNsd0d0WHZBMlY5T1hJOWszSlHSAVNBVV95cUxNLVlVZG1Bam9qd1U3Z29HWkdUSk1zRmZ4RFZhQWs5TVJ3YUxsU2tZNk52OG5fa0VsNUNIU1RmX3Y1bE5UVVNtb0NEU05nNlMxdEJSUQ?oc=5"
+ },
+ {
+  "id": "45ecf7a464fa",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "딜사이트",
+  "title": "[위메이드 M&A] 9200억 뽑는 박관호…미르 만든 개발자들은 고용불안",
+  "published": "2026-12-31",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1hM1V0MkV6M2NWNnBMbF9xWTVOYXlwN1B2cXNYRWN1WmZyS253WU5FeVY0R1F5emZsSHlfamZPY093TFNvdUNRb0IyYUtWM00?oc=5"
+ },
+ {
+  "id": "37a66a3a883b",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "딜사이트",
+  "title": "본업 쪼그라든 웰킵스하이텍, 사업 목적만 82개…'백화점식' 확장 추진",
+  "published": "2026-12-31",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9LUER2NmRwWkhGckJWSW5TSFdXVC1lTDhXdjdjMElCRGZsMm9YVUNpOXFVb0FwU0FiWHVFbGw1U3VQUjBsbkV1ZkV0OVdFYXc?oc=5"
  },
  {
   "id": "febb798fe60b",
@@ -228,6 +288,16 @@
   "title": "[장중수급포착] 미래에셋벤처투자, 외국인/기관 동시 순매수… 주가 +13.09%",
   "published": "2026-12-30",
   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBqckxqazJnaDFzVzFoU282REpBMHlNbm04dGdTcDZsRTdEdGVBTFNBeW9EalhOeHdpU1hISTVEQjBUMHZjZk5lWl9LQjdDVVJIVDh3Z3VqZURscFl0?oc=5"
+ },
+ {
+  "id": "c02f08660cd4",
+  "source": "뉴스",
+  "kind": "article",
+  "category": "VC·펀드",
+  "outlet": "더벨",
+  "title": "[보안 경영 리포트] 네이버, 보안 투자 4년 새 88% 확대…AI 위협 대응 강화",
+  "published": "2026-12-30",
+  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBFYTAwQlpPVVlXRVJZT2RvVDdfRE5TRHhOQlF6eXFpamNiblZpWmpERlBZWXZHRFhuOHhHd2YtNW8tZ0E4VWZrLVBsazl5Zm81dGVKbVRyUFZuUGFFcG96cnM2Z0JaTkU5NFFGX1J6X2N5TjZ3bVRJVktVY01ZUQ?oc=5"
  },
  {
   "id": "bf21326a9172",
